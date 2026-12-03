@@ -18,7 +18,9 @@ keep their original keys.
 | Reverse Engineering Stack Exchange | Stack Exchange | https://reverseengineering.stackexchange.com/feeds |
 | oss-security | SecLists | https://seclists.org/rss/oss-sec.rss |
 | Full Disclosure | SecLists | https://seclists.org/rss/fulldisclosure.rss |
-| Infosec.Exchange #dfir | Mastodon | https://infosec.exchange/tags/dfir.rss |
+| NANOG — Network Operations | SecLists mailing list | https://seclists.org/rss/nanog.rss |
+
+The PR audit on December 3 showed that Infosec.Exchange #dfir returned zero posts despite a successful fetch. The candidate was replaced with NANOG's public network-operations archive, covering routing, abuse containment, and infrastructure issues relevant to network-centric SOC teams. The legacy #infosec source remains unchanged even though it was also empty in that audit.
 
 ## HN RSS bridge resilience
 
