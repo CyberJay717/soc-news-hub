@@ -147,7 +147,9 @@ def fetch(src):
   latest=max(dated).isoformat() if dated else None
   health=('empty' if not items else 'undated' if not dated else
           'quiet' if (now-max(dated)).total_seconds()>STALE_HOURS*3600 else 'healthy')
-  return items,{'status':'ok','health':health,'count':len(items),'latest_article':latest}
+  return items,{'status':'ok','health':health,'count':len(items),'latest_article':latest,
+                'entries_seen':min(len(entries),35),
+                'rejected_entries':max(0,min(len(entries),35)-len(items))}
  except urllib.error.HTTPError as exc:
   if exc.code==429:
    retry=exc.headers.get('Retry-After','') if exc.headers else ''
