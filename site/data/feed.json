@@ -8,7 +8,7 @@
       "source": "Wilders Security Forums",
       "source_id": "1252a140e25bc567",
       "type": "Community",
-      "date": "2026-12-03T18:50:57+00:00",
+      "date": "2026-12-03T18:52:15+00:00",
       "topics": [
         "General"
       ],
@@ -41,6 +41,20 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "5eb3489983b8f12065df",
+      "title": "Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping",
+      "summary": "NSO has long denied having any operational or access role with its Pegasus spyware. The post Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping appeared first on CyberScoop .",
+      "url": "https://cyberscoop.com/poland-tusk-nso-group-pegasus-spyware-access/",
+      "source": "CyberScoop",
+      "source_id": "678ed095150af8f8",
+      "type": "News",
+      "date": "2026-12-03T18:38:52+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "bdba5bcc5b7631eb8b6c",
@@ -139,6 +153,20 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "a7866c3544d4d17caf99",
+      "title": "Port of Rotterdam investigating theft of employee data",
+      "summary": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+      "url": "https://therecord.media/rotterdam-port-cyberattack-data",
+      "source": "The Record",
+      "source_id": "295885ae8782cf81",
+      "type": "News",
+      "date": "2026-12-03T17:45:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "ecec31223f9c107fdb54",
@@ -282,6 +310,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "91ad9c7b49b33e029267",
+      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+      "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-03T16:51:28+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "0b25f1e494d1a81eb9ec",
       "title": "Latest Telegram Updates.",
       "summary": "Version 6.5.1 Drag-n-drop chats to folders. Fix crash in adding Recommended folders. Fix crash in crafting gifts selection layer. Fix disappeared Login Email button in Settings. Fix Tab focusing chats search when autocompleting hashtags or mentions. Click to expand... h",
@@ -324,6 +366,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "0d129e1b0b33eb9a5ce4",
+      "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
+      "summary": "Expert calms infosec's jets after a series of advisories and comments sent industry into panic mode",
+      "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-03T16:33:38+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "13931e042bf9631b82b2",
       "title": "Nero AI Video Upscaler PRO - Free 1 Year",
       "summary": "Nero AI Video Upscaler: With state-of-the-art AI technology, Nero AI Video Upscaler PRO takes your videos to a whole new level. Upscale movies, clips, and recordings to up to 4K or 8K—with razor-sharp clarity, rich detail, and vibrant colors. This breathes new life into",
@@ -336,6 +392,34 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "2dd9c210d7feb8c74a49",
+      "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
+      "summary": "Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real",
+      "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-03T16:30:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "c3684ae95856f78d3d1b",
+      "title": "?Yes!?: A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+      "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and exploring many servi",
+      "url": "https://isc.sans.edu/diary/rss/33568",
+      "source": "SANS Internet Storm Center",
+      "source_id": "7152508e7789b9fb",
+      "type": "Research",
+      "date": "2026-12-03T16:26:17+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "e3e0961096d03543b87d",
@@ -352,6 +436,20 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "00c40dbfac2daf173e16",
+      "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+      "summary": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.",
+      "url": "https://therecord.media/france-cyberattack-bred-breach",
+      "source": "The Record",
+      "source_id": "295885ae8782cf81",
+      "type": "News",
+      "date": "2026-12-03T16:15:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "9e69876b5683a269d689",
       "title": "AnyVibe 3.0.0 - Free 6 months",
       "summary": "Features​ Audiosoftware AI-Powered Audio Enhancement – Automatically improves overall audio quality by cleaning and optimizing sound using intelligent processing. Automatic Quality Boost – Enhances clarity, balance, and loudness without manual adjustments... Read more",
@@ -364,6 +462,21 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "3ebe429264f03a7a6982",
+      "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+      "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-03T16:04:12+00:00",
+      "topics": [
+        "Malware",
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "b0776017c6efe604fef5",
@@ -478,6 +591,20 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "dc24f9b9d0522fb00ca9",
+      "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+      "summary": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week.",
+      "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+      "source": "The Record",
+      "source_id": "295885ae8782cf81",
+      "type": "News",
+      "date": "2026-12-03T15:15:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "f313e7f27b2c56ebf09b",
       "title": "Microsoft is adding Copilot to a core Windows feature where no one wants it",
       "summary": "When Microsoft announced the revamped search experience some time ago, I couldn’t believe that the company had seemingly come to its sense. Away with the universally disliked Bing Search integration to create a cleaner, less convoluted search experience that put the foc",
@@ -560,6 +687,20 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "3d113ea59b9a9108be67",
+      "title": "UK tells public services to stop paying the ransomware racket",
+      "summary": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
+      "url": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-03T14:44:00+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "0bb95cd7b83efaae3702",
@@ -745,6 +886,20 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "4f2db61287ada7cc89d9",
+      "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
+      "summary": "Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-03T14:01:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "cb660b9a38f12e42ece7",
       "title": "CVE-2026-93920: Apache Knox: Open redirect in KnoxSSO via userinfo in originalUrl",
       "summary": "Posted by Tamás Hanicz on Dec 03 Severity: critical Affected versions: - Apache Knox 1.1.0 through 2.1.0 Description: URL redirection to an untrusted site in the Apache Knox KnoxSSO service allows a remote attacker to redirect a user to an arbitrary external site after ",
@@ -801,6 +956,20 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "5c1b2a7ce39bd82a6c7b",
+      "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+      "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-03T13:51:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "7be9dc82a4e45829f7c6",
       "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
       "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
@@ -813,6 +982,21 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "227cc29c8fd6788cd226",
+      "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+      "summary": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.",
+      "url": "https://therecord.media/ransomware-united-kingdom-ban",
+      "source": "The Record",
+      "source_id": "295885ae8782cf81",
+      "type": "News",
+      "date": "2026-12-03T13:30:00+00:00",
+      "topics": [
+        "Malware",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "2927b5146f9ee69eba8d",
@@ -914,6 +1098,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "11d3da9d51803f474709",
+      "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+      "summary": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-03T12:23:15+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "29dfe9e515e60b92b0e8",
       "title": "Vivaldi Desktop Browser Stable Releases",
       "summary": "Minor update (3) for Vivaldi Desktop Browser 5.6 This update includes fixes for the download panel and borders on older Windows. December 20, 2022 https://vivaldi.com/blog/desktop/minor-update-three-5-6/",
@@ -940,6 +1138,20 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "6abd4bbd61152d92f85a",
+      "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+      "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-03T12:13:50+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "f2673bc3288396ab8560",
@@ -1012,6 +1224,37 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "fe9dbb005d915d047596",
+      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+      "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-03T12:01:49+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "22f90661b28eab2bf70c",
+      "title": "Cryptographic agility: part of your PQC migration",
+      "summary": "Cryptography is developing more quickly than we are used to, and your approach needs to keep pace.",
+      "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+      "source": "UK NCSC",
+      "source_id": "419ff5893664104f",
+      "type": "Advisory",
+      "date": "2026-12-03T12:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00",
+      "trend_id": "0d8415982c411fcf",
+      "trend_sources": 2,
+      "trend_mentions": 2
+    },
+    {
       "id": "99a321d4d6d7430fdbd4",
       "title": "UK announces ransomware payment ban for public sector orgs",
       "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
@@ -1040,6 +1283,36 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "fdfc354a6ac55b774cc0",
+      "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+      "summary": "Talos reconstructed a UAT-10147 operation against a Vietnamese government server, tracing the actor’s reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services.",
+      "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+      "source": "Cisco Talos",
+      "source_id": "ae58849d0b5cc7a7",
+      "type": "Research",
+      "date": "2026-12-03T11:00:00+00:00",
+      "topics": [
+        "Phishing",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "de27768cf93bcccedf74",
+      "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+      "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-03T10:54:19+00:00",
+      "topics": [
+        "Phishing",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "700339701500742b0cab",
       "title": "Multron Download Manager – fast modern download manager for Windows, macOS and Linux (videos, torrents, browser extension)",
       "summary": "Hi everyone, We're a small team of two developers, winball501 and iemirakman, and we'd like to share the app we've been building: Multron Download Manager . It's a fast, modern download manager for direct links, videos from 1,800+ sites, cloud-drive files and torrents, ",
@@ -1052,6 +1325,34 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "fb7ed1946c762a5dea93",
+      "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+      "summary": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-03T10:32:11+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "cc658cdbac14c3b69ac9",
+      "title": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
+      "summary": "The company lost millions of dollars",
+      "url": "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-03T10:30:00+00:00",
+      "topics": [
+        "Phishing"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "5eb35f9c7266778a1a92",
@@ -1079,7 +1380,10 @@
       "topics": [
         "General"
       ],
-      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+      "first_seen": "2026-12-03T18:51:25.284896+00:00",
+      "trend_id": "0d8415982c411fcf",
+      "trend_sources": 2,
+      "trend_mentions": 2
     },
     {
       "id": "42f94d107cd3a3db17ef",
@@ -1094,6 +1398,20 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "787cc562597219a79e09",
+      "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+      "summary": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-03T09:29:48+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "8b8ba335dec956716915",
@@ -1122,6 +1440,20 @@
         "Threat actors"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "9bafad9e1b53439f55d8",
+      "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+      "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-12-03T09:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "2cc0f4612d67fddb020f",
@@ -1306,6 +1638,48 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "c700e8455e4dcc6cef6d",
+      "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
+      "summary": "&#;x26;#;x5b;This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor&#;x26;#;39;s Degree in Applied Cybersecurity (BACS) program &#;x26;#;x5b;1].",
+      "url": "https://isc.sans.edu/diary/rss/33546",
+      "source": "SANS Internet Storm Center",
+      "source_id": "7152508e7789b9fb",
+      "type": "Research",
+      "date": "2026-12-03T03:17:01+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "b1387315678b7d370c48",
+      "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
+      "summary": "",
+      "url": "https://isc.sans.edu/diary/rss/33572",
+      "source": "SANS Internet Storm Center",
+      "source_id": "7152508e7789b9fb",
+      "type": "Research",
+      "date": "2026-12-03T02:00:03+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "0687e709e3de07ac687f",
+      "title": "Perspectives on the Cryptographic Threat Horizon",
+      "summary": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential. The post Perspectives on the Cryptographic Threat Horizon appeared first on Unit 42 .",
+      "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
+      "source": "Unit 42",
+      "source_id": "20d80b882de80f9d",
+      "type": "Research",
+      "date": "2026-12-02T23:00:38+00:00",
+      "topics": [
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "7a3a648660d36a3bb67b",
       "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
       "summary": "submitted by cm0002 to cybersecurity 12 points | 1 comments https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
@@ -1379,6 +1753,76 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "19d160e985455324843e",
+      "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+      "summary": "AI-assisted cryptanalysis adds another reason to worry",
+      "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-02T21:59:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "d7146205378c87aec77a",
+      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+      "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
+      "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-12-02T21:57:23+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "06c0e658f0f58a8b49d0",
+      "title": "House Dems foreshadow an aggressive tone on AI, regulation",
+      "summary": "While Democrats signal a desire for new security guardrails on AI companies in response to agentic hacks, Republicans complain the feds aren’t enforcing laws already on the books. The post House Dems foreshadow an aggressive tone on AI, regulation appeared first on Cybe",
+      "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/",
+      "source": "CyberScoop",
+      "source_id": "678ed095150af8f8",
+      "type": "News",
+      "date": "2026-12-02T21:31:19+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "35575ae181746290d2ba",
+      "title": "Flock announces major staff reduction amid ongoing backlash",
+      "summary": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
+      "url": "https://therecord.media/flock-safety-cameras-layoffs",
+      "source": "The Record",
+      "source_id": "295885ae8782cf81",
+      "type": "News",
+      "date": "2026-12-02T21:30:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "26e2ae503acc164cea10",
+      "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
+      "summary": "And seven other orgs likely fell victim to similar attacks, too",
+      "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-02T21:28:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "568c9afe2641f9184824",
       "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
       "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
@@ -1411,6 +1855,62 @@
       "trend_mentions": 2
     },
     {
+      "id": "dc858e99014d67bbf8f6",
+      "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+      "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-12-02T20:53:15+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "cc619381dbcbd2139446",
+      "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
+      "summary": "Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected",
+      "url": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-02T20:23:33+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "cc500f7418aafb8a9277",
+      "title": "NSA urges faster move to quantum-resistant encryption",
+      "summary": "Officials say there is no immediate threat, but researchers expect attacks to improve, and the episode has made agility, not faith in any single algorithm, the real measure of readiness. The post NSA urges faster move to quantum-resistant encryption appeared first on Cy",
+      "url": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/",
+      "source": "CyberScoop",
+      "source_id": "678ed095150af8f8",
+      "type": "News",
+      "date": "2026-12-02T20:19:03+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "d0165337153a2243d48b",
+      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+      "summary": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw, far more o",
+      "url": "https://isc.sans.edu/diary/rss/33570",
+      "source": "SANS Internet Storm Center",
+      "source_id": "7152508e7789b9fb",
+      "type": "Research",
+      "date": "2026-12-02T20:15:39+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "c39178ef2e569d568c19",
       "title": "Open ruleset for AI agent attack frameworks",
       "summary": "thanks Downloading Extra AIagents rules md5 file... Checking Extra AIagents rules md5 file... Downloading Extra AIagents rules file... Done downloading rules file. Extracting and installing AIagents IP rules... Extra AIagents rules were updated.",
@@ -1439,6 +1939,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "f3f1143402bf2dd729ae",
+      "title": "Italy fines security firm €2M for watching the watchmen",
+      "summary": "Workplace app pinpointed guard patrols every two minutes, but eventual authorization couldn't undo past breaches",
+      "url": "https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-02T19:30:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "cebf48e7b4519a829a71",
       "title": "Foxconn confirms security breach after hackers demand $15 million",
       "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
@@ -1451,6 +1965,20 @@
         "Threat actors"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "92cd1be7233923bee0dc",
+      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+      "summary": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â€“ whether in the form of identification of vulnerabilities in the Linux kernel[1], discovery of new exploitation vec",
+      "url": "https://isc.sans.edu/diary/rss/33562",
+      "source": "SANS Internet Storm Center",
+      "source_id": "7152508e7789b9fb",
+      "type": "Research",
+      "date": "2026-12-02T19:03:55+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "5cc495a89b4d24476682",
@@ -1568,6 +2096,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "f97d52aa6e746e53f571",
+      "title": "You're scaling content. But can you scale trust?",
+      "summary": "SPONSORED FEATURE: Your logo is now available to anyone with a prompt box",
+      "url": "https://www.theregister.com/security/2026/12/02/sponsored-youre-scaling-content-but-can-you-scale-trust/5312132",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-02T16:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "bd8d17fac8359662526a",
       "title": "Re: internet - at least texas",
       "summary": "Posted by Aaron Gould via NANOG on Dec 02 today 12/2/2026, did anyone else see momentary Internet issues around ~9:05 a.m. (about 40 mins ago) in the Texas, or south central Texas area? -Aaron",
@@ -1624,6 +2166,21 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "5606de212148bd7cdd95",
+      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+      "summary": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems app",
+      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+      "source": "Unit 42",
+      "source_id": "20d80b882de80f9d",
+      "type": "Research",
+      "date": "2026-12-02T15:00:42+00:00",
+      "topics": [
+        "Phishing",
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "a29280b136cf3f7d8d3b",
       "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
       "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. ",
@@ -1637,6 +2194,34 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "4e7f2b36d34390bfd0ee",
+      "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
+      "summary": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-12-02T14:46:10+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "84044207a556f3c6f968",
+      "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+      "summary": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model appeared first on SecurityWeek",
+      "url": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-02T14:40:38+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "6166f869ae4f14e08034",
@@ -1735,6 +2320,48 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "3edf49f4614ad3401d52",
+      "title": "Defense Critical Infrastructure Community Coordination Guide",
+      "summary": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government. This guide, developed by th",
+      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "beab471c53b4ce40",
+      "type": "Advisory",
+      "date": "2026-12-02T12:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "3b540acaac01ddd55445",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "source": "UK NCSC",
+      "source_id": "419ff5893664104f",
+      "type": "Advisory",
+      "date": "2026-12-02T12:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "216341253738e978ae31",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "source": "UK NCSC",
+      "source_id": "419ff5893664104f",
+      "type": "Advisory",
+      "date": "2026-12-02T12:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "70701939c7cb798e3629",
@@ -1879,6 +2506,20 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "338fcb75ce658e4b91cb",
+      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+      "summary": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-12-02T07:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "b7df70d5c4d852e6014d",
@@ -2077,6 +2718,20 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "0d57c1f0fdd19fd2f804",
+      "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
+      "summary": "",
+      "url": "https://isc.sans.edu/diary/rss/33566",
+      "source": "SANS Internet Storm Center",
+      "source_id": "7152508e7789b9fb",
+      "type": "Research",
+      "date": "2026-12-02T02:00:02+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "edd4d65401550fed91b3",
       "title": "Re: [BGP Hijack] Unauthorized announcement of 149.112.111.0/24 via AS263801 / AS174 (Cogent Ticket #HD306897150)",
       "summary": "Posted by Chris Woodfield via NANOG on Dec 01 There is no explicit requirement in 4.4 that an IXP peering LAN must not be routed to the global internet, although it’s generally considered best practice. The ARIN Policy Experience Report from ARIN 53 touches on this (see",
@@ -2119,6 +2774,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "d44aa319a1ba0b5ec3f4",
+      "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+      "summary": "Security safeguards were disabled for the test, but the models are evolving fast",
+      "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-01T23:38:28+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "495932b2e82b686c6975",
       "title": "How can I verify the integrity and authenticity of the initial HTML document in a web application?",
       "summary": "I’m looking for a way to protect a web application against a compromised or malicious web server that may intentionally serve modified HTML or JavaScript to users. I understand that Subresource Integrity (SRI) can verify the integrity of external JavaScript and CSS file",
@@ -2133,6 +2802,34 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "b3460e884972606fbc7c",
+      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+      "summary": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise. The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared first on Unit 42 .",
+      "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+      "source": "Unit 42",
+      "source_id": "20d80b882de80f9d",
+      "type": "Research",
+      "date": "2026-12-01T23:00:43+00:00",
+      "topics": [
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "bb3f357e7d2a47eb14c3",
+      "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+      "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions appeared first on Unit 4",
+      "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
+      "source": "Unit 42",
+      "source_id": "20d80b882de80f9d",
+      "type": "Research",
+      "date": "2026-12-01T21:45:59+00:00",
+      "topics": [
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "77d9c9b2cad0a0c0213b",
       "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
       "summary": "submitted by tonytins to cybersecurity 9 points | 0 comments https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/ A premium caching and performance optimization plugin designed to speed up websites, improve page scores, ",
@@ -2145,6 +2842,48 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "2efb57bf5235e3740813",
+      "title": "Canada Spots AI Threats to Government Networks",
+      "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
+      "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-12-01T21:33:10+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "78a857c138ddad32f4a7",
+      "title": "AI hacking frameworks are speeding up cyberattacks in every corner of the world",
+      "summary": "CISA's guide lands alongside similar alerts from Switzerland, Italy and Germany, each describing familiar attacks that now move faster and reach further. The post AI hacking frameworks are speeding up cyberattacks in every corner of the world appeared first on CyberScoo",
+      "url": "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/",
+      "source": "CyberScoop",
+      "source_id": "678ed095150af8f8",
+      "type": "News",
+      "date": "2026-12-01T21:13:17+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "7fc7aef2b3633b479360",
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-12-01T21:09:18+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "94253ff1a8e26187dec8",
@@ -2357,6 +3096,20 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "126ff3d732f0081ae9db",
+      "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+      "summary": "Uncle Sam's alert follows similar disclosures from the UK and Canada",
+      "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-01T19:15:38+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "4d929398d5a4b8a4419b",
       "title": "DMARC, SPF and certificates on 1,000 well-known .fr and .co.uk domains (Nov 2026): 40.7% without enforced DMARC",
       "summary": "submitted by attackscout to cybersecurity 3 points | 1 comments https://dev.to/attackscout/dmarc-spf-and-certificates-on-1000-well-known-french-and-british-domains-november-2026-2g2e We measured DMARC, SPF and TLS certificates on the 1,000 best-ranked .fr and .co.uk dom",
@@ -2369,6 +3122,34 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "a081b2b845d2747e50bc",
+      "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+      "summary": "Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems",
+      "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-01T17:23:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "04561ab731737c9ed1e1",
+      "title": "Bipartisan lawmakers press ID verification companies on Nexus breach",
+      "summary": "Five identity verification companies, including CLEAR and ID.me, face questions about how they collect, share and protect Americans' data. The post Bipartisan lawmakers press ID verification companies on Nexus breach appeared first on CyberScoop .",
+      "url": "https://cyberscoop.com/bipartisan-lawmakers-press-id-verification-companies-on-nexus-breach/",
+      "source": "CyberScoop",
+      "source_id": "678ed095150af8f8",
+      "type": "News",
+      "date": "2026-12-01T16:58:35+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "ff9575c29d05a1b46128",
@@ -2400,6 +3181,34 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "2c61977f44ab67b60067",
+      "title": "AWS presents a new way to rein in rogue agents",
+      "summary": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-01T16:30:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "0afc2ff0038f4f591cf4",
+      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+      "summary": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
+      "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-12-01T15:42:30+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "d8d26f88efd5b30c32f3",
       "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
       "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit c",
@@ -2428,6 +3237,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "431ff4480f2d34f5a3b0",
+      "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
+      "summary": "A new 90-day FBI campaign addresses how quickly attackers can take control of computer networks with tools like ARTEX. The post FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools appeared first on CyberScoop .",
+      "url": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/",
+      "source": "CyberScoop",
+      "source_id": "678ed095150af8f8",
+      "type": "News",
+      "date": "2026-12-01T14:53:36+00:00",
+      "topics": [
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "94806014317b70f64fd1",
       "title": "Cybersecurity scientists are sounding the alarm ahead of Chat Control vote",
       "summary": "Article URL: https://digitalcourage.social/@echo_pbreyer/117711362844005829 Comments URL: https://news.ycombinator.com/item?id=50715641 Points: 3 # Comments: 1",
@@ -2442,6 +3265,34 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "3cc3019c9ec84e1ddf38",
+      "title": "Raspberry Pi moves to daily OS images in the name of security",
+      "summary": "Standard desktop edition drops preinstalled browsers, offering Chromium or Firefox during first boot",
+      "url": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-01T14:02:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "652676d2e50e1e1f61e6",
+      "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
+      "summary": "As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year. Due to this development, we will be publishing a somewhat special series of diaries throughout December, in addition to the ",
+      "url": "https://isc.sans.edu/diary/rss/33564",
+      "source": "SANS Internet Storm Center",
+      "source_id": "7152508e7789b9fb",
+      "type": "Research",
+      "date": "2026-12-01T13:13:06+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "030493a203878f2efe46",
       "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
       "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain securi",
@@ -2454,6 +3305,77 @@
         "Malware"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "d33e66e08b9ea3113eec",
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "source": "UK NCSC",
+      "source_id": "419ff5893664104f",
+      "type": "Advisory",
+      "date": "2026-12-01T12:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "baf49574e89f89b82262",
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "beab471c53b4ce40",
+      "type": "Advisory",
+      "date": "2026-12-01T12:00:00+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "8af5fe1879a4e2897e2c",
+      "title": "WAGO OS Linux",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following vers",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "beab471c53b4ce40",
+      "type": "Advisory",
+      "date": "2026-12-01T12:00:00+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "622cee6b86cd0bf060f9",
+      "title": "Nextgen Healthcare Mirth Connect",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Co",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "beab471c53b4ce40",
+      "type": "Advisory",
+      "date": "2026-12-01T12:00:00+00:00",
+      "topics": [
+        "Phishing",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "1c0dd05b4de5c55e6424",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "source": "UK NCSC",
+      "source_id": "419ff5893664104f",
+      "type": "Advisory",
+      "date": "2026-12-01T12:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "da2704abc685c947c87d",
@@ -2496,6 +3418,34 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "edc3d0f9e34c49bc5d54",
+      "title": "UK ministers blame AI-assisted hackers for benefits system meltdown",
+      "summary": "Government orders three security reviews but offers no timeline for restoring online services",
+      "url": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-01T11:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "744a625ade7e63215d60",
+      "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+      "summary": "Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.",
+      "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+      "source": "Cisco Talos",
+      "source_id": "ae58849d0b5cc7a7",
+      "type": "Research",
+      "date": "2026-12-01T11:00:00+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "3a88e20489a026db98e5",
@@ -2542,6 +3492,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "ff0afe400387be1bdd50",
+      "title": "Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware",
+      "summary": "Researchers said that what stood out about the targeting is the “extreme cruelty” of appealing to wives of imprisoned husbands. The post Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware appeared first on CyberSco",
+      "url": "https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/",
+      "source": "CyberScoop",
+      "source_id": "678ed095150af8f8",
+      "type": "News",
+      "date": "2026-12-01T09:00:00+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "666bca50c8639e615a95",
       "title": "Vulnerability Report for November 2026: a Christmas tree of CVEs, old flaws reused in AI-driven attacks, and how fast KEV catalogs list vulnerabilities",
       "summary": "submitted by cm0002 to cybersecurity 7 points | 0 comments https://www.vulnerability-lookup.org/2026/12/01/vulnerability-report-november-2026/ Vulnerability-Lookup ( vulnerability.circl.lu ) is an open-source platform run by CIRCL ( www.circl.lu ), the Computer Incident",
@@ -2569,6 +3533,20 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "1f202d760afec0c78515",
+      "title": "React2Shell Remote Code Execution",
+      "summary": "React2Shell is a critical unauthenticated remote code execution (RCE) vulnerability affecting React Server Components (RSC) and frameworks that implement the Flight protocol, including specific vulnerable versions of Next.js. A remote attacker can craft a malicious RSC ",
+      "url": "https://fortiguard.fortinet.com/outbreak-alert/react2shell-rce",
+      "source": "Fortinet Outbreak Alerts",
+      "source_id": "22d915753dc418bb",
+      "type": "Advisory",
+      "date": "2026-12-01T07:00:00+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "d17b58a381785eabed54",
@@ -2628,6 +3606,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "d0fb7ba6d25959f0e1ba",
+      "title": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
+      "summary": "After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST’s post-quantum standards",
+      "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-01T04:19:46+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "237ecd3248153da5ee50",
       "title": "Security boundary requirements for isolating untrusted development workers from existing protected applications [closed]",
       "summary": "I am developing a local software development engine that executes untrusted generated code. The existing applications, permissions, signing keys, authorization mechanisms, and emergency stop controls must remain unchanged. The system owner and authorized administrators ",
@@ -2654,6 +3646,34 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "d7ceeb228b96d609fe9c",
+      "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
+      "summary": "",
+      "url": "https://isc.sans.edu/diary/rss/33560",
+      "source": "SANS Internet Storm Center",
+      "source_id": "7152508e7789b9fb",
+      "type": "Research",
+      "date": "2026-12-01T02:00:02+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "f1ac774082d7e4466643",
+      "title": "Anthropic’s quantum research is a reason to pay attention, not a reason to worry",
+      "summary": "The AI company’s quantum research weakens the math behind two encryption standards only slightly, and the company says there is no real-world risk to today's security. The post Anthropic’s quantum research is a reason to pay attention, not a reason to worry appeared fir",
+      "url": "https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/",
+      "source": "CyberScoop",
+      "source_id": "678ed095150af8f8",
+      "type": "News",
+      "date": "2026-12-01T01:29:32+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "c780ce23a005fec0304b",
@@ -2684,6 +3704,48 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "554784308d7a69d0e20d",
+      "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+      "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
+      "url": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-30T23:02:20+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "8a544b1ba4cbe00f044d",
+      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+      "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+      "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-30T22:09:52+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "37065e09274ce668bd51",
+      "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+      "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
+      "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+      "source": "Unit 42",
+      "source_id": "20d80b882de80f9d",
+      "type": "Research",
+      "date": "2026-11-30T22:00:04+00:00",
+      "topics": [
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "18b95b031885f02a3c68",
       "title": "German cybersecurity agency examines claim RSA-2048 encryption was cracked",
       "summary": "Article URL: https://www.reuters.com/business/media-telecom/german-cybersecurity-agency-examines-claim-rsa-2048-encryption-was-cracked-2026-11-30/ Comments URL: https://news.ycombinator.com/item?id=50706953 Points: 2 # Comments: 1",
@@ -2696,6 +3758,106 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "f1ddeac861ef8d5a392f",
+      "title": "ARTEX may be dangerous, but it's also dumb enough to hack itself",
+      "summary": "AI-powered pentesting tool can't tell its 127.0.0.1 from a hole in the ground",
+      "url": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-30T21:28:18+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "e0755ec94caa8f753c38",
+      "title": "British man sentenced to more than 14 years in Com network sextortion case",
+      "summary": "Beau-Jack Mensforth pleaded guilty to 17 charges, including blackmail, and admitted recruiting others for an online group that prosecutors say targeted young girls. The post British man sentenced to more than 14 years in Com network sextortion case appeared first on Cyb",
+      "url": "https://cyberscoop.com/beau-jack-mensforth-the-com-sextortion-sentencing/",
+      "source": "CyberScoop",
+      "source_id": "678ed095150af8f8",
+      "type": "News",
+      "date": "2026-11-30T20:53:55+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "09ceaa7154058e0f03c9",
+      "title": "The CISO's Evolving Role: From Risk to Resilience",
+      "summary": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-30T20:48:18+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "f4dce26d3d3d283885e7",
+      "title": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
+      "summary": "Suspected banking malware masquerades as a security product, too",
+      "url": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-30T20:32:07+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "70a3aa1301ab88f8802a",
+      "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+      "summary": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
+      "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-30T19:36:32+00:00",
+      "topics": [
+        "Phishing",
+        "Vulnerabilities",
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "8260b0cbf8f86e7b0049",
+      "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+      "summary": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
+      "url": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-30T19:15:23+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "e8d72c5862026be5b28a",
+      "title": "Anthropic announces six-week delay for latest frontier model to address security",
+      "summary": "The delay gives researchers time to develop new protections, with CEO Dario Amodei said he could delay it further “if we are not satisfied with our safety and security progress by January.” The post Anthropic announces six-week delay for latest frontier model to address",
+      "url": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/",
+      "source": "CyberScoop",
+      "source_id": "678ed095150af8f8",
+      "type": "News",
+      "date": "2026-11-30T18:35:27+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "da6c07163f0b6cb69e52",
@@ -2769,6 +3931,34 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "4845b362d42d74195a50",
+      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+      "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting one that does a bit more than sim",
+      "url": "https://isc.sans.edu/diary/rss/33556",
+      "source": "SANS Internet Storm Center",
+      "source_id": "7152508e7789b9fb",
+      "type": "Research",
+      "date": "2026-11-30T16:34:34+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "7008e7038068b75d6814",
+      "title": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
+      "summary": "Moscow court exempts programmer from criminal responsibility after finding he could not understand or control his actions",
+      "url": "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-30T16:15:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "6713cf517506133019bf",
       "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
       "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last",
@@ -2781,6 +3971,20 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "55d6ddff788f0ec407b6",
+      "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+      "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
+      "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-30T15:48:50+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "09a56ecf10eaf7e861d2",
@@ -2826,6 +4030,20 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "52008589705290785afb",
+      "title": "Norway's biggest universities resist an identity crisis made in America",
+      "summary": "NTNU and Oslo oppose mandated US-owned access system over costs, missing features, and data control",
+      "url": "https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-30T14:23:43+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "06cef039d61422deea62",
       "title": "Cybersecurity Monday: The Covid Moment Is Here",
       "summary": "Article URL: https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment Comments URL: https://news.ycombinator.com/item?id=50699593 Points: 3 # Comments: 0",
@@ -2838,6 +4056,20 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "22f6d6d5fcab9eb02aea",
+      "title": "Ofcom slaps porn providers with £875K in fines for skipping age checks",
+      "summary": "Regulator has plenty of practice issuing penalties, rather less success collecting them overseas",
+      "url": "https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-30T12:52:19+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "f2c92ea6261484b69ce4",
@@ -2853,6 +4085,48 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "f7de101867a386e5c1d9",
+      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large langua",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "beab471c53b4ce40",
+      "type": "Advisory",
+      "date": "2026-11-30T12:00:00+00:00",
+      "topics": [
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "f32f5dd3fa819200ca8a",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-20",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "beab471c53b4ce40",
+      "type": "Advisory",
+      "date": "2026-11-30T12:00:00+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "43c4f1c954305041df48",
+      "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
+      "summary": "",
+      "url": "https://isc.sans.edu/diary/rss/33558",
+      "source": "SANS Internet Storm Center",
+      "source_id": "7152508e7789b9fb",
+      "type": "Research",
+      "date": "2026-11-30T02:00:03+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "390ff334b384dc1011b1",
@@ -3009,6 +4283,20 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "89d6f084dedea7c5973e",
+      "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+      "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
+      "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-27T15:27:20+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "e7947f76c96dc9b168af",
       "title": "C2 for Windows 11. RAT. Does anyone know the up-to-date information?",
       "summary": "Could someone advise me on how to approach the following cybersecurity assignment? Implement a remote control system. A single reverse shell functionality is sufficient. Ensure persistence in the system, while the executable must not appear in Sysinternals Autoruns. Imp",
@@ -3024,6 +4312,20 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "cce8044165d3561d295c",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability CV",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "beab471c53b4ce40",
+      "type": "Advisory",
+      "date": "2026-11-27T12:00:00+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "4863416720f4a62d435f",
       "title": "Cybersecurity Incident at SAP (De)",
       "summary": "Article URL: https://www.heise.de/news/IT-Vorfall-bei-SAP-Entwicklungssysteme-betroffen-11539973.html Comments URL: https://news.ycombinator.com/item?id=50665758 Points: 2 # Comments: 0",
@@ -3036,6 +4338,34 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "50985386c37cb9f7c790",
+      "title": "British social security system techies yank services offline following 'cyber incident'",
+      "summary": "Pensioners assured their funds will arrive as normal",
+      "url": "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-27T10:01:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "447ae0c93eecb94c7357",
+      "title": "Free e-government platform that serves two billion people in ten countries has critical SQL injection bug",
+      "summary": "India’s Digital Infrastructure for Governance Impact and Transformation tool can leak data",
+      "url": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-27T01:19:31+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "31661059a5f8e471d116",
@@ -3066,6 +4396,20 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "c19bc3d7ee324944b3c9",
+      "title": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
+      "summary": "Agentic offensive framework automates familiar attack techniques, with weak defenses potentially breached in minutes",
+      "url": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-26T19:04:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "9e47886794fd567c494c",
       "title": "Multiple Vulnerabilities in Juniper Products Could Allow for Arbitrary Code Execution",
       "summary": "Multiple vulnerabilities have been discovered in Juniper Session Smart Router and Session Smart Conductor, the most severe of which could allow for arbitrary command execution as root. Session Smart Router is Juniper’s software-based SD-WAN router, and Session Smart Con",
@@ -3080,6 +4424,48 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "fd03fa20c776e8a39e8b",
+      "title": "UK privacy watchdog faces probe into its workplace culture",
+      "summary": "Independent review will examine leadership, accountability, and how staff concerns were handled before former commissioner John Edwards resigned",
+      "url": "https://www.theregister.com/public-sector/2026/11/26/uk-privacy-watchdog-faces-probe-into-its-workplace-culture/5312380",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-26T16:16:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "7057f17ad324ea645c90",
+      "title": "'Significant number of customer records' pwned in Flight Centre Travel Group breach",
+      "summary": "The latest attack in spate of similar incidents targeting booking systems globally",
+      "url": "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-26T15:29:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "55852f3f773437ef23ad",
+      "title": "Wyoming uranium operation shuts down after cyberattack",
+      "summary": "Peninsula Energy says plant and wellfield control systems were affected, with no restart date yet",
+      "url": "https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-26T14:02:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "8243ebd6aedcb5543ef0",
       "title": "Spicy bugfix releases 1.14.3 and 1.17.1",
       "summary": "We are excited to announce the releases of Spicy 1.14.3 and 1.17.1. These are bugfix release for the versions of Spicy bundled with the LTS Zeek releases 8.0.x and 9.0.x. GitHub Release v1.14.3 · zeek/spicy Bug fixes Bump 3rdparty/utfcpp from da71cf9 to 3d1ff6d GitHub R",
@@ -3092,6 +4478,20 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "e7d3aec7cb646204bac3",
+      "title": "Company was religious about backups but sinned by leaving them exposed",
+      "summary": "Never put the backup server in the same Windows domain as production",
+      "url": "https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-26T13:22:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "973688904cb07e2b0fa2",
@@ -3109,6 +4509,48 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "aaf5b08cfae0bc4d370a",
+      "title": "Hackers help themselves to 1Password's source code and customer data",
+      "summary": "An intruder planted malicious code in backend services, but the biz insists passwords are safe",
+      "url": "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-26T11:02:00+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "ebb0bae84b83a0149e78",
+      "title": "UK Home Office waved through border system without a working fix for bad data",
+      "summary": "ICO reprimand follows failings that risked wrongful detention, with a temporary correction process taking more than a year to arrive",
+      "url": "https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-26T09:30:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "0f4e623b33a5076c927d",
+      "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
+      "summary": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-26T08:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "f7b9b001707cf8856088",
       "title": "Slow Ubuntu security response times",
       "summary": "Comments",
@@ -3123,6 +4565,34 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "a664b32b812fd0304464",
+      "title": "The security of US water systems is even leakier than we thought",
+      "summary": "And intruders don't always need to exploit bugs to break in",
+      "url": "https://www.theregister.com/security/2026/11/25/the-security-of-us-water-systems-is-even-leakier-than-we-thought/5312243",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-25T19:40:17+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "cc65f3b3485b0808864b",
+      "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
+      "summary": "In true Thanksgiving fashion, David has a few thank-yous to give to the cybersecurity community (and a few choice words for threat actors).",
+      "url": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
+      "source": "Cisco Talos",
+      "source_id": "ae58849d0b5cc7a7",
+      "type": "Research",
+      "date": "2026-11-25T19:00:00+00:00",
+      "topics": [
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "d3db385935cc4b61ce9d",
       "title": "Update on a security incident involving 1Password’s backend systems",
       "summary": "Comments",
@@ -3135,6 +4605,91 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "cc490542f95eade8a724",
+      "title": "Microsoft's NTLM security changes trip up third-party logins",
+      "summary": "It's not our fault if you've implemented it wrong",
+      "url": "https://www.theregister.com/security/2026/11/25/microsofts-ntlm-security-changes-trip-up-third-party-logins/5312085",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-25T17:01:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "edb38f95382573114f9c",
+      "title": "US Treasury financial crimes unit becomes latest fed breach victim",
+      "summary": "FinCEN takes systems offline and extends filing deadlines while investigating 'unauthorized access'",
+      "url": "https://www.theregister.com/security/2026/11/25/us-treasury-financial-crimes-unit-becomes-latest-fed-breach-victim/5312165",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-25T16:40:16+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "a196fa8baf80b819ff5c",
+      "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
+      "summary": "Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines.",
+      "url": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-25T15:48:04+00:00",
+      "topics": [
+        "Malware",
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "bf66a0cc5c709f6937c7",
+      "title": "It's a Bot World. We're Just Living in It",
+      "summary": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.",
+      "url": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-25T15:20:27+00:00",
+      "topics": [
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "e1b57177d33da02d1f18",
+      "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
+      "summary": "Unit 42 examines the evolution of AI-driven cyberattacks and outlines proactive defense strategies for security teams. The post The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense appeared first on Unit 42 .",
+      "url": "https://unit42.paloaltonetworks.com/ai-threat-horizon/",
+      "source": "Unit 42",
+      "source_id": "20d80b882de80f9d",
+      "type": "Research",
+      "date": "2026-11-25T15:00:09+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "a672384dbfbcbe4be4f7",
+      "title": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
+      "summary": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-25T15:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "d285f36f61f6f9c00cc1",
@@ -3177,6 +4732,90 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "e16e463e0fe8c31109a6",
+      "title": "AI Is Exposing Problems Security Has Lived With for Years",
+      "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+      "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-25T14:06:06+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "fcb671eb30e4ae7f67fc",
+      "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
+      "summary": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-25T14:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "e1f4f55820fba18b3624",
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800A Series Improper Input Validatio",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "beab471c53b4ce40",
+      "type": "Advisory",
+      "date": "2026-11-25T12:00:00+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "4054313a62c554ec5b60",
+      "title": "Gatwick drop-off customers' personal data exposed in supplier breach",
+      "summary": "AutoPay login and vehicle records affected, alongside limited payment information and customer service emails",
+      "url": "https://www.theregister.com/security/2026/11/25/gatwick-drop-off-customers-personal-data-exposed-in-supplier-breach/5312060",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-11-25T11:16:18+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "53d98f3231877bb7fa4b",
+      "title": "Securing Grandma's groceries with Pierre Cadieux",
+      "summary": "Pierre takes us back to his early days on help desks in the 90s, where learning to correlate logs between Windows and Unix systems sparked the curiosity that eventually led him to security.",
+      "url": "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/",
+      "source": "Cisco Talos",
+      "source_id": "ae58849d0b5cc7a7",
+      "type": "Research",
+      "date": "2026-11-25T11:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "43e2c68966e9f6080749",
+      "title": "The Great Escape: Tradecraft insights from an agentic swarm",
+      "summary": "The OpenAI-linked swarm activity in 2026 is fully traceable through public records. This blog analyzes its tradecraft and compares it to early signals and behaviors from current agentic attack activity seen in the wild.",
+      "url": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
+      "source": "Cisco Talos",
+      "source_id": "ae58849d0b5cc7a7",
+      "type": "Research",
+      "date": "2026-11-25T11:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "725625f17e041d0afdaf",
@@ -3249,6 +4888,76 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "a7148418496e63c920aa",
+      "title": "What Chasing the Holy Grail of Hacking Was Like",
+      "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-24T23:30:19+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "30899990d24c650ca12f",
+      "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
+      "summary": "Technical analysis of CVE-2026-123633, an NGINX HTTP/2 use-after-free flaw, with details on affected versions, sanitizer tests, and patch guidance. The post NGINX HTTP/2 Use-After-Free: CVE-2026-123633 appeared first on Unit 42 .",
+      "url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
+      "source": "Unit 42",
+      "source_id": "20d80b882de80f9d",
+      "type": "Research",
+      "date": "2026-11-24T23:00:14+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "36aea895bfd43121c3c0",
+      "title": "Satellites Have a Ground-Level Cybersecurity Problem",
+      "summary": "Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace.",
+      "url": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-24T22:05:34+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "758321816746586bfb38",
+      "title": "Webworm APT Slithers Into Networks With Customized SoftEther VPN",
+      "summary": "The China-aligned espionage group rebuilt the open source VPN software from source, stripping out the artifacts that would normally expose it to defenders.",
+      "url": "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-24T21:48:06+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "0361c4bbfda9dedd7fd8",
+      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
+      "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-24T21:36:11+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "478203f48960885ba066",
       "title": "US CIA, ODNI suffer cybersecurity breach",
       "summary": "Article URL: https://www.reuters.com/world/us-cia-odni-suffer-cybersecurity-breach-some-unclassified-information-nyt-2026-11-24/ Comments URL: https://news.ycombinator.com/item?id=50634469 Points: 7 # Comments: 0",
@@ -3261,6 +4970,34 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "c6216004bf5102b04880",
+      "title": "How Southeastern University Got a Handle on Its Data",
+      "summary": "Data security posture management (DSPM) allowed the university to uncover sensitive information, tighten access controls, and lay the groundwork for safer AI adoption.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-24T15:46:46+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "3b8e8ab302a4f408fdee",
+      "title": "Recent Trends and Tactics of Agentic AI Attacks",
+      "summary": "We tracked campaigns where attackers deployed autonomous AI agents to automate multi-platform intrusions, using standard tools while leaving distinct operational traces. The post Recent Trends and Tactics of Agentic AI Attacks appeared first on Unit 42 .",
+      "url": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/",
+      "source": "Unit 42",
+      "source_id": "20d80b882de80f9d",
+      "type": "Research",
+      "date": "2026-11-24T15:00:19+00:00",
+      "topics": [
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "4fca4a42a06bec61a6d0",
@@ -3291,6 +5028,118 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "ef370f09684841e83979",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "source": "UK NCSC",
+      "source_id": "419ff5893664104f",
+      "type": "Advisory",
+      "date": "2026-11-24T12:00:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "ce4e4542c02297239882",
+      "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
+      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of material of your switchboard, includin",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "beab471c53b4ce40",
+      "type": "Advisory",
+      "date": "2026-11-24T12:00:00+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "ace2057915cf6fd9b643",
+      "title": "AutomationDirect C-More EA9 Programming Software",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file. The following versions",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "beab471c53b4ce40",
+      "type": "Advisory",
+      "date": "2026-11-24T12:00:00+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "9b5d5bf9731c83dc7e50",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "source": "UK NCSC",
+      "source_id": "419ff5893664104f",
+      "type": "Advisory",
+      "date": "2026-11-24T12:00:00+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "867745a680772c0270b8",
+      "title": "Danfoss AK-SM 8xxA Series",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges. The following versions of Danfoss AK-SM 8xxA Series are affected: AK-SM8xxA <=5.4.0 (CVE-2026-129713) CVSS Vendor Equipment v3 9.",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "beab471c53b4ce40",
+      "type": "Advisory",
+      "date": "2026-11-24T12:00:00+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "1d3700cc00ca83cd5d8f",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-131914 Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability CVE-2026-132165 Drupal Core Remote Code Execution Vu",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "beab471c53b4ce40",
+      "type": "Advisory",
+      "date": "2026-11-24T12:00:00+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "0709008d74ee39277fbe",
+      "title": "Industrial Serial Gateways Broadcast That They're Insecure",
+      "summary": "Critical OT access devices will often tell you, and anyone else, whether they're protected by authentication — and many aren't.",
+      "url": "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-23T22:02:46+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "bd6cab8f457b685c5772",
+      "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
+      "summary": "CrowdStrike's $44 billion acquisition of Zscaler would unite endpoint protection and zero-trust network security to obtain greater control over AI agents.",
+      "url": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-23T21:21:42+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "1bfe18cbdd52f4e8f1e2",
       "title": "Bluetooth2Shell: One tap of pairing is all it takes",
       "summary": "Comments",
@@ -3303,6 +5152,63 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "3c6262b8d78697a8bd02",
+      "title": "US Cyber Director Pick Signals Shift Toward Expertise",
+      "summary": "Trump named Kirsten Davies as Acting National Cyber Director, bringing greater industry experience to the role amid recent outages and rising geopolitical tensions.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-23T20:13:48+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "8aca606b17afc00a9aaf",
+      "title": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
+      "summary": "Ransomware isn't slowing down. A new framework gives security teams the edge to trace attackers back to their source.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-23T17:45:52+00:00",
+      "topics": [
+        "Malware",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "eaf6c45828efc1886b04",
+      "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
+      "summary": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-23T16:17:21+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "04a93229475a0a769ae8",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133968 Project MONAI MONAI Label Path Traversal Vulnerability CVE-2026-134624 N-able Mail Assure (SpamExperts) Server-Side Re",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "beab471c53b4ce40",
+      "type": "Advisory",
+      "date": "2026-11-23T12:00:00+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "f00b67002c16c76ff158",
@@ -3487,6 +5393,20 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "dcb4bd6d9c4a24b1e639",
+      "title": "How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
+      "summary": "Identity, runtime, and development controls are converging as enterprises look for ways to keep agents within their assigned jobs. But vendors' approaches vary, so CISOs face a choice.",
+      "url": "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-21T01:31:23+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "ef50c52ec8520d1ab55c",
       "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
       "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company wa",
@@ -3499,6 +5419,48 @@
         "Malware"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "95c78516a0ab7a1ddbdd",
+      "title": "Dialing for Data: Inside the Com’s High-Profile Heists",
+      "summary": "Our analysis of Com affiliate vishing attacks, cloud data theft and extortion campaigns targeting healthcare and finance, with actionable defense guidance. The post Dialing for Data: Inside the Com’s High-Profile Heists appeared first on Unit 42 .",
+      "url": "https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/",
+      "source": "Unit 42",
+      "source_id": "20d80b882de80f9d",
+      "type": "Research",
+      "date": "2026-11-20T22:00:25+00:00",
+      "topics": [
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "4361168731437fcf794a",
+      "title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
+      "summary": "During the last wave of major VMware vCenter security updates, a China-nexus threat group likely already had its next zero-day up its sleeve.",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-20T21:03:27+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
+      "id": "4214ea60e575261f229d",
+      "title": "Nok et norsk energiselskap har blitt utsatt for et datainnbrudd på to dager",
+      "summary": "Det er ikke påvist noen konkret sammenheng mellom de to hendelsene, selv om de helt klart har mange likhetstrekk.",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-20T20:43:45+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "1587a3fba1378aa6bc6e",
@@ -3527,6 +5489,20 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "f803f440355d5be42684",
+      "title": "In Security, Words Matter as Much as Tools — Maybe More",
+      "summary": "From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/security-words-matter",
+      "source": "Dark Reading",
+      "source_id": "81b0f7abff977893",
+      "type": "News",
+      "date": "2026-11-20T18:35:40+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
       "id": "146ff72ed57b44f5d176",
@@ -3571,6 +5547,21 @@
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
+      "id": "34b272561a40877b7b76",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2025-42884 SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability CVE-2026-76466 Cisco Expre",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "beab471c53b4ce40",
+      "type": "Advisory",
+      "date": "2026-11-20T12:00:00+00:00",
+      "topics": [
+        "Phishing",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
+    },
+    {
       "id": "9a75638b64d8ee0412d7",
       "title": "Crafting Targeted MP4 Fuzzers",
       "summary": "Comments",
@@ -3611,6 +5602,20 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "4b2ec87360105cf4540c",
+      "title": "The internet needs a nap (and you do, too)",
+      "summary": "Bill takes a break from the non-stop breaking news to promote prioritizing environmental awareness and team stability over reactive patching.",
+      "url": "https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/",
+      "source": "Cisco Talos",
+      "source_id": "ae58849d0b5cc7a7",
+      "type": "Research",
+      "date": "2026-11-19T19:00:00+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:56:10.033802+00:00"
     }
   ],
   "trending": [
@@ -3635,6 +5640,17 @@
         "Lobsters — Security"
       ],
       "latest": "2026-12-02T22:50:31+00:00"
+    },
+    {
+      "id": "0d8415982c411fcf",
+      "title": "Cryptographic agility: part of your PQC migration",
+      "mentions": 2,
+      "source_count": 2,
+      "sources": [
+        "Lemmy — BlueTeamSec",
+        "UK NCSC"
+      ],
+      "latest": "2026-12-03T12:00:00+00:00"
     }
   ],
   "trend_window_hours": 96,
@@ -3649,8 +5665,8 @@
       "health": "healthy",
       "count": 15,
       "latest_article": "2026-12-03T15:01:11+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3663,8 +5679,8 @@
       "health": "healthy",
       "count": 2,
       "latest_article": "2026-12-02T15:17:48+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3677,8 +5693,8 @@
       "health": "healthy",
       "count": 35,
       "latest_article": "2026-12-03T17:43:10+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3691,8 +5707,8 @@
       "health": "quiet",
       "count": 7,
       "latest_article": "2026-11-26T16:40:54+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3705,8 +5721,8 @@
       "health": "healthy",
       "count": 11,
       "latest_article": "2026-12-03T11:13:51+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3719,8 +5735,8 @@
       "health": "healthy",
       "count": 22,
       "latest_article": "2026-12-02T22:25:01+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3733,8 +5749,8 @@
       "health": "healthy",
       "count": 20,
       "latest_article": "2026-12-03T18:45:12+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3746,9 +5762,9 @@
       "status": "ok",
       "health": "healthy",
       "count": 26,
-      "latest_article": "2026-12-03T18:50:57+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "latest_article": "2026-12-03T18:52:15+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3761,8 +5777,8 @@
       "health": "healthy",
       "count": 19,
       "latest_article": "2026-12-03T12:47:23+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3775,8 +5791,8 @@
       "health": "empty",
       "count": 0,
       "latest_article": null,
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3789,8 +5805,8 @@
       "health": "healthy",
       "count": 19,
       "latest_article": "2026-12-03T09:51:19+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3803,8 +5819,8 @@
       "health": "healthy",
       "count": 20,
       "latest_article": "2026-12-03T17:29:59+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3817,8 +5833,8 @@
       "health": "healthy",
       "count": 4,
       "latest_article": "2026-12-03T08:15:07+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3831,8 +5847,8 @@
       "health": "healthy",
       "count": 8,
       "latest_article": "2026-12-03T16:48:27+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3845,8 +5861,8 @@
       "health": "quiet",
       "count": 1,
       "latest_article": "2026-11-20T16:31:58+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3859,8 +5875,8 @@
       "health": "quiet",
       "count": 3,
       "latest_article": "2026-11-27T13:23:05+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3873,8 +5889,8 @@
       "health": "healthy",
       "count": 15,
       "latest_article": "2026-12-03T16:16:15+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3887,8 +5903,8 @@
       "health": "healthy",
       "count": 14,
       "latest_article": "2026-12-01T21:02:37+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -3901,13 +5917,209 @@
       "health": "healthy",
       "count": 15,
       "latest_article": "2026-12-03T18:03:37+00:00",
-      "last_checked": "2026-12-03T18:51:25.284896+00:00",
-      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "295885ae8782cf81",
+      "name": "The Record",
+      "type": "News",
+      "url": "https://therecord.media/feed",
+      "status": "ok",
+      "health": "healthy",
+      "count": 5,
+      "latest_article": "2026-12-03T17:45:00+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "81b0f7abff977893",
+      "name": "Dark Reading",
+      "type": "News",
+      "url": "https://www.darkreading.com/rss.xml",
+      "status": "ok",
+      "health": "healthy",
+      "count": 35,
+      "latest_article": "2026-12-03T09:00:00+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "3f95918a26d6e5c6",
+      "name": "SecurityWeek",
+      "type": "News",
+      "url": "https://www.securityweek.com/feed/",
+      "status": "ok",
+      "health": "healthy",
+      "count": 10,
+      "latest_article": "2026-12-03T16:51:28+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "58f714eec78101e0",
+      "name": "The Register — Security",
+      "type": "News",
+      "url": "https://www.theregister.com/security/headlines.atom",
+      "status": "ok",
+      "health": "healthy",
+      "count": 35,
+      "latest_article": "2026-12-03T16:33:38+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "678ed095150af8f8",
+      "name": "CyberScoop",
+      "type": "News",
+      "url": "https://cyberscoop.com/feed/",
+      "status": "ok",
+      "health": "healthy",
+      "count": 10,
+      "latest_article": "2026-12-03T18:38:52+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "beab471c53b4ce40",
+      "name": "CISA Cybersecurity Advisories",
+      "type": "Advisory",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "status": "ok",
+      "health": "healthy",
+      "count": 14,
+      "latest_article": "2026-12-02T12:00:00+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "419ff5893664104f",
+      "name": "UK NCSC",
+      "type": "Advisory",
+      "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+      "status": "ok",
+      "health": "healthy",
+      "count": 7,
+      "latest_article": "2026-12-03T12:00:00+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "22d915753dc418bb",
+      "name": "Fortinet Outbreak Alerts",
+      "type": "Advisory",
+      "url": "https://filestore.fortinet.com/fortiguard/rss/outbreakalert.xml",
+      "status": "ok",
+      "health": "healthy",
+      "count": 1,
+      "latest_article": "2026-12-01T07:00:00+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "018f5f5e3a87e24b",
+      "name": "The DFIR Report",
+      "type": "Research",
+      "url": "https://thedfirreport.com/feed/",
+      "status": "ok",
+      "health": "empty",
+      "count": 0,
+      "latest_article": null,
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "f758f0cb01f9f905",
+      "name": "Google Threat Intelligence",
+      "type": "Research",
+      "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
+      "status": "ok",
+      "health": "empty",
+      "count": 0,
+      "latest_article": null,
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "ae58849d0b5cc7a7",
+      "name": "Cisco Talos",
+      "type": "Research",
+      "url": "https://blog.talosintelligence.com/rss/",
+      "status": "ok",
+      "health": "healthy",
+      "count": 6,
+      "latest_article": "2026-12-03T11:00:00+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "20d80b882de80f9d",
+      "name": "Unit 42",
+      "type": "Research",
+      "url": "https://unit42.paloaltonetworks.com/feed/",
+      "status": "ok",
+      "health": "healthy",
+      "count": 9,
+      "latest_article": "2026-12-02T23:00:38+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "20241161f24d85d9",
+      "name": "Volexity Threat Research",
+      "type": "Research",
+      "url": "https://www.volexity.com/feed/",
+      "status": "ok",
+      "health": "empty",
+      "count": 0,
+      "latest_article": null,
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "7152508e7789b9fb",
+      "name": "SANS Internet Storm Center",
+      "type": "Research",
+      "url": "https://isc.sans.edu/rssfeed.xml",
+      "status": "ok",
+      "health": "healthy",
+      "count": 10,
+      "latest_article": "2026-12-03T16:26:17+00:00",
+      "last_checked": "2026-12-03T18:56:10.033802+00:00",
+      "last_success": "2026-12-03T18:56:10.033802+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     }
   ],
-  "checked": "2026-12-03T18:51:25.284896+00:00",
+  "checked": "2026-12-03T18:56:10.033802+00:00",
   "refreshing": false,
   "retention_days": 14,
   "max_articles_per_source": 250
