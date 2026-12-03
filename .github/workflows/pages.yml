@@ -1,0 +1,66 @@
+name: Refresh feeds and deploy Pages
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'site/data/articles.json'
+  schedule:
+    # Minute 17 avoids GitHub Actions' busiest top-of-hour queue.
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Test feed parser
+        run: python -m unittest discover -s tests -v
+
+      - name: Collect public RSS/Atom articles
+        run: python scripts/build_feed.py
+
+      # Persist the 14-day rolling article window across otherwise ephemeral runners.
+      - name: Save the feed archive
+        run: |
+          if ! git diff --quiet -- site/data/articles.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add site/data/articles.json
+            git commit -m 'chore: refresh public RSS archive [skip ci]'
+            git push origin HEAD:main
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload website artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./site
+
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4

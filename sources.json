@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "category": "News",
+      "enabled": true
+    },
+    {
+      "id": "thehackernews",
+      "name": "The Hacker News",
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "category": "News",
+      "enabled": true
+    },
+    {
+      "id": "securityweek",
+      "name": "SecurityWeek",
+      "url": "https://www.securityweek.com/feed/",
+      "category": "News",
+      "enabled": true
+    },
+    {
+      "id": "krebs",
+      "name": "Krebs on Security",
+      "url": "https://krebsonsecurity.com/feed/",
+      "category": "News",
+      "enabled": true
+    },
+    {
+      "id": "security-stackexchange",
+      "name": "Information Security Stack Exchange",
+      "url": "https://security.stackexchange.com/feeds",
+      "category": "Community Chatter",
+      "enabled": true
+    }
+  ]
+}

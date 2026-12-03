@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d20">
+  <meta name="description" content="SOC News Hub: a free, open-source cybersecurity news and community feed dashboard.">
+  <title>SOC News Hub — Neon Frequency</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="scan-lines" aria-hidden="true"></div>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Dashboard navigation">
+      <a class="brand" href="./" aria-label="SOC News Hub home">
+        <span class="brand-icon" aria-hidden="true">◈</span>
+        <span><strong>SOC<span class="accent">NEWS</span>HUB</strong><small>NEON FREQUENCY // PUBLIC EDITION</small></span>
+      </a>
+      <div class="nav-title">CHANNEL SELECT</div>
+      <nav class="nav-stack" aria-label="Article views">
+        <button type="button" class="nav active" data-tab="all"><span>◉</span> All Signals</button>
+        <button type="button" class="nav" data-tab="news"><span>▰</span> Cyber News</button>
+        <button type="button" class="nav" data-tab="community"><span>▤</span> Community Chatter</button>
+        <button type="button" class="nav" data-tab="saved"><span>☆</span> Saved Articles <span class="count" id="saved-count">0</span></button>
+      </nav>
+      <div class="nav-title extra-space">PERSONAL FREQUENCY</div>
+      <div class="side-group">
+        <label class="switch-label" for="mix-toggle">My Mix <input id="mix-toggle" type="checkbox" role="switch"><span class="switch-ui" aria-hidden="true"></span></label>
+        <p class="muted micro">Prioritize topics you follow without sharing your reading habits.</p>
+        <button class="side-button" id="preferences-button" type="button">⚙ Preferences &amp; sources</button>
+        <button class="side-button" id="backup-button" type="button">⇩ Export personal data</button>
+        <button class="side-button" id="import-button" type="button">⇧ Import personal data</button>
+        <input id="import-file" type="file" accept="application/json,.json" hidden>
+      </div>
+      <div class="sidebar-footer"><span class="status-dot"></span> PUBLIC SIGNAL FEED<br><span class="muted">No account. No telemetry. Your notes remain in this browser.</span></div>
+    </aside>
+
+    <main class="main-content" id="main-content">
+      <header class="topbar"><div class="topbar-left"><span class="eyebrow">INTELLIGENCE MONITOR / PUBLIC</span><span class="pulse">● FEEDS ACTIVE WHEN ONLINE</span></div><a href="https://github.com/CyberJay717/soc-news-hub" target="_blank" rel="noopener noreferrer" class="github-link">↗ GitHub</a></header>
+      <section class="hero" aria-labelledby="hero-heading"><div class="hero-glow" aria-hidden="true"></div><p class="eyebrow warm">/// OPEN SOURCE CYBERSECURITY SIGNALS</p><h1 id="hero-heading">Stay tuned to the<br><em>threat landscape.</em></h1><p class="hero-description">A focused stream of security news, research and community discussion. Built for analysts, available to everyone.</p><div class="hero-badge">COMMUNITY EDITION <span>◆</span> OPEN SOURCE</div></section>
+
+      <section class="stats" aria-label="Feed statistics"><div class="stat"><span class="stat-label">RECENT SIGNALS</span><strong id="stat-articles">0</strong></div><div class="stat"><span class="stat-label">ACTIVE SOURCES</span><strong id="stat-sources">0</strong></div><div class="stat"><span class="stat-label">SAVED LOCALLY</span><strong id="stat-saved">0</strong></div><div class="stat"><span class="stat-label">LAST REFRESH</span><strong id="stat-refreshed">—</strong></div></section>
+
+      <div class="workspace">
+        <section class="feed-area" aria-labelledby="feed-heading">
+          <div class="section-line"><div><p class="eyebrow">// SIGNAL STREAM</p><h2 id="feed-heading">Latest transmissions</h2></div><span class="section-count" id="result-count">0 results</span></div>
+          <div class="filters"><label class="search-wrap"><span aria-hidden="true">⌕</span><span class="sr-only">Search articles</span><input id="search" type="search" placeholder="Search signals, IOCs, topics..."></label><label class="source-select"><span class="sr-only">Filter by source</span><select id="source-filter"><option value="all">All sources</option></select></label><button type="button" id="refresh-button" class="refresh-button" title="Check the published feed again">↻ Refresh</button></div>
+          <p id="feed-message" class="feed-message" role="status">Loading public news signals...</p>
+          <div id="articles" class="article-list" aria-live="polite"></div>
+        </section>
+        <aside class="right-rail" aria-label="Signal insights">
+          <section class="rail-card"><div class="rail-title"><span class="signal-light"></span> LIVE FREQUENCY</div><h3>Trending topics</h3><p class="muted micro">Keyword activity in the latest 96 hours of published articles.</p><div id="trending-topics" class="trending"><p class="muted micro">Waiting for feed data...</p></div></section>
+          <section class="rail-card accent-card"><div class="rail-title">PERSONAL RADAR</div><h3>Your watchlist</h3><p class="muted micro">Use comma-separated terms to prioritize signals in My Mix.</p><div id="watchlist-chips" class="chips"></div><button type="button" id="watchlist-button" class="outline-button">Manage watchlist →</button></section>
+          <section class="rail-card"><div class="rail-title">ABOUT THIS PROJECT</div><p class="muted micro">This dashboard indexes short previews from public feeds. Full articles remain on the original publishers' websites.</p><a href="https://github.com/CyberJay717/soc-news-hub" target="_blank" rel="noopener noreferrer" class="text-link">Contribute on GitHub ↗</a></section>
+        </aside>
+      </div>
+      <footer class="footer">SOC NEWS HUB // NEON FREQUENCY <span>•</span> OPEN SOURCE PUBLIC EDITION <span>•</span> BUILT FOR CURIOUS DEFENDERS</footer>
+    </main>
+  </div>
+
+  <dialog id="note-dialog" class="modal"><form method="dialog" id="note-form"><p class="eyebrow">// PERSONAL NOTES</p><h2 id="note-heading">Article notes</h2><p id="note-article" class="muted micro"></p><label for="note-text" class="field-label">Your private note</label><textarea id="note-text" rows="8" placeholder="Detection ideas, follow-up reading, key takeaways..."></textarea><p class="micro muted">Stored only in this browser. Use Export personal data for a backup.</p><div class="modal-actions"><button type="button" id="note-cancel" class="secondary-button">Cancel</button><button type="submit" class="primary-button">Save note</button></div></form></dialog>
+  <dialog id="preferences-dialog" class="modal"><div><p class="eyebrow">// PERSONAL CONFIGURATION</p><h2>Preferences &amp; sources</h2><label for="watch-terms" class="field-label">Watchlist topics (comma separated)</label><textarea id="watch-terms" rows="3" placeholder="phishing, ransomware, detection engineering"></textarea><h3>Visible news sources</h3><p class="micro muted">Hide feeds on this device. To change shared public RSS feeds, edit sources.json in the GitHub repository.</p><div id="source-preferences" class="source-preferences"></div><div class="modal-actions"><button type="button" id="preferences-cancel" class="secondary-button">Cancel</button><button type="button" id="preferences-save" class="primary-button">Save preferences</button></div></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
