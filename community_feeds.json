@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Information Security Stack Exchange",
+    "type": "Community",
+    "url": "https://security.stackexchange.com/feeds"
+  },
+  {
+    "name": "Lobsters — Security",
+    "type": "Community",
+    "url": "https://lobste.rs/t/security.rss"
+  },
+  {
+    "name": "MalwareTips Forums",
+    "type": "Community",
+    "url": "https://malwaretips.com/forums/-/index.rss"
+  },
+  {
+    "name": "Wilders Security Forums",
+    "type": "Community",
+    "url": "https://www.wilderssecurity.com/forums/-/index.rss"
+  },
+  {
+    "name": "Hacker News — Cybersecurity",
+    "type": "Community",
+    "url": "https://hnrss.org/newest?q=cybersecurity"
+  },
+  {
+    "name": "Infosec.Exchange — #infosec",
+    "type": "Community",
+    "url": "https://infosec.exchange/tags/infosec.rss"
+  }
+]

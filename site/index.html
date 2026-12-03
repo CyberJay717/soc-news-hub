@@ -3,64 +3,836 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090d20">
-  <meta name="description" content="SOC News Hub: a free, open-source cybersecurity news and community feed dashboard.">
-  <title>SOC News Hub — Neon Frequency</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./app.js" defer></script>
+  <meta name="theme-color" content="#080b19">
+  <meta name="description" content="Open-source security operations news and community intelligence dashboard.">
+  <title>SOC News Hub // Neon Frequency | Community Pages</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080a17;
+      --bg-deep: #060713;
+      --panel: #101329;
+      --panel-dark: #0c0f21;
+      --panel-hover: #171b39;
+      --edge: #303454;
+      --edge-bright: #5c4879;
+      --text: #f1efff;
+      --muted: #9b9cb9;
+      --cyan: #59f4f0;
+      --pink: #ff59be;
+      --gold: #ffc67a;
+      --green: #75efbc;
+      --mono: "Consolas", "Lucida Console", "Courier New", monospace;
+      --sans: "Segoe UI", "Trebuchet MS", Arial, sans-serif;
+    }
+    * {box-sizing: border-box}
+    html {scroll-behavior: smooth}
+    body {margin:0; min-width:320px; background:var(--bg); color:var(--text); font:14px/1.5 var(--sans); overflow-x:hidden}
+    body::before {content:""; position:fixed; inset:0; z-index:-2; pointer-events:none; background: radial-gradient(ellipse at 88% 2%, #6230664a 0%, transparent 42%), radial-gradient(ellipse at 16% 110%, #1339634d 0%, transparent 48%), var(--bg)}
+    body::after {content:""; position:fixed; inset:0; z-index:20; pointer-events:none; opacity:.1; background:repeating-linear-gradient(to bottom, transparent 0, transparent 3px, #b0ffff24 4px, transparent 5px)}
+    button,input,select {font:inherit}
+    button {cursor:pointer}
+    a {color:inherit; text-decoration:none}
+    a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible {outline:2px solid var(--cyan); outline-offset:3px}
+    .skip {position:absolute; top:-80px; left:12px; z-index:30; background:var(--cyan); color:#07111c; padding:10px}
+    .skip:focus {top:12px}
+    .shell {min-height:100vh; display:grid; grid-template-columns:250px minmax(0,1fr)}
+    .sidebar {position:sticky;top:0;height:100vh; display:flex;flex-direction:column;padding:31px 17px 22px; background:linear-gradient(180deg,#101128 0%,#0b0e20 72%,#0b1024 100%);border-right:1px solid #49416b;box-shadow:8px 0 50px #05051080; z-index:5}
+    .brand {display:flex;align-items:center;gap:12px;margin:1px 6px 41px}
+    .brand-icon {display:grid;place-items:center;width:48px;height:48px;flex:none;color:#081023;font:900 19px/1 var(--mono); background:linear-gradient(135deg,var(--cyan),#5ba8ff);clip-path:polygon(0 0,85% 0,100% 15%,100% 100%,15% 100%,0 85%); box-shadow:0 0 22px #59f4f044}
+    .brand-name {font:800 18px/.95 var(--sans);letter-spacing:.6px}
+    .brand-name b {display:block;color:var(--cyan);letter-spacing:3px;font:700 11px var(--mono);margin-top:8px}
+    .side-heading,.eyebrow,.section-kicker,.micro,.topbar,.tag,.pill,.panel-caption,.stat-label,.source-status,.filter-label {font-family:var(--mono);text-transform:uppercase;letter-spacing:1.25px}
+    .side-heading {margin:0 12px 13px;color:#777eab;font-size:10px}
+    .navs {display:grid;gap:8px}
+    .nav {position:relative;width:100%;min-height:45px;display:flex;align-items:center;gap:12px;padding:0 12px;text-align:left;color:#a7a9c9;border:1px solid transparent;background:transparent;border-radius:7px;transition:background .2s,border-color .2s,color .2s}
+    .nav-num {color:#75749b;font:11px var(--mono);letter-spacing:0}
+    .nav:hover {color:#fff;background:#191d38}
+    .nav.active {color:var(--text);background:linear-gradient(90deg,#1b2942,#251c41);border-color:#4b537d;box-shadow:inset 3px 0 0 var(--pink),0 0 24px #eb53bf13}
+    .nav.active .nav-num {color:var(--pink)}
+    .sidebar-bottom {margin-top:auto}
+    .cassette {position:relative;overflow:hidden;padding:15px;border:1px solid #6f428a;background:linear-gradient(135deg,#271936,#12162e);clip-path:polygon(0 0,calc(100% - 13px) 0,100% 13px,100% 100%,0 100%)}
+    .cassette .tape-title {font:700 11px var(--mono);color:var(--pink);letter-spacing:2px}
+    .cassette .tape-body {font-size:12px;color:#bcb3d5;line-height:1.65;margin-top:9px}
+    .cassette::after {content:"//";position:absolute;right:12px;top:10px;font:700 22px var(--mono);color:#ff58c766}
+    .internal {margin:18px 7px 0;font:10px var(--mono);letter-spacing:1px;color:#858baa}
+    .main {width:100%;max-width:1640px;min-width:0;padding:0 clamp(22px,3vw,54px) 65px;margin:auto}
+    .topbar {min-height:65px;border-bottom:1px solid #36334f;display:flex;justify-content:space-between;gap:12px;align-items:center;color:#999bc3;font-size:10px}
+    .topbar strong {color:#d5d5ec;font-weight:600}
+    .topright {display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+    .topright .separate {height:15px;width:1px;background:#47415e}
+    .status-dot {display:inline-block;height:7px;width:7px;border-radius:50%;vertical-align:1px;margin-right:6px;background:#f3b561;box-shadow:0 0 10px #f3b56177}
+    .status-dot.online {background:var(--green);box-shadow:0 0 10px #75efbc9c}
+    .status-dot.offline {background:#ff7f9d;box-shadow:0 0 10px #ff7f9d75}
+    .hero {min-height:214px;display:flex;align-items:center;justify-content:space-between;gap:24px;position:relative;isolation:isolate;padding:31px 34px 30px;overflow:hidden;margin-top:27px;border:1px solid #755488;background:linear-gradient(105deg,#1d1732 2%,#181532 44%,#321637 100%);border-radius:8px;box-shadow:0 0 0 1px #aa55df15,inset 0 0 44px #0806134d,0 12px 35px #03030b55}
+    .hero::before {content:"";position:absolute;inset:0;z-index:-2;opacity:.45;background:linear-gradient(transparent 55%,#ff4eae15), repeating-linear-gradient(90deg,transparent 0,transparent 52px,#f762be12 53px,#f762be12 54px)}
+    .hero::after {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#15132a 3%,transparent 65%)}
+    .eyebrow {font-size:10px;font-weight:700;color:var(--cyan);letter-spacing:2.4px}
+    h1 {margin:10px 0 6px;font-size:clamp(28px,3.6vw,53px);line-height:1.02;letter-spacing:-1.8px;text-transform:uppercase;font-weight:900}
+    h1 .highlight {color:var(--pink);text-shadow:0 0 24px #fa4bb64a}
+    .hero-copy {position:relative;z-index:1;max-width:760px}
+    .hero-copy p {margin:13px 0 0;color:#c0bdd7;font-size:13px;max-width:540px}
+    .hero-visual {width:260px;height:166px;position:relative;flex-shrink:0;margin-right:24px;transform:translateY(5px)}
+    .sun {position:absolute;inset:2px 50px 26px 53px;border-radius:50%;background:linear-gradient(to bottom,#ffd483 4%,#ff9a8b 39%,#ef57be 77%,#b842dd 100%);box-shadow:0 0 42px #ff62af78}
+    .sun::after {content:"";position:absolute;inset:53% 0 0;background:repeating-linear-gradient(to bottom,transparent 0 9px,#251337 10px 14px);border-radius:0 0 100% 100%}
+    .mountain {position:absolute;inset:auto 0 24px;height:50px;background:#14132b;clip-path:polygon(0 100%,0 73%,18% 58%,31% 74%,51% 33%,63% 68%,83% 42%,100% 80%,100% 100%)}
+    .grid-horizon {position:absolute;bottom:0;left:-20px;right:-20px;height:48px;background:repeating-linear-gradient(90deg,transparent 0,transparent 25px,#d34aaa 26px,#d34aaa 27px),repeating-linear-gradient(0deg,transparent 0,transparent 10px,#d34aaa 11px,#d34aaa 12px); transform:perspective(90px) rotateX(40deg); transform-origin:bottom;opacity:.8;filter:drop-shadow(0 0 3px #fa5db3)}
+    .hero-stamp {position:absolute;right:19px;top:12px;font:9px var(--mono);color:#e8a0d4;letter-spacing:1.4px;opacity:.7}
+    .section-heading {display:flex;align-items:center;justify-content:space-between;gap:12px;margin:26px 0 12px;flex-wrap:wrap}
+    .section-kicker {color:#858dbb;font-size:11px}
+    .last-updated {font:11px var(--mono);color:#939cbe;text-align:right}
+    .stats {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+    .stat {position:relative;overflow:hidden;min-height:108px;padding:16px 18px 15px;border:1px solid #373657;border-radius:7px;background:linear-gradient(130deg,#151932,#10152a);box-shadow:inset 0 1px 0 #f2b8ff07}
+    .stat::before {content:"";position:absolute;top:0;left:0;width:67px;height:2px;background:var(--stat-accent,var(--cyan));box-shadow:0 0 14px var(--stat-accent,var(--cyan))}
+    .stat-label {font-size:10px;color:#a0a4c3}
+    .stat-main {display:flex;align-items:end;gap:11px;margin:4px 0 0}
+    .stat-number {display:block;font:700 clamp(25px,2.3vw,34px)/1.4 var(--mono);color:var(--text)}
+    .stat-icon {font:700 11px var(--mono);color:var(--stat-accent,var(--cyan));letter-spacing:1px; transform:translateY(-12px)}
+    .stat:nth-child(2) {--stat-accent:#b99afc}.stat:nth-child(3) {--stat-accent:var(--pink)}.stat:nth-child(4) {--stat-accent:var(--green)}
+    .feed-area {margin-top:29px}
+    .area-heading {display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:14px}
+    .area-heading h2 {margin:0;font:800 21px var(--sans);letter-spacing:.2px;text-transform:uppercase}
+    .area-heading h2::before {content:"/";color:var(--pink);margin-right:11px}
+    .area-sub {color:#a5a3bf;font-size:12px;margin:6px 0 0 19px}
+    .actions {display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+    .btn {border:1px solid #7c537f;color:#f4d7f1;background:#251b37;padding:10px 13px;border-radius:6px;font:700 11px var(--mono);text-transform:uppercase;letter-spacing:1px;transition:transform .15s,background .15s,box-shadow .15s}
+    .btn:hover {background:#3c254d;box-shadow:0 0 17px #fb5ac225}
+    .btn:active {transform:translateY(1px)}
+    .btn:disabled {opacity:.5;cursor:wait}
+    .btn.primary {border-color:var(--pink);background:linear-gradient(120deg,#fa51ae,#c03bba);color:#130b1e;box-shadow:0 0 20px #ff59be32}
+    .btn.primary:hover {background:linear-gradient(120deg,#ff84ce,#da50d2)}
+    .btn.secondary {background:#11182e;border-color:#397b98;color:var(--cyan)}
+    .btn.secondary:hover {background:#182c44}
+    .filters {display:grid;grid-template-columns:minmax(180px,1fr) 185px 150px;gap:10px;margin:0 0 16px}
+    .search-wrap {position:relative}
+    .search-glyph {position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--cyan);font:18px var(--mono)}
+    .field {width:100%;min-height:44px;padding:10px 13px;color:#ecedff;background:#0d1227;border:1px solid #474360;border-radius:6px;outline-offset:2px}
+    .field:focus {border-color:var(--cyan);box-shadow:0 0 0 2px #54f4f01f}
+    .field::placeholder {color:#8183a4}
+    .search-wrap .field {padding-left:44px}
+    .workspace {display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:17px;align-items:start}
+    .panel {border:1px solid #373958;background:linear-gradient(180deg,#13172e,#101329);border-radius:7px;overflow:hidden;box-shadow:0 8px 27px #03051022}
+    .panel-header {padding:16px 20px;border-bottom:1px solid #363653;display:flex;align-items:center;justify-content:space-between;gap:14px;background:#1a193596}
+    .panel-header h3 {margin:0;font:700 12px var(--mono);text-transform:uppercase;letter-spacing:1.3px;color:#e9e4fc}
+    .panel-caption {font-size:10px;color:#8387a9;white-space:nowrap}
+    .feed {min-height:260px}
+    .item {position:relative;padding:22px 24px 20px;border-bottom:1px solid #32334e;transition:background .16s}
+    .item:last-child {border-bottom:none}
+    .item:hover {background:linear-gradient(90deg,#22204494,#11172c00)}
+    .item:hover::before {content:"";position:absolute;left:0;top:16px;bottom:16px;width:2px;background:var(--pink);box-shadow:0 0 11px var(--pink)}
+    .item-meta {display:flex;align-items:center;gap:10px 12px;flex-wrap:wrap;font:11px var(--mono);color:#a3a7c5}
+    .pill {font-size:9px;font-weight:700;letter-spacing:.9px;color:#66ecee;border:1px solid #327a8b;background:#1030404d;padding:4px 8px;border-radius:4px}
+    .pill.community {color:#ffa9cb;border-color:#975273;background:#50244355}
+    .pill.advisory {color:#ffcd85;border-color:#a17242;background:#51392355}
+    .item h4 {font:750 17px/1.4 var(--sans);letter-spacing:-.2px;margin:11px 0 7px}
+    .item h4 a:hover {color:var(--cyan);text-decoration:underline;text-decoration-color:#5bf4e77b;text-underline-offset:4px}
+    .summary {color:#adb0cc;font-size:13px;line-height:1.65;margin:0 0 14px;max-width:100ch}
+    .item-bottom {display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+    .tags {display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+    .tag {border:1px solid #403b65;background:#26213f;color:#c7b8ef;padding:3px 8px;border-radius:3px;font-size:9px;letter-spacing:.45px}
+    .save-btn {border:1px solid #535071;background:#201e38;color:#cbbde8;border-radius:5px;padding:6px 10px;font:11px var(--mono);white-space:nowrap}
+    .save-btn:hover {border-color:var(--pink);color:#fff}
+    .save-btn.saved {border-color:#b760a5;color:#ff9bd0;background:#3a1c3b}
+    .rail {display:grid;gap:16px}
+    .health-item {display:flex;justify-content:space-between;align-items:center;gap:9px;padding:13px 16px;border-bottom:1px solid #30314d}
+    .health-item:last-child {border:0}
+    .source-name {font-size:12px;color:#d3d2ea;min-width:0;overflow-wrap:anywhere}
+    .source-status {font-size:9px;white-space:nowrap;letter-spacing:.3px;color:#ec979e}
+    .source-status.ok {color:var(--green)}
+    .source-status.error {color:#ff92aa}
+    .source-status::before {content:"●";font-size:8px;margin-right:6px}
+    .topic-item {display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;background:transparent;border:none;padding:9px 0;color:#cccde6;text-align:left;font-size:12px}
+    .topic-item:hover .topic-name {color:var(--cyan)}
+    .topic-list {padding:11px 17px 16px}
+    .topic-progress {height:3px;border-radius:3px;background:#292947;margin-top:6px;overflow:hidden}
+    .topic-progress i {display:block;height:100%;background:linear-gradient(90deg,#58f1f0,#ad78e9);border-radius:3px}
+    .topic-name {flex:1}
+    .topic-count {font:11px var(--mono);color:#98e5e4}
+    .rail-note {padding:0 4px 0 2px;color:#9296b9;font:11px/1.8 var(--mono)}
+    .rail-note b {color:var(--gold);font-weight:500}
+    .empty {padding:43px 23px;text-align:center;color:#aaaacb;font:12px/1.85 var(--mono)}
+    .empty strong {display:block;color:#e7ddf9;font-size:13px;margin-bottom:8px}
+    .footer {border-top:1px solid #332e4e;margin-top:35px;padding-top:18px;font:10px var(--mono);letter-spacing:1px;color:#777da3;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .fx-off::after {display:none}
+    .fx-off .sun {box-shadow:none}
+    .fx-off .hero,.fx-off .stat,.fx-off .btn.primary,.fx-off .item:hover::before {box-shadow:none}
+    @media(max-width:1170px) {.shell{grid-template-columns:210px minmax(0,1fr)}.sidebar{padding-left:12px;padding-right:12px}.workspace{grid-template-columns:minmax(0,1fr) 265px}.hero-visual{width:190px;margin-right:0}.sun{left:25px;right:25px}}
+    @media(max-width:960px) {.workspace{grid-template-columns:1fr}.rail{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.rail-note{grid-column:1 / -1}.hero-visual{width:165px}.sun{left:18px;right:18px}}
+    @media(max-width:760px) {.shell{display:block}.sidebar{height:auto;position:relative;padding:15px;box-shadow:none}.brand{margin:0 4px 16px}.side-heading,.sidebar-bottom{display:none}.navs{display:flex;overflow-x:auto;gap:6px;padding-bottom:4px}.nav{width:auto;min-width:max-content;padding:0 12px;min-height:39px}.nav-num{display:none}.main{padding:0 17px 35px}.topbar{min-height:54px}.hero{margin-top:20px;padding:24px;min-height:175px}.hero-visual{width:110px;opacity:.72}.sun{inset:20px 0 32px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:minmax(0,1fr) 155px}.filters select:last-child{grid-column:1 / -1}.stat{min-height:92px}.stat-number{font-size:28px}}
+    @media(max-width:540px) {.hero-visual{display:none}.hero{min-height:168px}.hero-stamp{font-size:8px}.topright .separate,#clock{display:none}.rail{grid-template-columns:1fr}.area-heading h2{font-size:18px}.filters{grid-template-columns:1fr}.filters select:last-child{grid-column:auto}.item{padding:19px 16px}.panel-header{padding:14px}.actions{width:100%}.actions .btn{flex:1}.section-heading{align-items:start}.last-updated{text-align:left}}
+
+    /* Phase 1.2 // Source filter + persistent source manager */
+    .filters {grid-template-columns:minmax(180px,1fr) minmax(145px,175px) minmax(145px,185px) 145px}
+    .filter-strip {display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:-3px 0 14px;min-height:0}
+    .filter-strip[hidden] {display:none}
+    .active-filter {display:inline-flex;align-items:center;gap:9px;background:#173044;border:1px solid #3a9dba;color:var(--cyan);border-radius:5px;padding:6px 10px;font:11px var(--mono)}
+    .active-filter button {border:none;color:#081622;background:var(--cyan);padding:1px 6px;border-radius:3px;font:bold 13px var(--mono);cursor:pointer}
+    .source-link {background:none;border:0;padding:2px 0;color:var(--cyan);font:inherit;text-align:left;cursor:pointer;overflow-wrap:anywhere}
+    .source-link:hover {color:#fff;text-decoration:underline;text-underline-offset:3px}
+    .source-link[aria-pressed="true"] {color:var(--pink);text-decoration:underline;text-underline-offset:4px}
+    .health-item.active-source {background:#27213e;border-left:3px solid var(--pink);padding-left:13px}
+    .source-health-name {min-width:0;flex:1}
+    .panel-header .tiny-btn {font:700 10px var(--mono);letter-spacing:.5px;color:var(--cyan);border:1px solid #33748d;background:#123044;padding:5px 8px;border-radius:4px}
+    .panel-header .tiny-btn:hover {background:#1e415b;color:#fff}
+    .sources-dialog {background:#0b1025;color:var(--text);border:1px solid #b263b3;box-shadow:0 0 0 1px #ff73d826,0 22px 80px #000b;max-width:760px;width:min(calc(100% - 25px),760px);max-height:min(90vh,910px);padding:0;border-radius:9px}
+    .sources-dialog::backdrop {background:#020411cf;backdrop-filter:blur(5px)}
+    .dialog-header {display:flex;justify-content:space-between;align-items:start;gap:12px;padding:22px 25px 19px;background:linear-gradient(120deg,#221b42,#2d1940);border-bottom:1px solid #584274}
+    .dialog-eyebrow {font:700 10px var(--mono);letter-spacing:1.7px;color:var(--cyan)}
+    .dialog-header h2 {font:800 22px var(--sans);margin:5px 0 0;text-transform:uppercase;letter-spacing:.3px}
+    .dialog-close {color:#ffc2e4;background:#2d2144;border:1px solid #8a588b;border-radius:5px;padding:6px 12px;font:bold 16px var(--mono)}
+    .dialog-body {padding:21px 25px 28px;overflow-y:auto;max-height:calc(90vh - 95px)}
+    .dialog-subheading {font:700 11px var(--mono);letter-spacing:1.2px;color:var(--pink);text-transform:uppercase;margin:0 0 10px}
+    .dialog-help {font:12px/1.65 var(--sans);color:#b7b7d3;margin:7px 0 17px}
+    .manager-list {border:1px solid #3a3a5c;border-radius:6px;overflow:hidden;margin-bottom:24px}
+    .manager-row {display:flex;align-items:center;gap:12px;justify-content:space-between;padding:11px 13px;background:#131831;border-bottom:1px solid #30314f}
+    .manager-row:last-child {border:0}
+    .manager-name {font-weight:650;font-size:13px;overflow-wrap:anywhere}
+    .manager-url {font:11px var(--mono);color:#929bbf;overflow-wrap:anywhere}
+    .manager-type {font:10px var(--mono);color:#eeb7f5}
+    .manager-remove {flex:none;background:#341d32;border:1px solid #9e557d;color:#ffc4e6;padding:7px 10px;font:bold 11px var(--mono);border-radius:4px}
+    .manager-remove:hover {background:#65304c;color:#fff}
+    .manager-row .manager-info {min-width:0}
+    .manager-form {display:grid;gap:13px;padding:17px;border:1px solid #3f4265;background:#141b34;border-radius:6px}
+    .manager-form-grid {display:grid;grid-template-columns:minmax(0,1fr) 145px;gap:12px}
+    .manager-form label {display:grid;gap:6px;font:700 10px var(--mono);letter-spacing:1px;color:#c8c6eb;text-transform:uppercase}
+    .manager-form label.full {grid-column:1 / -1}
+    .manager-form .field {min-width:0;text-transform:none;letter-spacing:normal;font:13px var(--sans)}
+    .manager-form .form-foot {display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+    .manager-alert {min-height:0;margin-top:13px;font:12px var(--mono);color:#90eac5}
+    .manager-alert.error {color:#ff9fb5}
+    .hint {font:11px/1.6 var(--sans);color:#9ca6ca}
+    .manager-token {padding-top:12px;border-top:1px dashed #4a456d}
+    .hidden {display:none!important}
+    @media(max-width:1170px) {.filters{grid-template-columns:minmax(160px,1fr) 150px 150px}.filters #sort{grid-column:2 / 4}}
+    @media(max-width:760px) {.filters{grid-template-columns:minmax(0,1fr) minmax(130px,160px)}.filters #sort{grid-column:auto}}
+    @media(max-width:540px) {.filters{grid-template-columns:1fr}.filters #sort{grid-column:auto}.manager-form-grid{grid-template-columns:1fr}.manager-form label.full{grid-column:auto}.dialog-header{padding:19px 16px}.dialog-body{padding:15px}.manager-row{align-items:start}}
+
+    /* Phase 1.3 // Trend radar, read tracking and source freshness */
+    .review-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px 17px;padding:11px 19px;border-bottom:1px solid #363653;background:#0e142b}
+    .unread-choice{display:inline-flex;align-items:center;gap:8px;font:700 10px var(--mono);color:var(--cyan);letter-spacing:.8px;cursor:pointer}
+    .unread-choice input{width:16px;height:16px;accent-color:var(--pink);cursor:pointer}
+    .unread-counter{font:10px var(--mono);color:#abb5d5;letter-spacing:.6px}
+    .review-tools .tiny-btn{margin-left:auto;font:700 10px var(--mono);letter-spacing:.4px;border-radius:4px;border:1px solid #526a87;color:#d6e6ff;background:#18233b;padding:7px 9px}
+    .review-tools .tiny-btn:hover{border-color:var(--cyan);color:var(--cyan)}
+    .review-tools .tiny-btn:disabled{opacity:.45;cursor:default}
+    .item.unread{border-left:3px solid #4bdfe3;padding-left:21px}
+    .unread-label{display:inline-flex;align-items:center;gap:6px;font:700 9px var(--mono);color:var(--cyan);letter-spacing:.6px}
+    .unread-label::before{content:"";width:6px;height:6px;background:var(--cyan);border-radius:50%;box-shadow:0 0 9px #59f4f088}
+    .read-label{color:#747e9f;font:9px var(--mono);letter-spacing:.6px}
+    .read-btn{border:1px solid #405b76;background:#18233a;color:#bbdcf5;border-radius:5px;padding:6px 10px;font:11px var(--mono)}
+    .read-btn:hover{border-color:var(--cyan);color:#fff}
+    .read-btn.read{color:#9498b7;border-color:#393c57;background:#1b1d34}
+    .card-actions{display:flex;gap:7px;flex-wrap:wrap}
+    .trend-label{display:inline-flex;align-items:center;gap:5px;border:1px solid #a15d7e;background:#51233d;color:#ffbfdb;border-radius:4px;padding:3px 7px;font:700 10px var(--mono);letter-spacing:.35px}
+    .trend-list{padding:7px 10px 10px}
+    .trend-entry{display:block;width:100%;text-align:left;padding:12px 9px;background:transparent;border:1px solid transparent;border-bottom-color:#323551;color:#dfe5ff;border-radius:4px}
+    .trend-entry:hover,.trend-entry.active{background:#2c213e;border-color:#8b528e}
+    .trend-count{display:block;color:var(--pink);font:700 10px var(--mono);letter-spacing:1px;margin-bottom:5px}
+    .trend-title{font:650 12px/1.5 var(--sans);display:block;overflow-wrap:anywhere}
+    .trend-sources{display:block;color:#929abf;font:10px/1.6 var(--mono);margin-top:5px}
+    .trend-disclaimer{font:10px/1.55 var(--mono);color:#8d96b9;margin:0;padding:4px 16px 15px}
+    .source-health-summary{padding:10px 15px;border-bottom:1px solid #363653;background:#131a32;font:10px/1.6 var(--mono);color:#aab5d8}
+    .source-summary-good{color:var(--green)}.source-summary-warn{color:var(--gold)}.source-summary-error{color:#ff92aa}
+    .source-health-detail{min-width:0;flex:1}
+    .source-health-meta{font:10px/1.6 var(--mono);color:#929bbd;margin-top:3px;overflow-wrap:anywhere}
+    .source-status.quiet{color:var(--gold)}.source-status.undated{color:#9cb6d7}.source-status.empty{color:#c3a8d6}.source-status.pending{color:#aeb3cf}
+    .health-item{align-items:flex-start}
+    .health-item .source-health-name{max-width:100%}
+    @media(max-width:540px){.review-tools{padding:10px 13px}.review-tools .tiny-btn{margin-left:0;width:100%}.item.unread{padding-left:13px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+    /* Phase 1.5 // watch frequencies, personal filtering and saved-article library */
+    textarea.field{resize:vertical;min-height:90px;font:13px/1.6 var(--sans)}
+    .watch-label{display:inline-flex;align-items:center;gap:5px;border:1px solid #cb9c58;background:#47311c91;color:#ffd795;border-radius:4px;padding:3px 7px;font:700 10px var(--mono);letter-spacing:.3px}
+    .watch-hit{box-shadow:inset 3px 0 0 #ffca7a55}
+    .nav-count{color:var(--gold);font:700 11px var(--mono);margin-left:2px}
+    .watch-summary{padding:13px 16px 7px;color:#d5cbea;font:11px/1.5 var(--mono)}
+    .watch-list{padding:0 12px 10px;display:grid;gap:6px}
+    .watch-frequency{width:100%;padding:9px 10px;border:1px solid #454063;border-radius:5px;background:#18182f;color:#e8e3f9;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:10px;font:11px var(--mono);overflow-wrap:anywhere}
+    .watch-frequency:hover,.watch-frequency.active{border-color:var(--gold);color:var(--gold);background:#2b2437}
+    .watch-frequency .frequency-count{color:var(--gold);white-space:nowrap}
+    .watch-disclaimer{margin:4px 15px 14px;color:#9496b7;font:10px/1.7 var(--mono)}
+    .compact-dialog{max-width:690px}
+    .watch-form{display:flex;align-items:end;gap:12px;margin-bottom:10px}
+    .watch-input-label{flex:1;min-width:0;color:var(--cyan);text-transform:uppercase;letter-spacing:.5px;font:700 11px/1.8 var(--mono)}
+    .watch-manager-list{margin-top:18px}
+    .watch-manager-entry{padding:12px 13px;display:flex;gap:15px;justify-content:space-between;align-items:center;border-bottom:1px solid #414061}
+    .watch-manager-entry strong{font:13px var(--mono);color:#f4ebff;overflow-wrap:anywhere}
+    .watch-manager-entry span{color:#b7b5cf;font:11px var(--mono);margin-left:8px}
+    .watch-manager-entry button,.saved-remove{padding:7px 9px;font:11px var(--mono);color:#ffa6cb;border:1px solid #884f72;background:#372139;border-radius:4px;flex-shrink:0}
+    .saved-tools{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 19px;background:#17203a;border-bottom:1px solid #373958}
+    .saved-tools[hidden]{display:none}
+    .saved-tools .hint{flex:1;min-width:170px}
+    .saved-tool-actions{display:flex;gap:8px;flex-wrap:wrap}
+    .saved-note-btn{border:1px solid #4d7190;color:#94e9f0;background:#172638;border-radius:5px;padding:6px 10px;font:11px var(--mono);white-space:nowrap}
+    .saved-note-btn:hover{border-color:var(--cyan)}
+    .saved-note-preview{margin:10px 0;padding:10px 12px;border-left:2px solid var(--cyan);background:#14233a;color:#b8dee4;white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.5 var(--sans)}
+    .personalize-list{display:grid;gap:7px;margin:14px 0 18px;max-height:320px;overflow:auto}
+    .personalize-row{display:flex;justify-content:space-between;align-items:center;gap:13px;background:#181a34;border:1px solid #46405e;border-radius:5px;padding:11px 13px;font:12px var(--mono);cursor:pointer}
+    .personalize-row small{display:block;color:#aaa9cb;margin-top:5px}
+    .personalize-row input{width:19px;height:19px;accent-color:#64f2e8;flex-shrink:0}
+    .saved-editor{max-width:680px}
+    .saved-editor .field{min-height:125px;resize:vertical}
+    .saved-editor-title{font:700 15px/1.45 var(--sans);margin:5px 0 15px;overflow-wrap:anywhere}
+    .saved-export-actions{display:flex;gap:9px;flex-wrap:wrap;justify-content:flex-end;margin-top:17px}
+    .saved-export-actions button:disabled,.saved-tool-actions button:disabled{opacity:.4;cursor:not-allowed}
+    @media(max-width:540px){.watch-form{flex-direction:column;align-items:stretch}.watch-form .btn{width:100%}.saved-export-actions .btn{flex:1}.watch-manager-entry{align-items:start}.watch-manager-entry span{display:block;margin:3px 0}.saved-tool-actions{width:100%}.saved-tool-actions .btn{flex:1}}
+
+    /* Phase 1.6 // personal frequencies */
+    .mix-summary{padding:13px 15px 7px;color:#c9cbe8;font:11px/1.65 var(--mono)}
+    .mix-tags{display:flex;flex-wrap:wrap;gap:6px;padding:2px 14px 8px}
+    .mix-tag{border:1px solid #5b4c84;background:#221d3c;color:#b7f1f3;border-radius:4px;padding:4px 7px;font:10px var(--mono)}
+    .mix-rail-foot{padding:5px 14px 2px}.mix-rail-foot button{width:100%;text-align:center}
+    .preferred-topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0 22px}
+    .preferred-topic{display:flex;align-items:center;gap:10px;min-height:42px;padding:9px 10px;background:#181a34;border:1px solid #46405e;border-radius:5px;color:#e2dff8;font:11px/1.35 var(--mono);cursor:pointer}
+    .preferred-topic:has(input:checked){border-color:#57d5dc;background:#193046}
+    .preferred-topic input{width:17px;height:17px;flex:none;accent-color:var(--cyan)}
+    .mute-form{display:flex;gap:8px;align-items:stretch;margin:9px 0}
+    .mute-form input{min-width:0;flex:1}.mute-form button{white-space:nowrap}
+    .mute-chips{display:flex;gap:7px;flex-wrap:wrap;margin:9px 0 21px}
+    .mute-chip{display:inline-flex;gap:8px;align-items:center;padding:6px 8px;border:1px solid #865e83;background:#2a203a;border-radius:5px;color:#ffc6ed;font:11px var(--mono)}
+    .mute-chip button{background:transparent;color:#ffdbe8;border:0;border-radius:2px;font:700 15px var(--mono);padding:0 3px}
+    .mute-chip button:hover{color:var(--cyan)}
+    .muted-counter{font:10px var(--mono);color:#e3accf}
+    .unread-choice[hidden],.muted-counter[hidden]{display:none!important}
+    .personal-match{display:inline-flex;border:1px solid #478f9c;background:#183943;border-radius:4px;color:#a5eff5;padding:3px 7px;font:700 10px var(--mono)}
+    .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+    @media(max-width:540px){.preferred-topics{grid-template-columns:1fr}.mute-form{flex-direction:column}.mute-form button{width:100%}.mix-rail-foot button{width:100%}}
+    /* Phase 1.7 // subtle original arcade-themed decorative treatment */
+    .nav-num{display:grid;place-items:center;width:19px;min-width:19px;font:16px/1 "Segoe UI Emoji",sans-serif;filter:drop-shadow(0 0 3px #fc58ba7e);transform-origin:center}
+    .nav:hover .nav-num,.nav.active .nav-num{animation:arcade-bop 1.8s ease-in-out infinite}
+    @keyframes arcade-bop{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+    ::-webkit-scrollbar{width:12px;height:12px}
+    ::-webkit-scrollbar-track{background:#0b0e20;border-left:1px solid #484268}
+    ::-webkit-scrollbar-thumb{border:3px solid #101226;border-radius:8px;background:linear-gradient(180deg,#ff59be,#56edf5,#c780fc)}
+    *{scrollbar-color:#8d66bb #101226;scrollbar-width:thin}
+    .arcade-scroll-sprite{position:fixed;z-index:8;right:10px;top:90px;transform:translateY(var(--scroll-y,0px));pointer-events:none;font:23px/1 "Segoe UI Emoji",sans-serif;filter:drop-shadow(0 0 5px #55e9ff);transition:transform .15s ease-out;opacity:.83}
+    .arcade-scroll-sprite::after{content:"✦";position:absolute;color:var(--cyan);font-size:11px;top:4px;right:-6px;animation:arcade-fire 1.5s ease-in-out infinite}
+    @keyframes arcade-fire{0%,100%{transform:translate(0,0);opacity:.4}50%{transform:translate(5px,-1px);opacity:1}}
+    .fx-off .arcade-scroll-sprite{display:none}
+    .identity-tag{color:var(--cyan);font-size:10px;letter-spacing:.3px;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .source-status.rate_limited{color:var(--gold)}
+    @media(prefers-reduced-motion:reduce){.nav:hover .nav-num,.nav.active .nav-num,.arcade-scroll-sprite::after{animation:none!important}.arcade-scroll-sprite{transition:none!important}}
+    @media(max-width:760px){.arcade-scroll-sprite{display:none}.identity-tag{max-width:110px}}
+  </style>
 </head>
 <body>
-  <div class="scan-lines" aria-hidden="true"></div>
-  <div class="shell">
-    <aside class="sidebar" aria-label="Dashboard navigation">
-      <a class="brand" href="./" aria-label="SOC News Hub home">
-        <span class="brand-icon" aria-hidden="true">◈</span>
-        <span><strong>SOC<span class="accent">NEWS</span>HUB</strong><small>NEON FREQUENCY // PUBLIC EDITION</small></span>
-      </a>
-      <div class="nav-title">CHANNEL SELECT</div>
-      <nav class="nav-stack" aria-label="Article views">
-        <button type="button" class="nav active" data-tab="all"><span>◉</span> All Signals</button>
-        <button type="button" class="nav" data-tab="news"><span>▰</span> Cyber News</button>
-        <button type="button" class="nav" data-tab="community"><span>▤</span> Community Chatter</button>
-        <button type="button" class="nav" data-tab="saved"><span>☆</span> Saved Articles <span class="count" id="saved-count">0</span></button>
-      </nav>
-      <div class="nav-title extra-space">PERSONAL FREQUENCY</div>
-      <div class="side-group">
-        <label class="switch-label" for="mix-toggle">My Mix <input id="mix-toggle" type="checkbox" role="switch"><span class="switch-ui" aria-hidden="true"></span></label>
-        <p class="muted micro">Prioritize topics you follow without sharing your reading habits.</p>
-        <button class="side-button" id="preferences-button" type="button">⚙ Preferences &amp; sources</button>
-        <button class="side-button" id="backup-button" type="button">⇩ Export personal data</button>
-        <button class="side-button" id="import-button" type="button">⇧ Import personal data</button>
-        <input id="import-file" type="file" accept="application/json,.json" hidden>
+<a class="skip" href="#content">Skip to dashboard</a>
+<div class="shell">
+  <aside class="sidebar" aria-label="Navigation">
+    <div class="brand"><div class="brand-icon">S//</div><div class="brand-name">SOC NEWS HUB<b>NEON FREQUENCY</b></div></div>
+    <div class="side-heading">// Signal channels</div>
+    <nav class="navs" aria-label="Feed sections">
+      <button class="nav active" data-view="All intelligence" aria-current="page"><span class="nav-num" aria-hidden="true">🕹️</span><span>Overview</span></button>
+      <button class="nav" data-view="My Mix"><span class="nav-num" aria-hidden="true">💿</span><span>◈ My Mix</span></button>
+      <button class="nav" data-view="News"><span class="nav-num" aria-hidden="true">👾</span><span>Security news</span></button>
+      <button class="nav" data-view="Advisory"><span class="nav-num" aria-hidden="true">📼</span><span>Advisories</span></button>
+      <button class="nav" data-view="Community"><span class="nav-num" aria-hidden="true">📺</span><span>Community chatter</span></button>
+      <button class="nav" data-view="Trending"><span class="nav-num" aria-hidden="true">🎸</span><span>Trending coverage</span></button>
+      <button class="nav" data-view="Watch"><span class="nav-num" aria-hidden="true">🥋</span><span>Watch hits <span class="nav-count" id="watchNavCount">0</span></span></button>
+      <button class="nav" data-view="Saved"><span class="nav-num" aria-hidden="true">🎮</span><span>Saved articles <span class="nav-count" id="savedNavCount">0</span></span></button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="cassette"><div class="tape-title">SIDE A // OPEN SOURCE</div><div class="tape-body">News isn't a detection. Verify original reporting before taking action.</div></div>
+      <div class="internal">PUBLIC FEEDS // PRIVATE PREFERENCES</div>
+    </div>
+  </aside>
+  <div class="arcade-scroll-sprite" aria-hidden="true">⚡</div>
+  <main id="content" class="main">
+    <header class="topbar"><div>OPERATIONS <span aria-hidden="true">//</span> <strong>INTELLIGENCE TERMINAL</strong></div><div class="topright"><span id="identity" class="identity-tag" aria-live="polite">PUBLIC DASHBOARD</span><span id="clock" aria-label="Local time">--:--:--</span><span class="separate" aria-hidden="true"></span><span id="connection"><i class="status-dot" id="connectionDot" aria-hidden="true"></i><span id="connectionText">CONNECTING</span></span></div></header>
+    <section class="hero" aria-label="SOC News Hub">
+      <span class="hero-stamp">EST. 20XX // INTEL FREQUENCY 01</span>
+      <div class="hero-copy"><div class="eyebrow">▲ Monitoring the digital frontier</div><h1 id="pageTitle">STAY ON <span class="highlight">THE SIGNAL.</span></h1><p>Breaking security stories, critical advisories &amp; community chatter. All frequencies. One console.</p></div>
+      <div class="hero-visual" aria-hidden="true"><div class="sun"></div><div class="mountain"></div><div class="grid-horizon"></div></div>
+    </section>
+    <div class="section-heading"><span class="section-kicker">// Channel telemetry</span><span class="last-updated" id="updated" aria-live="polite">Waiting for first feed check…</span></div>
+    <section class="stats" aria-label="Feed statistics">
+      <div class="stat"><span class="stat-label">Signals captured</span><div class="stat-main"><strong class="stat-number" id="total">—</strong><span class="stat-icon">↗</span></div></div>
+      <div class="stat"><span class="stat-label">News articles</span><div class="stat-main"><strong class="stat-number" id="news">—</strong><span class="stat-icon">// N</span></div></div>
+      <div class="stat"><span class="stat-label">Community posts</span><div class="stat-main"><strong class="stat-number" id="community">—</strong><span class="stat-icon">// C</span></div></div>
+      <div class="stat"><span class="stat-label">Sources online</span><div class="stat-main"><strong class="stat-number" id="online">—</strong><span class="stat-icon">●</span></div></div>
+    </section>
+    <section class="feed-area" aria-label="Articles">
+      <div class="area-heading"><div><h2>Signal feed</h2><p class="area-sub" id="feedSubtitle">New intelligence, straight from the source.</p></div><div class="actions"><button class="btn secondary" id="manageWatch" type="button">⌁ WATCHLIST</button><button class="btn secondary" id="openPersonalize" type="button">◈ PERSONALIZE</button><button class="btn secondary" id="openProfile" type="button">⇪ PROFILE BACKUP</button><button class="btn secondary" id="manageSources" type="button">⚙ SOURCE DIRECTORY</button><button class="btn secondary" id="fxToggle" title="Disable or enable decorative CRT effects" aria-pressed="false">CRT FX: ON</button><button class="btn primary" id="refresh">↻ CHECK FOR UPDATES</button></div></div>
+      <div class="filters"><label class="search-wrap"><span class="search-glyph" aria-hidden="true">⌕</span><input class="field" id="search" type="search" placeholder="SEARCH THREATS, CVEs, SOURCES…" aria-label="Search article titles, summaries, and sources"></label><select class="field" id="sourceFilter" aria-label="Filter by source"><option value="">All sources</option></select><select class="field" id="topic" aria-label="Filter by topic"><option>All topics</option><option>Phishing</option><option>Malware</option><option>Vulnerabilities</option><option>Threat actors</option><option>SOC operations</option><option>General</option></select><select class="field" id="sort" aria-label="Sort articles"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="personal">My Mix ranking</option></select></div><div class="filter-strip" id="activeFilters" hidden></div>
+      <div class="workspace"><section class="panel" aria-label="Feed results"><div class="panel-header"><h3 id="feedTitle">Latest transmissions</h3><span class="panel-caption" id="count">Scanning…</span></div><div class="review-tools"><label class="unread-choice"><input id="unreadOnly" type="checkbox"> UNREAD ONLY</label><label class="unread-choice"><input id="watchOnly" type="checkbox"> WATCH HITS ONLY</label><label class="unread-choice" id="showMutedLabel"><input id="showMuted" type="checkbox"> SHOW MUTED</label><span class="unread-counter" id="unreadCount">— UNREAD</span><span class="muted-counter" id="mutedCount" title="Muted keyword matches from your visible sources">0 MUTED</span><button class="tiny-btn" id="markVisibleRead" type="button">✓ MARK DISPLAYED READ</button></div><div id="savedTools" class="saved-tools" hidden><span class="hint" id="savedToolsCount">Saved articles are private to this browser.</span><div class="saved-tool-actions"><button class="btn secondary" type="button" id="copySaved">⧉ COPY MARKDOWN</button><button class="btn primary" type="button" id="downloadSaved">↓ DOWNLOAD .MD</button></div><p class="manager-alert" role="status" id="savedStatus" style="width:100%;margin:0" aria-live="polite"></p></div><div id="feed" class="feed"><div class="empty"><strong>SCANNING FREQUENCIES</strong>Connecting to feeds…</div></div></section>
+        <aside class="rail" aria-label="Additional intelligence"><section class="panel mix-panel"><div class="panel-header"><h3>My frequencies</h3><button class="tiny-btn" id="railPersonalize" type="button">◈ TUNE</button></div><div class="mix-summary" id="mixSummary">Tune favorite topics for My Mix.</div><div class="mix-tags" id="mixTags"></div><div class="mix-rail-foot"><button class="tiny-btn" id="openMyMix" type="button">↗ OPEN MY MIX</button></div><p class="watch-disclaimer">A reading preference, not a threat priority or severity score.</p></section><section class="panel watch-panel"><div class="panel-header"><h3>Watch frequencies</h3><button class="tiny-btn" id="railWatch" type="button">+ EDIT</button></div><div class="watch-summary" id="watchSummary">No watch terms configured.</div><div class="watch-list" id="watchList"></div><p class="watch-disclaimer">Keyword matches in loaded headlines and summaries. Not detections or automated alerts.</p></section><section class="panel trend-panel"><div class="panel-header"><h3>Trend radar</h3><span class="panel-caption">96H COVERAGE</span></div><div class="trend-list" id="trendList"><div class="empty">Scanning for cross-source stories…</div></div><p class="trend-disclaimer">Coverage counts reflect all configured sources. Personal hiding may reduce stories you see. Not forum votes or threat severity.</p></section><section class="panel"><div class="panel-header"><h3>Source monitor</h3><button class="tiny-btn" type="button" id="railManage">⚙ SOURCES</button></div><div class="source-health-summary" id="healthSummary">Awaiting source checks…</div><div id="sources"><div class="empty">Awaiting source status…</div></div></section><section class="panel"><div class="panel-header"><h3>Topic frequencies</h3><span class="panel-caption">BY COUNT</span></div><div class="topic-list" id="topicList"><div class="empty">Awaiting data…</div></div></section><div class="rail-note"><b>OPERATOR NOTE //</b> All incoming reporting is unverified until checked. Popularity and article counts do not indicate threat severity.<br><br>Bookmarks, notes, watch terms, read status and personal source, topic and muted-keyword preferences are stored in this browser only. Saved exports contain article metadata and summaries, not the full article. Sharing files is optional. Community feeds can be unavailable or rate limited.</div></aside>
       </div>
-      <div class="sidebar-footer"><span class="status-dot"></span> PUBLIC SIGNAL FEED<br><span class="muted">No account. No telemetry. Your notes remain in this browser.</span></div>
-    </aside>
+    </section>
+    <footer class="footer"><span>SOC NEWS HUB // OPEN SOURCE COMMUNITY EDITION</span><span>DESIGNED FOR HUMANS ON THE NIGHT SHIFT ✦</span></footer>
+  </main>
+</div>
 
-    <main class="main-content" id="main-content">
-      <header class="topbar"><div class="topbar-left"><span class="eyebrow">INTELLIGENCE MONITOR / PUBLIC</span><span class="pulse">● FEEDS ACTIVE WHEN ONLINE</span></div><a href="https://github.com/CyberJay717/soc-news-hub" target="_blank" rel="noopener noreferrer" class="github-link">↗ GitHub</a></header>
-      <section class="hero" aria-labelledby="hero-heading"><div class="hero-glow" aria-hidden="true"></div><p class="eyebrow warm">/// OPEN SOURCE CYBERSECURITY SIGNALS</p><h1 id="hero-heading">Stay tuned to the<br><em>threat landscape.</em></h1><p class="hero-description">A focused stream of security news, research and community discussion. Built for analysts, available to everyone.</p><div class="hero-badge">COMMUNITY EDITION <span>◆</span> OPEN SOURCE</div></section>
-
-      <section class="stats" aria-label="Feed statistics"><div class="stat"><span class="stat-label">RECENT SIGNALS</span><strong id="stat-articles">0</strong></div><div class="stat"><span class="stat-label">ACTIVE SOURCES</span><strong id="stat-sources">0</strong></div><div class="stat"><span class="stat-label">SAVED LOCALLY</span><strong id="stat-saved">0</strong></div><div class="stat"><span class="stat-label">LAST REFRESH</span><strong id="stat-refreshed">—</strong></div></section>
-
-      <div class="workspace">
-        <section class="feed-area" aria-labelledby="feed-heading">
-          <div class="section-line"><div><p class="eyebrow">// SIGNAL STREAM</p><h2 id="feed-heading">Latest transmissions</h2></div><span class="section-count" id="result-count">0 results</span></div>
-          <div class="filters"><label class="search-wrap"><span aria-hidden="true">⌕</span><span class="sr-only">Search articles</span><input id="search" type="search" placeholder="Search signals, IOCs, topics..."></label><label class="source-select"><span class="sr-only">Filter by source</span><select id="source-filter"><option value="all">All sources</option></select></label><button type="button" id="refresh-button" class="refresh-button" title="Check the published feed again">↻ Refresh</button></div>
-          <p id="feed-message" class="feed-message" role="status">Loading public news signals...</p>
-          <div id="articles" class="article-list" aria-live="polite"></div>
-        </section>
-        <aside class="right-rail" aria-label="Signal insights">
-          <section class="rail-card"><div class="rail-title"><span class="signal-light"></span> LIVE FREQUENCY</div><h3>Trending topics</h3><p class="muted micro">Keyword activity in the latest 96 hours of published articles.</p><div id="trending-topics" class="trending"><p class="muted micro">Waiting for feed data...</p></div></section>
-          <section class="rail-card accent-card"><div class="rail-title">PERSONAL RADAR</div><h3>Your watchlist</h3><p class="muted micro">Use comma-separated terms to prioritize signals in My Mix.</p><div id="watchlist-chips" class="chips"></div><button type="button" id="watchlist-button" class="outline-button">Manage watchlist →</button></section>
-          <section class="rail-card"><div class="rail-title">ABOUT THIS PROJECT</div><p class="muted micro">This dashboard indexes short previews from public feeds. Full articles remain on the original publishers' websites.</p><a href="https://github.com/CyberJay717/soc-news-hub" target="_blank" rel="noopener noreferrer" class="text-link">Contribute on GitHub ↗</a></section>
-        </aside>
-      </div>
-      <footer class="footer">SOC NEWS HUB // NEON FREQUENCY <span>•</span> OPEN SOURCE PUBLIC EDITION <span>•</span> BUILT FOR CURIOUS DEFENDERS</footer>
-    </main>
+<dialog id="sourceManager" class="sources-dialog" aria-labelledby="managerTitle">
+  <div class="dialog-header"><div><span class="dialog-eyebrow">// Station configuration</span><h2 id="managerTitle">Source directory</h2></div><button class="dialog-close" type="button" id="closeManager" aria-label="Close source manager">✕</button></div>
+  <div class="dialog-body">
+    <p class="dialog-help">This directory reflects the public <code>sources.json</code> file. To add or remove a shared feed, propose a change on GitHub. Your personal source visibility remains customizable under PERSONALIZE.</p>
+    <h3 class="dialog-subheading">// Tuned frequencies <span id="sourceTotal"></span></h3>
+    <div class="manager-list" id="managerList"><div class="empty">Loading sources…</div></div>
+    <h3 class="dialog-subheading">// Propose a feed</h3>
+    <p class="dialog-help">Shared feeds are updated through public contributions, reviewed in GitHub before publication. Editing this directory does not change your personal settings.</p>
+    <a class="btn primary" href="https://github.com/CyberJay717/soc-news-hub/edit/main/sources.json" target="_blank" rel="noopener noreferrer">EDIT SOURCES.JSON ON GITHUB ↗</a>
+    <p class="manager-alert" role="status" aria-live="polite" id="managerMessage"></p>
   </div>
+</dialog>
+<dialog id="profileDialog" class="sources-dialog compact-dialog" aria-labelledby="profileTitle">
+  <div class="dialog-header"><div><span class="dialog-eyebrow">// My local data</span><h2 id="profileTitle">Profile backup</h2></div><button id="closeProfile" class="dialog-close" type="button" aria-label="Close profile backup">✕</button></div>
+  <div class="dialog-body">
+    <p class="dialog-help">Export your saved articles, notes, read status, watch terms, and preferences as a local JSON file. Nothing is uploaded to a server. Importing a backup replaces this browser's SOC News Hub settings.</p>
+    <div class="saved-export-actions"><button id="exportProfile" class="btn primary" type="button">↓ EXPORT PROFILE .JSON</button><label class="btn secondary" for="importProfile" style="cursor:pointer">↑ IMPORT PROFILE .JSON</label><input id="importProfile" type="file" accept=".json,application/json" hidden></div>
+    <p class="manager-alert" id="profileStatus" role="status" aria-live="polite"></p>
+    <p class="hint">When switching from the localhost edition to GitHub Pages, browser storage does not transfer automatically. Export your existing localhost profile first using the snippet in <code>docs/PROFILE_MIGRATION.md</code>.</p>
+  </div>
+</dialog>
+<dialog id="watchManager" class="sources-dialog compact-dialog" aria-labelledby="watchTitle">
+  <div class="dialog-header"><div><span class="dialog-eyebrow">// Analyst tuning</span><h2 id="watchTitle">Keyword watchlist</h2></div><button class="dialog-close" id="closeWatch" type="button" aria-label="Close watchlist">✕</button></div>
+  <div class="dialog-body">
+    <p class="dialog-help">Highlight headlines and summaries matching your keywords or phrases, such as <code>CVE-2026-12345</code>, <code>phishing</code>, or <code>PowerShell</code>. Matches are informational, not alerts or risk ratings.</p>
+    <form id="watchForm" class="watch-form"><label class="watch-input-label">Watch term <input class="field" id="watchInput" maxlength="80" required placeholder="e.g. credential phishing" autocomplete="off"></label><button class="btn primary" type="submit">+ ADD TERM</button></form>
+    <p class="hint">Up to 25 watch terms · Case insensitive · Whole words / phrases · Saved in this browser only</p>
+    <div class="manager-list watch-manager-list" id="watchManagerList"></div>
+    <p class="manager-alert" role="status" aria-live="polite" id="watchMessage"></p>
+  </div>
+</dialog>
+<dialog id="personalizeDialog" class="sources-dialog compact-dialog" aria-labelledby="personalizeTitle">
+  <div class="dialog-header"><div><span class="dialog-eyebrow">// Personal station settings</span><h2 id="personalizeTitle">Personalize feed</h2></div><button id="closePersonalize" class="dialog-close" type="button" aria-label="Close personalization">✕</button></div>
+  <div class="dialog-body">
+    <p class="dialog-help">Tune your individual reading experience. These settings apply only in this browser and do not modify shared SOC feeds or Saved Articles.</p>
+    <h3 class="dialog-subheading">// My source frequencies</h3>
+    <div id="personalizeSources" class="personalize-list"></div>
+    <h3 class="dialog-subheading">// My preferred topics</h3>
+    <p class="hint">Select topics to boost in MY MIX. New stories and other topics remain available; this is not threat scoring.</p>
+    <div class="preferred-topics" id="preferredTopics"></div>
+    <h3 class="dialog-subheading">// Mute noise keywords</h3>
+    <p class="hint">Hide stories matching a word or phrase in titles/summaries. Matches are case-insensitive and whole-word/phrase. Use SHOW MUTED to inspect excluded stories; Saved Articles are never hidden.</p>
+    <form id="muteForm" class="mute-form"><label for="muteInput" class="visually-hidden">Keyword or phrase to mute</label><input id="muteInput" type="text" class="field" placeholder="e.g. cryptocurrency" maxlength="80" required autocomplete="off"><button class="btn secondary" type="submit">+ MUTE</button></form>
+    <div class="mute-chips" id="muteChips"></div>
+    <p id="muteStatus" class="manager-alert" role="status" aria-live="polite"></p>
+    <div class="saved-export-actions"><button class="btn secondary" type="button" id="restorePersonalize">SHOW ALL SOURCES</button><button class="btn primary" type="button" id="donePersonalize">✓ DONE</button></div>
+    <p class="hint">Only the local browser is affected. SHOW ALL SOURCES restores hidden sources; preferred topics and muted words remain until changed individually.</p>
+  </div>
+</dialog>
+<dialog id="savedEditor" class="sources-dialog saved-editor" aria-labelledby="savedEditorTitle">
+  <div class="dialog-header"><div><span class="dialog-eyebrow">// Personal bookmark</span><h2 id="savedEditorTitle">Saved article</h2></div><button id="closeSavedEditor" class="dialog-close" type="button" aria-label="Close saved article editor">✕</button></div>
+  <div class="dialog-body">
+    <div class="saved-editor-title" id="editingSavedTitle"></div>
+    <label class="watch-input-label" for="savedNoteInput">Personal note (optional)</label>
+    <textarea class="field" id="savedNoteInput" rows="4" maxlength="900" placeholder="Why did you save this? (Optional)"></textarea>
+    <p class="hint">Autosaves as you type. Up to 900 characters. Notes are local to this browser and included in optional Markdown exports.</p>
+    <div class="saved-export-actions"><button class="btn secondary" id="copyOneSaved" type="button">⧉ COPY ARTICLE .MD</button><button class="btn primary" id="downloadOneSaved" type="button">↓ DOWNLOAD ARTICLE .MD</button></div>
+    <p class="manager-alert" role="status" aria-live="polite" id="savedEditorStatus"></p>
+  </div>
+</dialog>
+<script>
+'use strict';
+let items = [], sources = [], trends = [], staleHours=72, view = 'All intelligence', sourceFilter = '', trendFocus = '';
+let readSet=new Set();
+try { const raw=JSON.parse(localStorage.getItem('soc-news-read-v1')||'[]'); if(Array.isArray(raw))readSet=new Set(raw.filter(x=>typeof x==='string')); } catch(_) {} 
+const watchKey='soc-news-watch-v1',savedDataKey='soc-news-saved-records-v1',mutedKey='soc-news-muted-sources-v1';
+const preferredTopicsKey='soc-news-preferred-topics-v1',muteWordsKey='soc-news-muted-keywords-v1';
+const allTopics=['Phishing','Malware','Vulnerabilities','Threat actors','SOC operations','General'];
+const maxMuteWords=20;
+let preferredTopics=new Set(),muteWords=[];
+try{const arr=JSON.parse(localStorage.getItem(preferredTopicsKey)||'[]');if(Array.isArray(arr))preferredTopics=new Set(arr.filter(x=>allTopics.includes(x)));}catch(_){}
+try{const arr=JSON.parse(localStorage.getItem(muteWordsKey)||'[]');if(Array.isArray(arr))muteWords=arr.filter(x=>typeof x==='string'&&x.trim().length>=2&&x.length<=80).slice(0,maxMuteWords);}catch(_){}
+function saveMixPrefs(){try{localStorage.setItem(preferredTopicsKey,JSON.stringify([...preferredTopics]));localStorage.setItem(muteWordsKey,JSON.stringify(muteWords));}catch(_){}}
+function matchPhrase(text,term){const low=term.toLocaleLowerCase().replace(/\s+/g,' '), escaped=low.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return new RegExp('(^|[^a-z0-9])'+escaped+'(?=$|[^a-z0-9])','i').test(text);}
+function mutedHits(article){const haystack=(String(article.title||'')+' '+String(article.summary||'')).toLocaleLowerCase().replace(/\s+/g,' ');return muteWords.filter(t=>matchPhrase(haystack,t));}
+function follows(article){return (article.topics||[]).some(t=>preferredTopics.has(t));}
+function personalizeRank(article){const ms=Date.parse(article.date)||0,hours=ms?Math.max(0,(Date.now()-ms)/3600000):Infinity;
+  const freshness=hours<=24?6:hours<=72?3:hours<=168?1:0;
+  return freshness+(article.topics||[]).filter(x=>preferredTopics.has(x)).length*4+(isWatch(article)?3:0);
+}
+function refreshPersonalization(){paintMixRail();paintTopics();paintWatch();paintActiveFilters();render();}
+const maxWatchTerms=25, maxSavedEntries=300;
+let watchTerms=[];
+try{const raw=JSON.parse(localStorage.getItem(watchKey)||'[]');if(Array.isArray(raw))watchTerms=raw.filter(x=>typeof x==='string'&&x.trim().length>=2&&x.length<=80).slice(0,maxWatchTerms);}catch(_){}
+let watchFocus='';
+function keepWatch(){try{localStorage.setItem(watchKey,JSON.stringify(watchTerms))}catch(_){}}
+let saved=new Set(),savedRecords=new Map(),mutedSources=new Set();
+try{const raw=JSON.parse(localStorage.getItem('soc-news-saved')||'[]');if(Array.isArray(raw))saved=new Set(raw.filter(x=>typeof x==='string'));}catch(_){}
+try{const raw=JSON.parse(localStorage.getItem(savedDataKey)||'[]');if(Array.isArray(raw))for(const x of raw){if(x&&typeof x.id==='string'&&typeof x.title==='string'&&typeof x.url==='string'&&/^https:\/\//i.test(x.url))savedRecords.set(x.id,x);}}catch(_){}
+// A saved record is authoritative, including if its live-feed ID is no longer present.
+for(const id of savedRecords.keys())saved.add(id);
+try{const raw=JSON.parse(localStorage.getItem(mutedKey)||'[]');if(Array.isArray(raw))mutedSources=new Set(raw.filter(x=>typeof x==='string'));}catch(_){}
+function persistSaved(){
+  try{localStorage.setItem('soc-news-saved',JSON.stringify([...saved]));localStorage.setItem(savedDataKey,JSON.stringify([...savedRecords.values()].slice(-maxSavedEntries)));return true;}catch(_){return false;}
+}
+function recordSaved(x){
+  const old=savedRecords.get(x.id)||{};
+  if(!x||typeof x.id!=='string'||!/^https:\/\//i.test(x.url||''))return;
+  savedRecords.set(x.id,{
+    id:x.id,title:String(x.title||'').slice(0,400),url:x.url,summary:String(x.summary||'').slice(0,1800),
+    source:String(x.source||'').slice(0,130),source_id:String(x.source_id||'').slice(0,140),
+    type:String(x.type||'News'),date:x.date||null,topics:Array.isArray(x.topics)?x.topics.slice(0,10):[],
+    note:String(old.note||'').slice(0,900),savedAt:old.savedAt||new Date().toISOString(),
+  });
+  // Trim oldest saved records to bound browser storage.
+  while(savedRecords.size>maxSavedEntries){const oldest=savedRecords.keys().next().value;savedRecords.delete(oldest);saved.delete(oldest);}
+}
+function toggleSaved(x){
+  if(saved.has(x.id)){saved.delete(x.id);savedRecords.delete(x.id);}else{saved.add(x.id);recordSaved(x);}
+  persistSaved();render();
+}
+function savedItems(){
+  const current=new Map(items.map(x=>[x.id,x]));
+  return [...saved].map(id=>current.get(id)||savedRecords.get(id)).filter(Boolean);
+}
+function savedCount(){return savedItems().length;}
+function syncSavedTools(){
+  $('savedNavCount').textContent=savedCount();
+  $('savedTools').hidden=view!=='Saved';
+  if(view!=='Saved')return;
+  const total=savedCount();$('savedToolsCount').textContent=total+' SAVED ARTICLE'+(total===1?'':'S')+' // THIS BROWSER';
+  $('copySaved').disabled=!total;$('downloadSaved').disabled=!total;
+}
+function keepMuted(){try{localStorage.setItem(mutedKey,JSON.stringify([...mutedSources]))}catch(_){}}
+function hitTerms(article){const text=(String(article.title||'')+' '+String(article.summary||'')).toLocaleLowerCase().replace(/\s+/g,' ');return watchTerms.filter(term=>{
+ const low=term.toLocaleLowerCase().replace(/\s+/g,' '), escaped=low.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+ return new RegExp('(^|[^a-z0-9])'+escaped+'(?=$|[^a-z0-9])','i').test(text);
+});}
+function isWatch(article){return hitTerms(article).length>0;}
+const $ = id => document.getElementById(id);
+function el(tag, className, value) { const n = document.createElement(tag); if (className) n.className = className; if (value !== undefined) n.textContent = value; return n; }
+function fmt(date) { if (!date) return 'Date unavailable'; const d = new Date(date); return Number.isNaN(d.getTime()) ? 'Date unavailable' : new Intl.DateTimeFormat(undefined, {dateStyle:'medium',timeStyle:'short'}).format(d); }
+function persistRead(){try{localStorage.setItem('soc-news-read-v1',JSON.stringify([...readSet].slice(-5000)));}catch(_){}}
+function markRead(id,isRead=true){if(isRead){readSet.delete(id);readSet.add(id);}else readSet.delete(id);persistRead();}
+function updateReadMetrics(){const unread=items.filter(x=>!mutedSources.has(x.source_id)&&($('showMuted').checked||!mutedHits(x).length)&&!readSet.has(x.id)).length;$('unreadCount').textContent=unread+' UNREAD';$('markVisibleRead').disabled=!filteredItems().length;}
+function showConnection(mode, message) { $('connectionDot').className = 'status-dot ' + mode; $('connectionText').textContent = message; }
+function paintClock() { $('clock').textContent = new Intl.DateTimeFormat(undefined,{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(new Date()) + ' LOCAL'; }
+function filteredItems() {
+  const q = $('search').value.trim().toLowerCase(), topic = $('topic').value;
+  const showMuted=$('showMuted').checked;
+  return (view === 'Saved' ? savedItems() : items.filter(x=>!mutedSources.has(x.source_id)))
+    .filter(x => (view === 'All intelligence' || view === 'My Mix' || (view === 'Saved' ? saved.has(x.id) : view === 'Trending' ? !!x.trend_id : view === 'Watch' ? isWatch(x) : x.type === view))
+      && (view==='Saved'||showMuted||!mutedHits(x).length)
+      && (!sourceFilter || x.source_id === sourceFilter) && (!trendFocus || x.trend_id === trendFocus)
+      && (!watchFocus || hitTerms(x).includes(watchFocus)) && (!$('watchOnly').checked || isWatch(x))
+      && (!$('unreadOnly').checked || !readSet.has(x.id)) && (topic === 'All topics' || (x.topics || []).includes(topic))
+      && ((x.title + ' ' + x.summary + ' ' + x.source).toLowerCase().includes(q)))
+    .sort((a,b) => $('sort').value==='personal' ? personalizeRank(b)-personalizeRank(a) || (Date.parse(b.date)||0)-(Date.parse(a.date)||0) :
+      ($('sort').value === 'newest' ? -1 : 1) * ((Date.parse(a.date)||0)-(Date.parse(b.date)||0)));
+}
+function render() {
+  const results = filteredItems(), feed = $('feed');
+  $('count').textContent = results.length + ' TRANSMISSIONS'; updateReadMetrics(); syncSavedTools();
+  const hiddenByMute=items.filter(x=>!mutedSources.has(x.source_id)&&mutedHits(x).length).length;
+  $('mutedCount').textContent=hiddenByMute+' MUTED';$('showMutedLabel').hidden=view==='Saved'||!muteWords.length;
+  $('mutedCount').hidden=view==='Saved'||!muteWords.length;
+  feed.replaceChildren();
+  if (!results.length) {
+    const box = el('div','empty'), headline = el('strong','',items.length ? 'NO MATCHING TRANSMISSIONS' : 'NO LIVE SIGNALS YET');
+    box.append(headline, document.createTextNode(view==='Saved'?'Bookmark a story with ☆ SAVE to see it here.':items.length ? 'Try search, topic, source filters, or PERSONALIZE muting (SHOW MUTED).' : 'Check source health or refresh the feed.')); feed.append(box); return;
+  }
+  for (const x of results.slice(0,250)) {
+    const unread=!readSet.has(x.id);
+    const hits=hitTerms(x);const card = el('article','item'+(unread?' unread':'')+(hits.length?' watch-hit':'')), meta = el('div','item-meta');
+    const sourceBtn=el('button','source-link',x.source);sourceBtn.type='button';sourceBtn.title='Filter feed to '+x.source;sourceBtn.setAttribute('aria-label','Filter feed to '+x.source);sourceBtn.setAttribute('aria-pressed',String(sourceFilter===x.source_id));sourceBtn.addEventListener('click',()=>selectSource(x.source_id));
+    meta.append(el('span','pill ' + String(x.type).toLowerCase(),x.type),sourceBtn,el('span','',fmt(x.date)),el('span',unread?'unread-label':'read-label',unread?'NEW':'READ'));
+    if(x.trend_id)meta.append(el('span','trend-label','↗ '+x.trend_sources+' SOURCES'));if(hits.length)meta.append(el('span','watch-label','⌁ WATCH: '+hits.slice(0,2).join(' / ')+(hits.length>2?' +'+(hits.length-2):'')));if(follows(x))meta.append(el('span','personal-match','◈ FOLLOWED TOPIC'));if(view!=='Saved'&&mutedHits(x).length)meta.append(el('span','read-label','MUTED // PREVIEW'));
+    const title = el('h4'), link = el('a','',x.title); link.href = x.url; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.addEventListener('click',()=>{markRead(x.id);setTimeout(render,0);});title.append(link); card.append(meta,title);
+    if (x.summary) card.append(el('p','summary',x.summary));
+    const bottom = el('div','item-bottom'), tags = el('div','tags');
+    for (const t of x.topics || []) tags.append(el('span','tag',t));
+    const bookmark = el('button','save-btn' + (saved.has(x.id)?' saved':''), saved.has(x.id) ? '★ SAVED' : '☆ SAVE');
+    bookmark.type='button'; bookmark.setAttribute('aria-label', saved.has(x.id) ? 'Remove bookmark for ' + x.title : 'Bookmark ' + x.title);
+    bookmark.addEventListener('click',()=>toggleSaved(x));
+    const actions=el('div','card-actions'),readBtn=el('button','read-btn'+(unread?'':' read'),unread?'✓ MARK READ':'↺ MARK UNREAD');
+    readBtn.type='button';readBtn.setAttribute('aria-label',(unread?'Mark read: ':'Mark unread: ')+x.title);
+    readBtn.addEventListener('click',()=>{markRead(x.id,unread);render();});
+    actions.append(readBtn,bookmark);
+    if(view==='Saved'&&savedRecords.has(x.id)){
+      const noteBtn=el('button','saved-note-btn',savedRecords.get(x.id).note?'✎ EDIT NOTE':'✎ ADD NOTE');noteBtn.type='button';noteBtn.setAttribute('aria-label','Edit saved note for '+x.title);noteBtn.addEventListener('click',()=>openSavedEditor(x.id));actions.append(noteBtn);
+      if(savedRecords.get(x.id).note)card.append(el('div','saved-note-preview','✎ '+savedRecords.get(x.id).note));
+    }
+    bottom.append(tags,actions);card.append(bottom);feed.append(card);
+  }
+}
 
-  <dialog id="note-dialog" class="modal"><form method="dialog" id="note-form"><p class="eyebrow">// PERSONAL NOTES</p><h2 id="note-heading">Article notes</h2><p id="note-article" class="muted micro"></p><label for="note-text" class="field-label">Your private note</label><textarea id="note-text" rows="8" placeholder="Detection ideas, follow-up reading, key takeaways..."></textarea><p class="micro muted">Stored only in this browser. Use Export personal data for a backup.</p><div class="modal-actions"><button type="button" id="note-cancel" class="secondary-button">Cancel</button><button type="submit" class="primary-button">Save note</button></div></form></dialog>
-  <dialog id="preferences-dialog" class="modal"><div><p class="eyebrow">// PERSONAL CONFIGURATION</p><h2>Preferences &amp; sources</h2><label for="watch-terms" class="field-label">Watchlist topics (comma separated)</label><textarea id="watch-terms" rows="3" placeholder="phishing, ransomware, detection engineering"></textarea><h3>Visible news sources</h3><p class="micro muted">Hide feeds on this device. To change shared public RSS feeds, edit sources.json in the GitHub repository.</p><div id="source-preferences" class="source-preferences"></div><div class="modal-actions"><button type="button" id="preferences-cancel" class="secondary-button">Cancel</button><button type="button" id="preferences-save" class="primary-button">Save preferences</button></div></div></dialog>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+function paintSourceOptions() {
+  const picker=$('sourceFilter'); picker.replaceChildren(new Option('All sources',''));
+  for(const s of sources) picker.append(new Option(s.name,s.id));
+  if(sourceFilter && !sources.some(s=>s.id===sourceFilter)) sourceFilter='';
+  picker.value=sourceFilter;
+}
+function paintActiveFilters() {
+  const strip=$('activeFilters');strip.replaceChildren();
+  if(sourceFilter){
+    const src=sources.find(s=>s.id===sourceFilter);
+    if(src){
+      const pill=el('div','active-filter','SOURCE // '+src.name),clear=el('button','','×');
+      clear.type='button';clear.title='Clear source filter';clear.setAttribute('aria-label','Clear source filter');
+      clear.addEventListener('click',()=>selectSource(''));pill.append(clear);strip.append(pill);
+    }
+  }
+  if(trendFocus){
+    const pill=el('div','active-filter','TREND // CROSS-SOURCE COVERAGE'),clear=el('button','','×');
+    clear.type='button';clear.title='Clear trend filter';clear.setAttribute('aria-label','Clear trend filter');
+    clear.addEventListener('click',()=>{trendFocus='';paintActiveFilters();paintTrends();render();});pill.append(clear);strip.append(pill);
+  }
+  if(watchFocus){const pill=el('div','active-filter','WATCH // '+watchFocus),clear=el('button','','×');clear.type='button';clear.title='Clear watch term filter';clear.setAttribute('aria-label','Clear watch term filter');clear.addEventListener('click',()=>{watchFocus='';paintActiveFilters();paintWatch();render();});pill.append(clear);strip.append(pill);}strip.hidden=!strip.children.length;
+}
+function selectTrend(id){
+  if(view!=='All intelligence')document.querySelector('.nav[data-view="All intelligence"]')?.click();
+  trendFocus=id;sourceFilter='';$('sourceFilter').value='';
+  paintActiveFilters();paintSources();paintTrends();render();
+  $('feedTitle').scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+}
+function paintTrends(){
+  const out=$('trendList');out.replaceChildren();
+  if(!trends.length){out.append(el('div','empty','No cross-source coverage patterns found in the last 96 hours.'));return;}
+  for(const x of trends.slice(0,5)){
+    const btn=el('button','trend-entry'+(trendFocus===x.id?' active':''));btn.type='button';
+    btn.setAttribute('aria-label','Show stories covered by '+x.source_count+' sources: '+x.title);
+    btn.setAttribute('aria-pressed',String(trendFocus===x.id));
+    btn.append(el('span','trend-count','↗ '+x.source_count+' SOURCES · '+x.mentions+' MENTIONS'),el('span','trend-title',x.title),el('span','trend-sources',x.sources.join(' / ')));
+    btn.addEventListener('click',()=>selectTrend(x.id));out.append(btn);
+  }
+}
+function paintWatch(){
+  const visibleItems=items.filter(x=>!mutedSources.has(x.source_id)&&($('showMuted').checked||!mutedHits(x).length));const hitCount=visibleItems.filter(isWatch).length;
+  $('watchNavCount').textContent=hitCount;
+  $('watchSummary').textContent=watchTerms.length?hitCount+' LOADED MATCHES // '+watchTerms.length+' WATCH TERMS':'NO WATCH TERMS // Add keywords to highlight stories.';
+  const out=$('watchList');out.replaceChildren();
+  if(!watchTerms.length){const b=el('button','watch-frequency','+ CONFIGURE WATCHLIST');b.type='button';b.addEventListener('click',openWatch);out.append(b);return;}
+  for(const t of watchTerms){const n=visibleItems.filter(x=>hitTerms(x).includes(t)).length,btn=el('button','watch-frequency'+(watchFocus===t?' active':''));btn.type='button';btn.setAttribute('aria-label','Filter watch term '+t);btn.setAttribute('aria-pressed',String(watchFocus===t));btn.append(el('span','',t),el('span','frequency-count',String(n)));btn.addEventListener('click',()=>selectWatch(t));out.append(btn);}
+}
+function selectWatch(term){
+  if(view!=='All intelligence')document.querySelector('.nav[data-view="All intelligence"]')?.click();
+  watchFocus=term;sourceFilter='';trendFocus='';$('sourceFilter').value='';
+  paintActiveFilters();paintSources();paintTrends();paintWatch();render();
+  $('feedTitle').scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+}
+function selectSource(id) {
+  sourceFilter = id;trendFocus='';
+  if (id && view!=='All intelligence') document.querySelector('.nav[data-view="All intelligence"]')?.click();
+  $('sourceFilter').value=id;
+  paintActiveFilters();paintSources();paintTrends();render();
+  $('feedTitle').scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+}
+function paintSources() {
+  const out = $('sources'); out.replaceChildren();
+  const good=sources.filter(x=>x.status==='ok' && (x.health||'healthy')==='healthy').length;
+  const quiet=sources.filter(x=>x.status==='ok' && x.health==='quiet').length;
+  const failures=sources.filter(x=>x.status==='error'||x.status==='rate_limited').length;
+  const other=sources.length-good-quiet-failures;
+  $('healthSummary').replaceChildren(el('span','source-summary-good',good+' ACTIVE'),document.createTextNode('  /  '),el('span','source-summary-warn',quiet+' QUIET'),document.createTextNode('  /  '),el('span','source-summary-error',failures+' FETCH ERRORS'),document.createTextNode(other?'  /  '+other+' UNKNOWN':''));
+  for (const x of sources) {
+    const health=(x.status==='error'||x.status==='rate_limited')?x.status:x.status==='pending'?'pending':(x.health||'healthy');
+    const label={healthy:'CURRENT',quiet:'QUIET '+staleHours+'H+',undated:'UNDATED',empty:'EMPTY',error:'FETCH FAILED',rate_limited:'429 / WAITING',pending:'PENDING'}[health]||'UNKNOWN';
+    const status=el('span','source-status '+health,label),row=el('div','health-item'+(sourceFilter===x.id?' active-source':''));
+    const info=el('div','source-health-detail'),sourceBtn=el('button','source-link source-health-name',x.name);
+    sourceBtn.type='button';sourceBtn.title='Show only '+x.name;sourceBtn.setAttribute('aria-label','Show only '+x.name);sourceBtn.setAttribute('aria-pressed',String(sourceFilter===x.id));sourceBtn.addEventListener('click',()=>selectSource(x.id));
+    const metadata=health==='rate_limited'?(x.error||'Source rate limit')+(x.retry_at?' · Next attempt after '+fmt(x.retry_at):''):health==='error'?(x.error||'Feed retrieval failed'):(x.latest_article?'Latest: '+fmt(x.latest_article):x.status==='pending'?'Waiting for first check':x.health==='empty'?'No items returned':'No dated articles');
+    const checked=x.last_checked?' · Checked '+fmt(x.last_checked):'';
+    const meta=el('div','source-health-meta',metadata+checked);
+    if(x.last_success && (health==='error'||health==='rate_limited'))meta.title='Last successful fetch: '+fmt(x.last_success);
+    if(x.error) status.title=x.error;
+    info.append(sourceBtn,meta);row.append(info,status);out.append(row);
+  }
+  if (!sources.length) out.append(el('div','empty','No sources configured.'));
+}
+function paintTopics() {
+  const out = $('topicList'); out.replaceChildren();
+  const labels=['Phishing','Malware','Vulnerabilities','Threat actors','SOC operations'];
+  const totals=labels.map(topic=>({topic,count:items.filter(item=>!mutedSources.has(item.source_id)&&($('showMuted').checked||!mutedHits(item).length)&&(item.topics||[]).includes(topic)).length}));
+  const max=Math.max(1,...totals.map(x=>x.count));
+  for(const x of totals) {
+    const button = el('button','topic-item'), label = el('span','topic-name',x.topic), count = el('span','topic-count',String(x.count));
+    button.type='button';button.title='Filter to '+x.topic;button.append(label,count);
+    button.addEventListener('click',()=>{$('topic').value=x.topic;render();$('feedTitle').scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});});
+    const bar=el('div','topic-progress'), fill=el('i');fill.style.width=Math.round(x.count/max*100)+'%';bar.append(fill);out.append(button,bar);
+  }
+}
+async function load() {
+  try {
+    const response = await fetch('./data/feed.json?check='+Date.now(),{cache:'no-store'}); if (!response.ok) throw new Error('HTTP '+response.status);
+    const data = await response.json();
+    items = data.items || []; sources = data.sources || []; trends = data.trending || []; staleHours=data.stale_hours||72; paintSourceOptions();
+    $('total').textContent=items.length; $('news').textContent=items.filter(x=>x.type==='News').length;
+    $('community').textContent=items.filter(x=>x.type==='Community'||x.type==='Reddit').length;
+    const online=sources.filter(x=>x.status==='ok').length;
+    $('online').textContent=online+'/'+sources.length;
+    $('updated').textContent=data.checked ? 'LAST SYNC // '+fmt(data.checked)+(data.refreshing?' · SCANNING…':'') : 'INITIAL SOURCE CHECK IN PROGRESS…';
+    showConnection(data.refreshing ? '' : (online > 0 ? 'online' : 'offline'), data.refreshing ? 'SCANNING' : (online > 0 ? 'CONNECTED' : sources.length ? 'SOURCES OFFLINE' : 'STANDBY'));
+    // Preserve browser-local bookmark records when stories appear in a published feed.
+    let hydrated=false;for(const x of items){if(saved.has(x.id)){recordSaved(x);hydrated=true;}}if(hydrated)persistSaved();
+    paintSources();paintTopics();paintTrends();paintWatch();paintMixRail();render();paintActiveFilters();
+  } catch (e) {
+    showConnection('offline','FEED UNAVAILABLE');$('updated').textContent='PUBLISHED FEED NOT FOUND';
+    const box=el('div','empty');box.append(el('strong','','CONNECTION LOST'),document.createTextNode('The static feed is not published yet. Check the GitHub Actions deployment.'));$('feed').replaceChildren(box);
+  }
+}
+const viewNames={ 'My Mix':['MY FREQUENCY','Your personalized mix','Freshness, preferred topics and watch terms shape this reading order. Not a threat score.'], 'All intelligence':['STAY ON THE SIGNAL.','Latest transmissions','New intelligence, straight from the source.'],'News':['SECURITY NEWS','Security news','Research, breaches, campaigns & developments.'],'Advisory':['ACTIVE ADVISORIES','Security advisories','Check original advisories before acting.'],'Community':['COMMUNITY CHATTER','Forum and community discussions','Community interest is not a severity rating.'],'Trending':['CROSS-SOURCE PULSE','Trending coverage','Similar headlines from independent sources in the last 96 hours.'], 'Watch':['WATCH FREQUENCIES','Watchlist matches','Loaded stories containing your locally configured watch terms. Not incident alerts.'], 'Saved':['SAVED SIGNALS','Saved articles','Your bookmarked articles and personal notes stay on this browser.'] };
+for (const button of document.querySelectorAll('.nav')) button.addEventListener('click',()=>{
+  document.querySelector('.nav.active')?.classList.remove('active');for(const b of document.querySelectorAll('.nav'))b.removeAttribute('aria-current');
+  const before=view;button.classList.add('active');button.setAttribute('aria-current','page');view=button.dataset.view;trendFocus='';
+  if(view==='My Mix' && before!=='My Mix')$('sort').value='personal';else if(before==='My Mix' && $('sort').value==='personal')$('sort').value='newest';
+  paintActiveFilters();paintTrends();
+  // Saved is a library, not a report or a carryover of the live-feed filters.
+  if(view==='Saved'){sourceFilter='';watchFocus='';$('sourceFilter').value='';$('search').value='';$('topic').value='All topics';$('unreadOnly').checked=false;$('watchOnly').checked=false;paintActiveFilters();paintSources();paintWatch();}
+  const [title,feedTitle,subtitle]=viewNames[view];
+  $('pageTitle').replaceChildren(document.createTextNode(title));$('feedTitle').textContent=feedTitle;$('feedSubtitle').textContent=subtitle;render();
+});
+for (const id of ['search','topic','sort']) $(id).addEventListener(id==='search'?'input':'change',render);
+$('unreadOnly').addEventListener('change',render);$('watchOnly').addEventListener('change',render);$('showMuted').addEventListener('change',()=>{refreshPersonalization();});
+$('markVisibleRead').addEventListener('click',()=>{for(const x of filteredItems().slice(0,250))markRead(x.id);render();});
+$('sourceFilter').addEventListener('change',()=>selectSource($('sourceFilter').value));
+$('refresh').addEventListener('click',async()=>{
+  $('refresh').disabled=true;
+  try {await load();}
+  finally{$('refresh').disabled=false;}
+});
+function showIdentity(){
+  $('identity').textContent='OPEN SOURCE · GITHUB PAGES';
+}
+let fxOff=false;try{fxOff=localStorage.getItem('soc-news-fx-off')==='true';}catch(_){}
+function syncFx(){document.body.classList.toggle('fx-off',fxOff);$('fxToggle').textContent=fxOff?'CRT FX: OFF':'CRT FX: ON';$('fxToggle').setAttribute('aria-pressed',String(fxOff));}
+$('fxToggle').addEventListener('click',()=>{fxOff=!fxOff;try{localStorage.setItem('soc-news-fx-off',String(fxOff));}catch(_){}syncFx();});syncFx();
+
+// A GitHub Pages site has no privileged write API. Shared source edits happen in GitHub.
+const dialog=$('sourceManager');
+function managerMessage(message,error=false){$('managerMessage').textContent=message;$('managerMessage').classList.toggle('error',error);}
+function paintManager(){
+  $('sourceTotal').textContent='// '+sources.length;
+  const out=$('managerList');out.replaceChildren();
+  if(!sources.length)out.append(el('div','empty','No sources are currently published.'));
+  for(const x of sources){
+    const row=el('div','manager-row'),info=el('div','manager-info');
+    info.append(el('div','manager-name',x.name),el('div','manager-type',x.type.toUpperCase()+' // '+(x.health||x.status||'pending').toUpperCase()),el('div','manager-url',x.url));
+    row.append(info);out.append(row);
+  }
+}
+function openManager(){managerMessage('');paintManager();dialog.showModal();}
+$('manageSources').addEventListener('click',openManager);
+$('railManage').addEventListener('click',openManager);
+$('closeManager').addEventListener('click',()=>dialog.close());
+dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});
+
+// Keyword watchlist and browser-local feed personalization.
+const watchDialog=$('watchManager');
+function watchMessage(message,error=false){$('watchMessage').textContent=message;$('watchMessage').classList.toggle('error',error)}
+function paintWatchManager(){const out=$('watchManagerList');out.replaceChildren();if(!watchTerms.length)out.append(el('div','empty','No terms yet. Add one above.'));
+ for(const term of watchTerms){const row=el('div','watch-manager-entry'),left=el('div');left.append(el('strong','',term),el('span','',items.filter(x=>hitTerms(x).includes(term)).length+' current matches'));const del=el('button','','REMOVE');del.type='button';del.setAttribute('aria-label','Remove watch term '+term);del.addEventListener('click',()=>{watchTerms=watchTerms.filter(x=>x!==term);if(watchFocus===term)watchFocus='';keepWatch();paintWatchManager();paintWatch();paintActiveFilters();render();watchMessage('REMOVED // '+term);});row.append(left,del);out.append(row);}}
+function openWatch(){watchMessage('');paintWatchManager();watchDialog.showModal();}
+$('manageWatch').addEventListener('click',openWatch);$('railWatch').addEventListener('click',openWatch);
+$('closeWatch').addEventListener('click',()=>watchDialog.close());watchDialog.addEventListener('click',e=>{if(e.target===watchDialog)watchDialog.close()});
+$('watchForm').addEventListener('submit',e=>{e.preventDefault();const term=$('watchInput').value.trim().replace(/\s+/g,' ');
+ if(term.length<2||term.length>80||/[\u0000-\u001f\u007f]/.test(term)){watchMessage('Use a 2–80 character printable keyword or phrase.',true);return;}
+ if(watchTerms.some(x=>x.toLocaleLowerCase()===term.toLocaleLowerCase())){watchMessage('That term already exists.',true);return;}
+ if(watchTerms.length>=maxWatchTerms){watchMessage('Maximum '+maxWatchTerms+' watch terms.',true);return;}
+ watchTerms.push(term);$('watchInput').value='';keepWatch();paintWatchManager();paintWatch();paintActiveFilters();render();watchMessage('WATCHING // '+term);
+});
+// Phase 1.5 // saved library and optional metadata-only Markdown export.
+function mdText(s){return String(s||'').replace(/[\r\n\t]+/g,' ').replace(/\\/g,'\\\\').replace(/([*_[\]`<>])/g,'\\$1').trim();}
+function articleMd(x){
+  const safeUrl=/^https:\/\/[^\s<>]+$/i.test(x.url)?x.url:'Link unavailable';
+  const note=savedRecords.get(x.id)?.note?.trim();
+  return ['### '+mdText(x.title),'','- **Source:** '+mdText(x.source),'- **Published:** '+mdText(fmt(x.date)),
+    '- **Original article:** '+safeUrl,'- **Topics:** '+mdText((x.topics||[]).join(', ')||'Uncategorized'),
+    '- **Saved:** '+mdText(fmt(savedRecords.get(x.id)?.savedAt)), '',
+    '**Summary:** '+(mdText(x.summary)||'_Not provided by feed._'),'',
+    '**Personal note:** '+(note?mdText(note):'_None._'),''].join('\n');
+}
+function savedMarkdown(selection=savedItems()){
+  return ['# SOC News Hub — Saved Articles','',
+  '_Personal reading list. Article text and viewpoints belong to their original sources. Verify source reporting before relying on it._','',
+  '**Exported:** '+mdText(new Intl.DateTimeFormat(undefined,{dateStyle:'medium',timeStyle:'short'}).format(new Date())),
+  '**Items:** '+selection.length,'','## Bookmarks','',...selection.map(articleMd)].join('\n');
+}
+async function copyMarkdown(payload,status){
+  try{if(!navigator.clipboard?.writeText)throw Error('Clipboard unavailable');await navigator.clipboard.writeText(payload);status.textContent='COPIED // Markdown copied to clipboard.';}
+  catch(_){try{const area=el('textarea');area.value=payload;area.style.cssText='position:fixed;left:-9999px';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();if(!ok)throw Error('Cannot copy');status.textContent='COPIED // Markdown copied to clipboard.';}
+  catch(_){status.textContent='Clipboard unavailable. Use DOWNLOAD .MD instead.';}}
+}
+function downloadMarkdown(payload,filename,status){const link=el('a');const url=URL.createObjectURL(new Blob([payload],{type:'text/markdown;charset=utf-8'}));link.href=url;link.download=filename;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);status.textContent='EXPORTED // '+filename;}
+function exportDate(){return new Date().toISOString().slice(0,10)}
+$('copySaved').addEventListener('click',()=>copyMarkdown(savedMarkdown(),$('savedStatus')));
+$('downloadSaved').addEventListener('click',()=>downloadMarkdown(savedMarkdown(),'soc-saved-articles-'+exportDate()+'.md',$('savedStatus')));
+const savedDialog=$('savedEditor');let editingSavedId=null;
+function openSavedEditor(id){const r=savedRecords.get(id);if(!r)return;editingSavedId=id;$('editingSavedTitle').textContent=r.title;$('savedNoteInput').value=r.note||'';$('savedEditorStatus').textContent='';savedDialog.showModal();}
+$('savedNoteInput').addEventListener('input',e=>{if(!editingSavedId)return;const r=savedRecords.get(editingSavedId);if(!r)return;r.note=e.target.value.slice(0,900);persistSaved();});
+$('closeSavedEditor').addEventListener('click',()=>{savedDialog.close();render();});
+savedDialog.addEventListener('close',()=>render());savedDialog.addEventListener('click',e=>{if(e.target===savedDialog)savedDialog.close();});
+$('copyOneSaved').addEventListener('click',()=>{const x=savedItems().find(v=>v.id===editingSavedId);if(x)copyMarkdown(savedMarkdown([x]),$('savedEditorStatus'));});
+$('downloadOneSaved').addEventListener('click',()=>{const x=savedItems().find(v=>v.id===editingSavedId);if(x)downloadMarkdown(savedMarkdown([x]),'soc-saved-article-'+exportDate()+'.md',$('savedEditorStatus'));});
+const personalizeDialog=$('personalizeDialog');
+function paintMixRail(){const summary=$('mixSummary'),tags=$('mixTags');tags.replaceChildren();
+ const visible=items.filter(x=>!mutedSources.has(x.source_id)&&!mutedHits(x).length);
+ const following=visible.filter(follows).length;
+ summary.textContent=preferredTopics.size+' FOLLOWED TOPICS · '+following+' MATCHING STORIES · '+muteWords.length+' MUTED PHRASES';
+ if(!preferredTopics.size)tags.append(el('span','mix-tag','◈ PICK YOUR TOPICS'));
+ else for(const topic of preferredTopics)tags.append(el('span','mix-tag',topic));
+}
+function paintPreferredTopics(){const root=$('preferredTopics');root.replaceChildren();
+ for(const topic of allTopics){const label=el('label','preferred-topic'),input=el('input');input.type='checkbox';input.checked=preferredTopics.has(topic);
+ input.setAttribute('aria-label','Follow topic '+topic);input.addEventListener('change',()=>{if(input.checked)preferredTopics.add(topic);else preferredTopics.delete(topic);saveMixPrefs();refreshPersonalization();});
+ label.append(input,document.createTextNode(topic));root.append(label);}
+}
+function paintMuteChips(){const root=$('muteChips');root.replaceChildren();
+ if(!muteWords.length){root.append(el('div','hint','No muted words. All keyword topics are visible.'));return;}
+ for(const term of muteWords){const chip=el('span','mute-chip'),remove=el('button','','×');remove.type='button';remove.title='Unmute '+term;remove.setAttribute('aria-label','Unmute '+term);
+ remove.addEventListener('click',()=>{muteWords=muteWords.filter(x=>x!==term);saveMixPrefs();paintMuteChips();$('muteStatus').textContent='UNMUTED // '+term;refreshPersonalization();});
+ chip.append(el('span','',term),remove);root.append(chip);}
+}
+$('muteForm').addEventListener('submit',e=>{e.preventDefault();const term=$('muteInput').value.trim().replace(/\s+/g,' ');
+ if(term.length<2||term.length>80||/[\u0000-\u001f\u007f]/.test(term)){$('muteStatus').textContent='Use 2–80 printable characters.';return;}
+ if(muteWords.some(x=>x.toLocaleLowerCase()===term.toLocaleLowerCase())){$('muteStatus').textContent='ALREADY MUTED // '+term;return;}
+ if(muteWords.length>=maxMuteWords){$('muteStatus').textContent='Maximum '+maxMuteWords+' muted phrases.';return;}
+ muteWords.push(term);$('muteInput').value='';$('muteStatus').textContent='MUTED // '+term;saveMixPrefs();paintMuteChips();refreshPersonalization();
+});
+function openPersonalizeDialog(){paintPersonalize();paintPreferredTopics();paintMuteChips();$('muteStatus').textContent='';personalizeDialog.showModal();}
+function paintPersonalize(){const out=$('personalizeSources');out.replaceChildren();if(!sources.length)out.append(el('div','empty','No sources configured yet.'));
+  for(const source of sources){const label=el('label','personalize-row'),info=el('span'),name=el('strong','',source.name),detail=el('small','',source.type+' // '+(source.health||source.status||'pending'));info.append(name,detail);
+    const checked=el('input');checked.type='checkbox';checked.checked=!mutedSources.has(source.id);checked.setAttribute('aria-label','Show stories from '+source.name);
+    checked.addEventListener('change',()=>{if(checked.checked)mutedSources.delete(source.id);else mutedSources.add(source.id);keepMuted();refreshPersonalization();});label.append(info,checked);out.append(label);}
+}
+$('openPersonalize').addEventListener('click',openPersonalizeDialog);$('railPersonalize').addEventListener('click',openPersonalizeDialog);
+$('openMyMix').addEventListener('click',()=>document.querySelector('.nav[data-view="My Mix"]')?.click());
+$('closePersonalize').addEventListener('click',()=>personalizeDialog.close());$('donePersonalize').addEventListener('click',()=>personalizeDialog.close());
+personalizeDialog.addEventListener('click',e=>{if(e.target===personalizeDialog)personalizeDialog.close();});
+$('restorePersonalize').addEventListener('click',()=>{mutedSources.clear();keepMuted();paintPersonalize();refreshPersonalization();});
+
+function updateArcadeScroll(){
+ const distance=Math.max(0,document.documentElement.scrollHeight-innerHeight);
+ const travel=Math.max(0,innerHeight-190);
+ const offset=distance?Math.round(scrollY/distance*travel):0;
+ document.querySelector('.arcade-scroll-sprite')?.style.setProperty('--scroll-y',offset+'px');
+}
+window.addEventListener('scroll',updateArcadeScroll,{passive:true});window.addEventListener('resize',updateArcadeScroll);updateArcadeScroll();
+// Local profile backup. Only the known, browser-local keys can be imported.
+const profileKeys=['soc-news-read-v1','soc-news-watch-v1','soc-news-saved','soc-news-saved-records-v1','soc-news-muted-sources-v1','soc-news-preferred-topics-v1','soc-news-muted-keywords-v1','soc-news-fx-off'];
+function profileBackup(){
+  const storage={};for(const key of profileKeys){const val=localStorage.getItem(key);if(val!==null)storage[key]=val;}
+  return {format:'soc-news-hub-profile',version:1,exportedAt:new Date().toISOString(),storage};
+}
+$('openProfile').addEventListener('click',()=>{$('profileStatus').textContent='';$('profileDialog').showModal();});
+$('closeProfile').addEventListener('click',()=>$('profileDialog').close());
+$('profileDialog').addEventListener('click',e=>{if(e.target===$('profileDialog'))$('profileDialog').close();});
+$('exportProfile').addEventListener('click',()=>{
+  try{const url=URL.createObjectURL(new Blob([JSON.stringify(profileBackup(),null,2)],{type:'application/json'}));
+    const link=el('a');link.href=url;link.download='soc-news-hub-profile-'+new Date().toISOString().slice(0,10)+'.json';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);$('profileStatus').textContent='PROFILE EXPORTED // Saved to your downloads.';
+  }catch(e){$('profileStatus').textContent='EXPORT FAILED // '+e.message;}
+});
+$('importProfile').addEventListener('change',async e=>{
+  const f=e.target.files?.[0];if(!f)return;
+  try{if(f.size>1024*1024)throw Error('Profile file is too large (maximum 1 MB).');
+    const profile=JSON.parse(await f.text());
+    if(profile?.format!=='soc-news-hub-profile'||profile.version!==1||!profile.storage||Array.isArray(profile.storage)||typeof profile.storage!=='object')throw Error('Invalid SOC News Hub profile.');
+    const values={};for(const [key,val] of Object.entries(profile.storage)){
+      if(!profileKeys.includes(key)||typeof val!=='string'||val.length>900000)throw Error('Invalid profile key or data.');
+      if(key==='soc-news-fx-off'){if(!['true','false'].includes(val))throw Error('Invalid visual setting.');}
+      else if(!Array.isArray(JSON.parse(val)))throw Error('Invalid profile entries.');
+      values[key]=val;
+    }
+    if(!confirm('Import this profile? It replaces the SOC News Hub settings in this browser.'))return;
+    for(const key of profileKeys)localStorage.removeItem(key);
+    for(const [key,val] of Object.entries(values))localStorage.setItem(key,val);
+    location.reload();
+  }catch(err){$('profileStatus').textContent='IMPORT FAILED // '+err.message;}finally{e.target.value='';}
+});
+
+paintClock();setInterval(paintClock,1000);showIdentity();load();setInterval(load,300000);
+</script>
 </body>
 </html>

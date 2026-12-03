@@ -1,89 +1,91 @@
-# SOC News Hub · Neon Frequency (GitHub Pages starter)
+# SOC News Hub // Neon Frequency
 
-An open-source, static-site foundation for a cybersecurity RSS + community news dashboard. The retro UI and feed pipeline work without a paid server. This is **a new GitHub Pages starter**, **not yet a faithful migration of the previously accepted internal SOC News Hub Community Edition**. To retain every accepted feature and all real feed configuration, port the actual current application into this structure after reviewing the source.
+**Open-source cybersecurity news dashboard, migrated from the accepted Phase 1.7 Community Edition to GitHub Pages.**
 
-## Publish on GitHub Pages
+**Website:** https://CyberJay717.github.io/soc-news-hub/ (after deployment)
 
-1. Sign into GitHub and create a **public** repository named **`soc-news-hub`** at <https://github.com/new>. Do not choose a README, `.gitignore`, or license during creation; these are included here.
-2. Extract this ZIP on your computer. In PowerShell, open the **extracted project directory** and run the Git commands below to upload the entire folder (including the hidden `.github` directory). If you prefer a graphical interface, you can use GitHub Desktop instead.
+This edition preserves the original Phase 1.7 interface: synthwave/retro-80s design, source monitor, News, Advisories, Community Chatter, My Mix, Trending, watchlists, saved articles, read state, browser-local notes, muted sources/keywords, Markdown export, and CRT effects. It does **not** substitute the simplified starter interface.
 
-   ```powershell
-   git init
-   git branch -M main
-   git remote add origin https://github.com/CyberJay717/soc-news-hub.git
-   git add .
-   git commit -m "Initial GitHub Pages starter"
-   git push -u origin main
-   ```
-3. In the repository, open **Settings → Pages → Build and deployment → Source → GitHub Actions**.
-4. Open **Actions → Refresh feeds and deploy Pages → Run workflow → Run workflow**. On first use, you may need to enable repository Actions. Verify that the test, fetch, and deployment steps pass.
-5. Your site will be available at <https://CyberJay717.github.io/soc-news-hub/> once GitHub reports a successful deployment. This link will not work before creating and publishing the repository.
+## Architecture
 
-## How it works
+- `site/index.html`: original Neon Frequency dashboard with GitHub Pages-compatible feed calls and profile backup controls.
+- `sources.json`: shared public RSS/Atom source list (10 original sources; 6 community sources). Stable source IDs preserved.
+- `scripts/feedlib.py`: original Phase 1.7 feed parser, topic categorization, hostname safety and headline trend grouping (96-hour multi-source trends).
+- `scripts/build_feed.py`: GitHub Actions snapshot generator with 14-day retention, up to 250 items **per source**, outage retention and URL deduplication.
+- `site/data/feed.json`: generated, published feed snapshot. GitHub Actions commits this file to retain the rolling archive across workflow runs.
+- `.github/workflows/pages.yml`: scheduled hourly collection and GitHub Pages deployment. The schedule is **best effort** and may be delayed by GitHub.
+- `docs/PROFILE_MIGRATION.md`: instructions for moving browser-local bookmarks and settings from the old localhost origin to GitHub Pages.
+- `tests/test_build_feed.py`: eight offline regression tests; no dependencies beyond Python 3.12.
 
-```text
-sources.json (public feed list)
-      ↓
-GitHub Actions, scheduled at minute 17 every hour (UTC)
-      ↓
-scripts/build_feed.py (RSS / Atom, dedupe, trim, 14 days, 250 per source)
-      ↓
-site/data/articles.json (committed rolling archive)
-      ↓
-GitHub Pages deploys the entire site/ folder
-      ↓
-Browser renders news + saved articles + notes + read state + watchlist
+### What changes compared with the localhost release?
+
+| Phase 1.7 (localhost) | GitHub Pages edition |
+| --- | --- |
+| `server.py` exposes `GET /api/feed` | browser loads relative `./data/feed.json` |
+| `GET /api/refresh` triggers Python immediately | CHECK FOR UPDATES reloads the last published snapshot; the scheduled Actions workflow performs new fetches |
+| `POST/DELETE /api/sources` writes shared settings locally | source directory is read-only; contributors propose edits to `sources.json` through GitHub |
+| personal browser `localStorage` on localhost | same storage keys on the Pages origin; optional export/import migration |
+| localhost-only server | public static website; no passwords or SSO |
+
+**No application sign-in.** All visitors can read the published feed archive. Saved articles, personal notes, watch terms, read history, and preferences stay in the visitor's browser and are not included in `feed.json`.
+
+## Install in the existing GitHub repository
+
+The starter repository `CyberJay717/soc-news-hub` already exists. **Do not run `git init` again**, and do not overwrite the `.git` folder. Make a clean checkout so you can review the changes before publishing:
+
+```powershell
+git clone https://github.com/CyberJay717/soc-news-hub.git
+cd soc-news-hub
+git switch -c migrate-community-pages
 ```
 
-- **This is a public website.** No login, no central database and no private user sync.
-- Visitor notes, saved article snapshots, read status and topic watchlist live in browser `localStorage`. Use the **Export personal data** and **Import personal data** controls for backups or moving devices.
-- Public RSS feeds may block automated polling, change URL, redirect or return invalid XML. Failures are logged in GitHub Actions, and previously collected articles can remain for up to 14 days.
-- GitHub Actions schedules are best-effort and may run late; GitHub may disable schedules for inactive public repositories after 60 days. Use the Actions tab to re-enable and run them manually.
-- This workflow uses `GITHUB_TOKEN` to commit the updated public article archive to `main` and then publishes it with the GitHub Pages deployment action. If you later protect `main`, adjust the workflow for a dedicated data branch or repository rules.
-- Browser refresh occurs hourly while the page is open, but actual news freshness depends on successful scheduled GitHub Actions runs.
-- `sources.json` includes *starter feeds*, not your old `sources.json`; replace/merge only after reviewing the existing source config. Information Security Stack Exchange is included as a community feed; additional forum feeds can be added once validated.
-- The app stores **short article previews** with attribution and links to the original publishers. Check feed terms and do not republish full protected content.
+Extract this release ZIP somewhere else. Copy the **contents of `soc-news-hub-pages/`** into your checkout, overwriting matching source files. The following superseded starter files can then be removed:
 
-## Edit feeds
-
-Edit [`sources.json`](./sources.json) on GitHub, or clone the repository, make a change and open a pull request. Each enabled source needs a stable `id`, a public HTTPS `url`, a `name`, and a `category` equal to `News` or `Community Chatter`.
-
-**Do not publish** API keys, `.env` files, internal URLs, private SOC incident data, personal bookmarks/notes, or company-owned code unless you have the right to release it. Review all pre-existing app files before open-sourcing them.
-
-## Develop locally
-
-Run the automated tests:
-
-```bash
-python -m unittest discover -s tests -v
+```powershell
+git rm site/app.js site/styles.css site/data/articles.json
 ```
 
-Refresh public feeds when you have network access:
+Check the code and tests before opening a pull request:
 
-```bash
-python scripts/build_feed.py
+```powershell
+py -3 -m unittest discover -s tests -v
+git status
+git add .
+git commit -m "feat: migrate original Neon Frequency Community Edition to GitHub Pages"
+git push -u origin migrate-community-pages
 ```
 
-Preview the site locally from the repository root:
+Open the suggested GitHub pull-request URL. **Review the changed files for private data and confirm you have rights to publish the original internal project before merging.** For a direct upgrade instead of a pull request, copy into your current checkout on `main` and commit as usual.
 
-```bash
-python -m http.server 8000 --directory site
+## Configure Pages
+
+In **Settings → Pages**, under **Build and deployment**, select **Source: GitHub Actions**. The `.github/workflows/pages.yml` workflow handles both feed collection and deployment.
+
+After merging into `main`, go to **Actions → Refresh feeds and publish SOC News Hub → Run workflow** and confirm it completes. This performs the first external feed collection and deploys the site. GitHub Actions needs permission to push updated `site/data/feed.json`; if the commit step fails, check repository Actions permissions and branch protection policies.
+
+## Local tests and preview
+
+```powershell
+py -3 -m unittest discover -s tests -v
+py -3 -m http.server 8765 --directory site
 ```
 
-Then open <http://localhost:8000/>.
+Open http://localhost:8765/ . This shows the UI and the included **empty initial snapshot**. To populate it, use `py -3 scripts/build_feed.py` while connected to the Internet, then reload the preview. There is no server API in this release.
 
-## Project files
+**Do not open `site/index.html` via `file://`**; use a local HTTP server so the `fetch` call works correctly.
 
-| Path | Purpose |
-|---|---|
-| `site/index.html`, `site/styles.css`, `site/app.js` | Static site UI |
-| `site/data/articles.json` | Rolling, public article archive |
-| `sources.json` | Shared, public RSS configuration |
-| `scripts/build_feed.py` | stdlib-only RSS/Atom ingestion |
-| `.github/workflows/pages.yml` | Test, hourly feed update, GitHub Pages deploy |
-| `tests/` | Offline parser and safety tests |
-| `LICENSE`, `SECURITY.md`, `CONTRIBUTING.md` | Open-source project metadata |
+## Retention and reliability
 
-## Licensing
+The collector captures up to 35 items per source per fetch (original parser behavior), retains articles for 14 days using their published timestamps (or first-seen timestamps when undated), caps saved items to 250 **per source**, and deduplicates outgoing links. If a feed fails, previously collected unexpired articles are preserved. On 429 responses the collector respects backoff across scheduled executions. The source monitor reports failures and quiet sources.
 
-This starter code is distributed under the MIT License. The license covers the project's code, **not** content linked from third-party publishers. Before incorporating code previously used for internal organizational purposes, verify that you own the copyright or have explicit permission to license and publish it.
+The feed snapshot is committed about once per hour, creating repository history and build activity; for a large, busy installation you may want a storage backend or an optimized history strategy later. GitHub Pages, Actions, RSS providers, and public feeds have their own usage limits and availability policies.
+
+## Privacy, contributions and licensing
+
+- Do not publish credentials, restricted datasets, internal service names, SOC event logs, or personal notes.
+- Never put tokens in the static website. Feed source changes are reviewed in GitHub.
+- All article content belongs to its original source. The app displays feed metadata and short excerpts, linking to the publisher for full coverage.
+- Public GitHub Pages is **not** a private internal network application.
+- This repository continues the MIT license from the starter. Verify ownership/authorization for any source code or assets before releasing them publicly.
+
+Read [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), and [profile migration instructions](docs/PROFILE_MIGRATION.md) before release.

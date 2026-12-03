@@ -1,256 +1,214 @@
 #!/usr/bin/env python3
-"""Turn public RSS/Atom feeds into a small, safe static JSON archive.
+"""Build a rolling, GitHub Pages-compatible feed snapshot from public RSS/Atom.
 
-Runs in GitHub Actions, not in GitHub Pages. Stdlib only.
+The script writes only site/data/feed.json. GitHub Actions commits that file so
+retained articles survive across fresh, ephemeral workflow runners.
 """
 from __future__ import annotations
-
-import hashlib
-import html
-import ipaddress
+import concurrent.futures
+import datetime as dt
 import json
-import re
+import os
 import sys
-import urllib.error
-import urllib.parse
-import urllib.request
-import xml.etree.ElementTree as ET
-from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timedelta, timezone
-from email.utils import parsedate_to_datetime
-from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urlsplit
 
-ROOT = Path(__file__).resolve().parent.parent
-SOURCES_PATH = ROOT / "sources.json"
-OUT_PATH = ROOT / "site" / "data" / "articles.json"
-DAYS_TO_KEEP = 14
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import feedlib
+
+ROOT = Path(__file__).resolve().parents[1]
+OUTPUT = ROOT / 'site' / 'data' / 'feed.json'
+SOURCES = ROOT / 'sources.json'
+RETENTION_DAYS = 14
 MAX_PER_SOURCE = 250
-MAX_FEED_BYTES = 2_000_000
-HTTP_TIMEOUT = 15
-ATOM = "{http://www.w3.org/2005/Atom}"
-DC = "{http://purl.org/dc/elements/1.1/}"
 
 
-class TextOnly(HTMLParser):
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.fragments: list[str] = []
-        self.skip_depth = 0
-
-    def handle_starttag(self, tag, attrs):
-        if tag in {"script", "style"}:
-            self.skip_depth += 1
-        elif tag in {"br", "p", "div", "li"}:
-            self.fragments.append(" ")
-
-    def handle_endtag(self, tag):
-        if tag in {"script", "style"} and self.skip_depth:
-            self.skip_depth -= 1
-        elif tag in {"p", "div", "li"}:
-            self.fragments.append(" ")
-
-    def handle_data(self, data):
-        if not self.skip_depth:
-            self.fragments.append(data)
+def now_utc() -> dt.datetime:
+    return dt.datetime.now(dt.timezone.utc)
 
 
-def plain_text(value: str | None, limit: int) -> str:
-    parser = TextOnly()
-    parser.feed(value or "")
-    cleaned = re.sub(r"\s+", " ", html.unescape("".join(parser.fragments))).strip()
-    return cleaned[:limit].rstrip()
-
-
-def valid_web_url(url: str | None) -> str | None:
-    if not url or not isinstance(url, str):
-        return None
+def iso(value):
     try:
-        parsed = urllib.parse.urlsplit(url.strip())
-        if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
+        if not isinstance(value, str) or not value:
             return None
-        hostname = parsed.hostname.strip(".").lower()
-        if hostname in {"localhost", "localhost.localdomain"} or hostname.endswith(".localhost"):
-            return None
-        try:
-            ip = ipaddress.ip_address(hostname)
-            if not ip.is_global:
-                return None
-        except ValueError:
-            pass
-        return url.strip()
+        d = dt.datetime.fromisoformat(value.replace('Z', '+00:00'))
+        return d.replace(tzinfo=dt.timezone.utc) if d.tzinfo is None else d.astimezone(dt.timezone.utc)
     except ValueError:
         return None
 
 
-def canonical_link(url: str) -> str:
-    parsed = urllib.parse.urlsplit(url)
-    query = urllib.parse.parse_qsl(parsed.query, keep_blank_values=True)
-    query = sorted((k, v) for k, v in query if not k.lower().startswith("utm_") and k.lower() not in {"gclid", "fbclid", "mc_cid", "mc_eid"})
-    path = parsed.path.rstrip("/") or "/"
-    return urllib.parse.urlunsplit((parsed.scheme.lower(), parsed.netloc.lower(), path, urllib.parse.urlencode(query), ""))
+def article_date(item):
+    # Undated items expire based on when they were first seen; never invent a
+    # publication date for the visible UI.
+    return iso(item.get('date')) or iso(item.get('first_seen'))
 
 
-def parse_date(value: str | None, now: datetime) -> datetime:
-    if not value:
-        return now
+def canonical_url(url: str):
+    # Match Phase 1.7 URL deduplication. URL query parameters can represent
+    # tracking tokens; they are ignored for a stable display entry.
+    return url.split('?', 1)[0].rstrip('/')
+
+
+def valid_article(a):
+    if not isinstance(a, dict):
+        return False
+    u = a.get('url')
+    if not isinstance(u, str):
+        return False
     try:
-        candidate = parsedate_to_datetime(value)
-    except (ValueError, TypeError, IndexError):
-        try:
-            candidate = datetime.fromisoformat(value.replace("Z", "+00:00"))
-        except (ValueError, TypeError):
-            return now
-    if candidate.tzinfo is None:
-        candidate = candidate.replace(tzinfo=timezone.utc)
-    candidate = candidate.astimezone(timezone.utc)
-    if candidate > now + timedelta(hours=6):
-        return now
-    return candidate
+        parsed = urlsplit(u)
+        if parsed.scheme != 'https' or not parsed.hostname or parsed.username or parsed.password:
+            return False
+    except ValueError:
+        return False
+    return isinstance(a.get('id'), str) and isinstance(a.get('title'), str) and isinstance(a.get('source_id'), str)
 
 
-def node_text(node: ET.Element, *tags: str) -> str:
-    for tag in tags:
-        child = node.find(tag)
-        if child is not None and child.text:
-            return child.text
-    return ""
+def load_sources(path=SOURCES):
+    configured = json.loads(path.read_text(encoding='utf-8'))
+    if not isinstance(configured, list) or len(configured) > feedlib.MAX_SOURCES:
+        raise ValueError('sources.json must be an array of up to 40 sources')
+    normalized = [feedlib.normalize_source(s) for s in configured]
+    if len({x['id'] for x in normalized}) != len(normalized):
+        raise ValueError('Duplicate feed URL in sources.json')
+    if len({x['name'].casefold() for x in normalized}) != len(normalized):
+        raise ValueError('Duplicate feed name in sources.json')
+    for given, norm in zip(configured, normalized):
+        if 'id' in given and given['id'] != norm['id']:
+            raise ValueError('Source ID does not match its URL: '+norm['name'])
+    return normalized
 
 
-def parse_feed(payload: bytes, source: dict, now: datetime) -> list[dict]:
-    root = ET.fromstring(payload)
-    root_kind = root.tag.rsplit("}", 1)[-1].lower()
-    if root_kind == "feed":
-        entries = root.findall(f"{ATOM}entry")
-        is_atom = True
-    else:
-        entries = root.findall("./channel/item")
-        if not entries and root_kind == "rdf":
-            entries = [e for e in root.iter() if e.tag.rsplit("}", 1)[-1] == "item"]
-        is_atom = False
+def load_previous(path=OUTPUT):
+    try:
+        payload = json.loads(path.read_text(encoding='utf-8'))
+        if not isinstance(payload, dict) or not isinstance(payload.get('items'), list):
+            return {'items': [], 'sources': []}
+        return payload
+    except (OSError, ValueError, UnicodeDecodeError):
+        return {'items': [], 'sources': []}
 
-    results: list[dict] = []
-    for entry in entries[:600]:
-        title = plain_text(node_text(entry, f"{ATOM}title" if is_atom else "title"), 260)
-        if is_atom:
-            link = next((el.attrib.get("href", "") for el in entry.findall(f"{ATOM}link") if el.attrib.get("rel", "alternate") == "alternate"), "")
-            summary = node_text(entry, f"{ATOM}summary", f"{ATOM}content")
-            published = node_text(entry, f"{ATOM}published", f"{ATOM}updated")
-        else:
-            link = node_text(entry, "link")
-            summary = node_text(entry, "description", "{http://purl.org/rss/1.0/modules/content/}encoded")
-            published = node_text(entry, "pubDate", f"{DC}date", "date")
-        link = valid_web_url(link)
-        if not title or not link:
+
+def build_snapshot(configured, previous, fetched, timestamp=None):
+    """Return the full Phase 1.7 API-compatible JSON contract, fully offline.
+
+    `fetched` is a list of `(items, status)` pairs, corresponding to the sources.
+    """
+    now = timestamp or now_utc()
+    checked = now.isoformat()
+    if len(fetched) != len(configured):
+        raise ValueError('Source results length mismatch')
+    min_date = now - dt.timedelta(days=RETENTION_DAYS)
+    allowed_ids = {s['id'] for s in configured}
+    previous_sources = {x.get('id'): x for x in previous.get('sources', []) if isinstance(x, dict)}
+    old_items = {}
+    for a in previous.get('items', []):
+        if not valid_article(a) or a['source_id'] not in allowed_ids:
             continue
-        published_at = parse_date(published, now)
-        if published_at < now - timedelta(days=DAYS_TO_KEEP):
-            continue
-        clean_link = canonical_link(link)
-        results.append({
-            "id": hashlib.sha256(clean_link.encode("utf-8")).hexdigest()[:20],
-            "title": title,
-            "url": link,
-            "summary": plain_text(summary, 420),
-            "published_at": published_at.isoformat().replace("+00:00", "Z"),
-            "source_id": source["id"],
-            "source": source["name"],
-            "category": source["category"],
-        })
-    return results
-
-
-def fetch_feed(source: dict, now: datetime) -> list[dict]:
-    url = valid_web_url(source.get("url"))
-    if not url:
-        raise ValueError(f"HTTPS source URL is invalid: {source.get('id')}")
-    req = urllib.request.Request(url, headers={"User-Agent": "SOC-News-Hub-OpenSource/0.1 (public RSS index)", "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"})
-    with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT) as response:
-        if response.geturl() != url and not valid_web_url(response.geturl()):
-            raise ValueError("Unsafe feed redirect")
-        payload = response.read(MAX_FEED_BYTES + 1)
-    if len(payload) > MAX_FEED_BYTES:
-        raise ValueError("Feed exceeds 2MB safety limit")
-    return parse_feed(payload, source, now)
-
-
-def curated_archive(existing: list[dict], incoming: list[dict], sources: list[dict], now: datetime) -> list[dict]:
-    allowed = {src["id"]: src for src in sources if src.get("enabled", True)}
-    cutoff = now - timedelta(days=DAYS_TO_KEEP)
-    combined: dict[str, dict] = {}
-    # Existing items first; fresh RSS entries can replace them.
-    for item in existing + incoming:
-        if not isinstance(item, dict) or item.get("source_id") not in allowed:
-            continue
-        url = valid_web_url(item.get("url"))
-        if not url:
-            continue
-        dt = parse_date(item.get("published_at"), now)
-        if dt < cutoff:
-            continue
-        source = allowed[item["source_id"]]
-        title = plain_text(item.get("title"), 260)
-        if not title:
-            continue
-        clean_link = canonical_link(url)
-        item_id = hashlib.sha256(clean_link.encode("utf-8")).hexdigest()[:20]
-        combined[item_id] = {
-            "id": item_id, "title": title, "url": url,
-            "summary": plain_text(item.get("summary"), 420),
-            "published_at": dt.isoformat().replace("+00:00", "Z"),
-            "source_id": source["id"], "source": source["name"], "category": source["category"],
-        }
-    sorted_articles = sorted(combined.values(), key=lambda a: a["published_at"], reverse=True)
-    counters: dict[str, int] = {}
-    limited = []
-    for item in sorted_articles:
-        source_id = item["source_id"]
-        if counters.get(source_id, 0) < MAX_PER_SOURCE:
-            limited.append(item)
-            counters[source_id] = counters.get(source_id, 0) + 1
-    return limited
-
-
-def main() -> int:
-    now = datetime.now(timezone.utc)
-    data = json.loads(SOURCES_PATH.read_text(encoding="utf-8"))
-    sources = [s for s in data.get("sources", []) if s.get("enabled", True)]
-    if not sources:
-        print("No enabled public sources.")
-        return 1
-    if len({s["id"] for s in sources}) != len(sources):
-        print("Duplicate source IDs in sources.json.", file=sys.stderr)
-        return 1
-    existing = {}
-    if OUT_PATH.exists():
-        existing = json.loads(OUT_PATH.read_text(encoding="utf-8"))
-    incoming: list[dict] = []
-    succeeded = 0
-    with ThreadPoolExecutor(max_workers=min(6, len(sources))) as pool:
-        jobs = {pool.submit(fetch_feed, source, now): source for source in sources}
-        for job in as_completed(jobs):
-            source = jobs[job]
+        item = dict(a)
+        item.pop('trend_id', None)
+        item.pop('trend_sources', None)
+        item.pop('trend_mentions', None)
+        if article_date(item) and article_date(item) >= min_date:
+            old_items[(item['source_id'], canonical_url(item['url']))] = item
+    all_mentions = []
+    source_rows = []
+    by_source = {}
+    for source, (new_items, status) in zip(configured, fetched):
+        prev = previous_sources.get(source['id'], {})
+        if not isinstance(new_items, list) or not isinstance(status, dict):
+            raise ValueError('Invalid collector result')
+        per_source = {key[1]: obj for key, obj in old_items.items() if key[0] == source['id']}
+        for raw in new_items:
+            if not valid_article(raw) or raw['source_id'] != source['id']:
+                continue
+            item = dict(raw)
+            key = canonical_url(item['url'])
+            old = per_source.get(key, {})
+            item['first_seen'] = old.get('first_seen') or checked
+            if article_date(item) is None or article_date(item) < min_date:
+                continue
+            # Newly fetched source metadata replaces retained copies for matching URLs.
+            per_source[key] = item
+            all_mentions.append(item)
+        ordered = sorted((a for a in per_source.values() if article_date(a) and article_date(a) >= min_date),
+                         key=lambda a: (article_date(a), a.get('first_seen') or ''), reverse=True)[:MAX_PER_SOURCE]
+        by_source[source['id']] = ordered
+        latest = max((iso(a.get('date')) for a in ordered if iso(a.get('date'))), default=None)
+        row = {**source, **status}
+        row['count'] = len(ordered)
+        row['last_checked'] = checked
+        row['last_success'] = checked if status.get('status') == 'ok' else prev.get('last_success')
+        row['latest_article'] = latest.isoformat() if latest else None
+        if status.get('status') == 'rate_limited':
             try:
-                found = job.result()
-                incoming.extend(found)
-                succeeded += 1
-                print(f"OK: {source['name']}: {len(found)} recent articles")
-            except (urllib.error.URLError, ET.ParseError, ValueError, OSError, TimeoutError) as exc:
-                print(f"WARN: {source['name']}: {exc}", file=sys.stderr)
-
-    items = curated_archive(existing.get("articles", []), incoming, sources, now)
-    published = {
-        "generated_at": now.isoformat().replace("+00:00", "Z"),
-        "last_successful_fetch": now.isoformat().replace("+00:00", "Z") if succeeded else existing.get("last_successful_fetch"),
-        "articles": items,
-        "sources": [{"id": s["id"], "name": s["name"], "category": s["category"]} for s in sources],
+                backoff = max(3600, min(int(status.get('retry_after_seconds', 0)), 86400))
+            except (ValueError, TypeError):
+                backoff = 3600
+            row['retry_at'] = (now + dt.timedelta(seconds=backoff)).isoformat()
+        if status.get('status') == 'ok':
+            row['health'] = 'empty' if not ordered else 'undated' if not latest else 'quiet' if (now-latest).total_seconds() > feedlib.STALE_HOURS*3600 else 'healthy'
+        source_rows.append(row)
+    # Present identical outgoing URLs only once, retaining the configured-source order.
+    display_by_url = {}
+    for source in configured:
+        for article in by_source[source['id']]:
+            key = canonical_url(article['url'])
+            if key not in display_by_url:
+                display_by_url[key] = dict(article)
+    displayed = sorted(display_by_url.values(), key=lambda a: (article_date(a) or min_date, a['id']), reverse=True)
+    # Cross-source trending uses newly fetched independent mentions plus retained
+    # unique stories. Do not count multiple updates from one source twice.
+    unique_coverage = {(a['source_id'], canonical_url(a['url'])): a for a in displayed}
+    for a in all_mentions:
+        unique_coverage[(a['source_id'], canonical_url(a['url']))] = a
+    # Add retained cross-source duplicates that were hidden by global display deduplication.
+    for stories in by_source.values():
+        for a in stories:
+            unique_coverage.setdefault((a['source_id'], canonical_url(a['url'])), a)
+    trending = feedlib.coverage_trends(list(unique_coverage.values()), displayed)
+    return {
+        'items': displayed,
+        'trending': trending,
+        'trend_window_hours': feedlib.TREND_WINDOW_HOURS,
+        'stale_hours': feedlib.STALE_HOURS,
+        'sources': source_rows,
+        'checked': checked,
+        'refreshing': False,
+        'retention_days': RETENTION_DAYS,
+        'max_articles_per_source': MAX_PER_SOURCE,
     }
-    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    OUT_PATH.write_text(json.dumps(published, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    print(f"Output: {len(items)} retained articles, {succeeded}/{len(sources)} sources fetched")
-    # Existing cached data stays live if upstream feeds have transient failures.
-    return 0 if succeeded or items else 1
 
 
-if __name__ == "__main__":
-    raise SystemExit(main())
+def build():
+    configured = load_sources()
+    previous = load_previous()
+    # Bound per-host traffic and respect an independent upstream's rate limits.
+    # No Reddit sources are shipped in this Community Edition.
+    old_status = {x.get('id'): x for x in previous.get('sources', []) if isinstance(x, dict)}
+    started_at = now_utc()
+    def collect(source):
+        prior = old_status.get(source['id'], {})
+        if prior.get('status') == 'rate_limited' and (iso(prior.get('retry_at')) or started_at) > started_at:
+            return [], {'status':'rate_limited','health':'rate_limited','count':0,
+                        'error':'Rate limited; waiting for upstream backoff',
+                        'retry_after_seconds':int((iso(prior['retry_at']) - started_at).total_seconds())}
+        return feedlib.fetch(source)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        fetched = list(pool.map(collect, configured))
+    result = build_snapshot(configured, previous, fetched)
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    tmp = OUTPUT.with_suffix('.json.tmp')
+    tmp.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    os.replace(tmp, OUTPUT)
+    success = sum(x['status'] == 'ok' for x in result['sources'])
+    print(f'Collected {len(result["items"])} unique articles across {len(configured)} sources; {success} sources reachable.')
+    for row in result['sources']:
+        if row.get('status') != 'ok':
+            print(f'  WARN: {row["name"]}: {row.get("status")} — {row.get("error", "unknown error")}')
+    if configured and not success and not result['items']:
+        print('WARN: No feed success and no retained stories. Site will show source health until a feed becomes available.')
+
+
+if __name__ == '__main__':
+    build()

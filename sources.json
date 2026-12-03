@@ -1,39 +1,62 @@
-{
-  "sources": [
-    {
-      "id": "bleepingcomputer",
-      "name": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/feed/",
-      "category": "News",
-      "enabled": true
-    },
-    {
-      "id": "thehackernews",
-      "name": "The Hacker News",
-      "url": "https://feeds.feedburner.com/TheHackersNews",
-      "category": "News",
-      "enabled": true
-    },
-    {
-      "id": "securityweek",
-      "name": "SecurityWeek",
-      "url": "https://www.securityweek.com/feed/",
-      "category": "News",
-      "enabled": true
-    },
-    {
-      "id": "krebs",
-      "name": "Krebs on Security",
-      "url": "https://krebsonsecurity.com/feed/",
-      "category": "News",
-      "enabled": true
-    },
-    {
-      "id": "security-stackexchange",
-      "name": "Information Security Stack Exchange",
-      "url": "https://security.stackexchange.com/feeds",
-      "category": "Community Chatter",
-      "enabled": true
-    }
-  ]
-}
+[
+  {
+    "id": "9676afaed1a7332b",
+    "name": "BleepingComputer",
+    "type": "News",
+    "url": "https://www.bleepingcomputer.com/feed/"
+  },
+  {
+    "id": "4359bb4a3387d403",
+    "name": "Krebs on Security",
+    "type": "News",
+    "url": "https://krebsonsecurity.com/feed/"
+  },
+  {
+    "id": "6ebfe03c7f39a4b5",
+    "name": "The Hacker News",
+    "type": "News",
+    "url": "https://feeds.feedburner.com/TheHackersNews"
+  },
+  {
+    "id": "1325ef79144357aa",
+    "name": "CIS Advisories",
+    "type": "Advisory",
+    "url": "https://www.cisecurity.org/feed/advisories"
+  },
+  {
+    "id": "c8850c3045e7a8f4",
+    "name": "Information Security Stack Exchange",
+    "type": "Community",
+    "url": "https://security.stackexchange.com/feeds"
+  },
+  {
+    "id": "ed24c6bd27df75e3",
+    "name": "Lobsters — Security",
+    "type": "Community",
+    "url": "https://lobste.rs/t/security.rss"
+  },
+  {
+    "id": "af7031f1a3e789be",
+    "name": "MalwareTips Forums",
+    "type": "Community",
+    "url": "https://malwaretips.com/forums/-/index.rss"
+  },
+  {
+    "id": "1252a140e25bc567",
+    "name": "Wilders Security Forums",
+    "type": "Community",
+    "url": "https://www.wilderssecurity.com/forums/-/index.rss"
+  },
+  {
+    "id": "d39cd672fa0c156e",
+    "name": "Hacker News — Cybersecurity",
+    "type": "Community",
+    "url": "https://hnrss.org/newest?q=cybersecurity"
+  },
+  {
+    "id": "99eb12b5c07fca24",
+    "name": "Infosec.Exchange — #infosec",
+    "type": "Community",
+    "url": "https://infosec.exchange/tags/infosec.rss"
+  }
+]
