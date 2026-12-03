@@ -112,5 +112,75 @@
     "name": "NANOG — Network Operations",
     "type": "Community",
     "url": "https://seclists.org/rss/nanog.rss"
+  },
+  {
+    "name": "The Record",
+    "type": "News",
+    "url": "https://therecord.media/feed"
+  },
+  {
+    "name": "Dark Reading",
+    "type": "News",
+    "url": "https://www.darkreading.com/rss.xml"
+  },
+  {
+    "name": "SecurityWeek",
+    "type": "News",
+    "url": "https://www.securityweek.com/feed/"
+  },
+  {
+    "name": "The Register — Security",
+    "type": "News",
+    "url": "https://www.theregister.com/security/headlines.atom"
+  },
+  {
+    "name": "CyberScoop",
+    "type": "News",
+    "url": "https://cyberscoop.com/feed/"
+  },
+  {
+    "name": "CISA Cybersecurity Advisories",
+    "type": "Advisory",
+    "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+  },
+  {
+    "name": "UK NCSC",
+    "type": "Advisory",
+    "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"
+  },
+  {
+    "name": "Fortinet Outbreak Alerts",
+    "type": "Advisory",
+    "url": "https://filestore.fortinet.com/fortiguard/rss/outbreakalert.xml"
+  },
+  {
+    "name": "The DFIR Report",
+    "type": "Research",
+    "url": "https://thedfirreport.com/feed/"
+  },
+  {
+    "name": "Elastic Security Labs",
+    "type": "Research",
+    "url": "https://www.elastic.co/security-labs/rss/feed.xml"
+  },
+  {
+    "name": "Cisco Talos",
+    "type": "Research",
+    "url": "https://blog.talosintelligence.com/rss/"
+  },
+  {
+    "name": "Unit 42",
+    "type": "Research",
+    "url": "https://unit42.paloaltonetworks.com/feed/"
+  },
+  {
+    "name": "Volexity Threat Research",
+    "type": "Research",
+    "url": "https://www.volexity.com/feed/"
+  },
+  {
+    "name": "SANS Internet Storm Center",
+    "type": "Research",
+    "url": "https://isc.sans.edu/rssfeed.xml"
   }
 ]

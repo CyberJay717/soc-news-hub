@@ -326,6 +326,7 @@
       <button class="nav active" data-view="All intelligence" aria-current="page"><span class="nav-num" aria-hidden="true">🕹️</span><span>Overview</span></button>
       <button class="nav" data-view="My Mix"><span class="nav-num" aria-hidden="true">💿</span><span>◈ My Mix</span></button>
       <button class="nav" data-view="News"><span class="nav-num" aria-hidden="true">👾</span><span>Security news</span></button>
+      <button class="nav" data-view="Research"><span class="nav-num" aria-hidden="true">🔬</span><span>Threat research</span></button>
       <button class="nav" data-view="Advisory"><span class="nav-num" aria-hidden="true">📼</span><span>Advisories</span></button>
       <button class="nav" data-view="Community"><span class="nav-num" aria-hidden="true">📺</span><span>Community chatter</span></button>
       <button class="nav" data-view="Trending"><span class="nav-num" aria-hidden="true">🎸</span><span>Trending coverage</span></button>
@@ -348,7 +349,7 @@
     <div class="section-heading"><span class="section-kicker">// Channel telemetry</span><span class="last-updated" id="updated" aria-live="polite">Waiting for first feed check…</span></div>
     <section class="stats" aria-label="Feed statistics">
       <div class="stat"><span class="stat-label">Signals captured</span><div class="stat-main"><strong class="stat-number" id="total">—</strong><span class="stat-icon">↗</span></div></div>
-      <div class="stat"><span class="stat-label">News articles</span><div class="stat-main"><strong class="stat-number" id="news">—</strong><span class="stat-icon">// N</span></div></div>
+      <div class="stat"><span class="stat-label">News + research</span><div class="stat-main"><strong class="stat-number" id="news">—</strong><span class="stat-icon">// N</span></div></div>
       <div class="stat"><span class="stat-label">Community posts</span><div class="stat-main"><strong class="stat-number" id="community">—</strong><span class="stat-icon">// C</span></div></div>
       <div class="stat"><span class="stat-label">Sources online</span><div class="stat-main"><strong class="stat-number" id="online">—</strong><span class="stat-icon">●</span></div></div>
     </section>
@@ -649,7 +650,7 @@ async function load() {
     const response = await fetch('./data/feed.json?check='+Date.now(),{cache:'no-store'}); if (!response.ok) throw new Error('HTTP '+response.status);
     const data = await response.json();
     items = data.items || []; sources = data.sources || []; trends = data.trending || []; staleHours=data.stale_hours||72; paintSourceOptions();
-    $('total').textContent=items.length; $('news').textContent=items.filter(x=>x.type==='News').length;
+    $('total').textContent=items.length; $('news').textContent=items.filter(x=>x.type==='News'||x.type==='Research').length;
     $('community').textContent=items.filter(x=>x.type==='Community'||x.type==='Reddit').length;
     const online=sources.filter(x=>x.status==='ok').length;
     $('online').textContent=online+'/'+sources.length;
@@ -663,7 +664,7 @@ async function load() {
     const box=el('div','empty');box.append(el('strong','','CONNECTION LOST'),document.createTextNode('The static feed is not published yet. Check the GitHub Actions deployment.'));$('feed').replaceChildren(box);
   }
 }
-const viewNames={ 'My Mix':['MY FREQUENCY','Your personalized mix','Freshness, preferred topics and watch terms shape this reading order. Not a threat score.'], 'All intelligence':['STAY ON THE SIGNAL.','Latest transmissions','New intelligence, straight from the source.'],'News':['SECURITY NEWS','Security news','Research, breaches, campaigns & developments.'],'Advisory':['ACTIVE ADVISORIES','Security advisories','Check original advisories before acting.'],'Community':['COMMUNITY CHATTER','Forum and community discussions','Community interest is not a severity rating.'],'Trending':['CROSS-SOURCE PULSE','Trending coverage','Similar headlines from independent sources in the last 96 hours.'], 'Watch':['WATCH FREQUENCIES','Watchlist matches','Loaded stories containing your locally configured watch terms. Not incident alerts.'], 'Saved':['SAVED SIGNALS','Saved articles','Your bookmarked articles and personal notes stay on this browser.'] };
+const viewNames={ 'My Mix':['MY FREQUENCY','Your personalized mix','Freshness, preferred topics and watch terms shape this reading order. Not a threat score.'], 'All intelligence':['STAY ON THE SIGNAL.','Latest transmissions','New intelligence, straight from the source.'],'News':['SECURITY NEWS','Security news','Breaches, campaigns & developments.'],'Research':['THREAT RESEARCH','Threat research','Detection engineering, adversary analysis and incident investigations.'],'Advisory':['ACTIVE ADVISORIES','Security advisories','Check original advisories before acting.'],'Community':['COMMUNITY CHATTER','Forum and community discussions','Community interest is not a severity rating.'],'Trending':['CROSS-SOURCE PULSE','Trending coverage','Similar headlines from independent sources in the last 96 hours.'], 'Watch':['WATCH FREQUENCIES','Watchlist matches','Loaded stories containing your locally configured watch terms. Not incident alerts.'], 'Saved':['SAVED SIGNALS','Saved articles','Your bookmarked articles and personal notes stay on this browser.'] };
 for (const button of document.querySelectorAll('.nav')) button.addEventListener('click',()=>{
   document.querySelector('.nav.active')?.classList.remove('active');for(const b of document.querySelectorAll('.nav'))b.removeAttribute('aria-current');
   const before=view;button.classList.add('active');button.setAttribute('aria-current','page');view=button.dataset.view;trendFocus='';

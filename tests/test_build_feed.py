@@ -29,9 +29,29 @@ def item(s,ident,age_hours=2,url=None,dated=True):
 class PageCollectorTests(unittest.TestCase):
     def test_real_config_stable_source_ids(self):
         values=b.load_sources()
-        self.assertEqual(len(values),19)
+        self.assertEqual(len(values),33)
         self.assertEqual(sum(s['type']=='Community' for s in values),15)
         self.assertTrue(all(len(s['id'])==16 for s in values))
+
+    def test_professional_source_expansion_and_stable_existing_ids(self):
+        values=b.load_sources()
+        counts={kind:sum(s['type']==kind for s in values) for kind in ('News','Advisory','Community','Research')}
+        self.assertEqual(counts, {'News':8,'Advisory':4,'Community':15,'Research':6})
+        self.assertEqual(values[0]['id'],'9676afaed1a7332b')
+        self.assertEqual(values[8]['id'],'d39cd672fa0c156e')
+        self.assertEqual(values[18]['id'],'806000d03d7d1410')
+        self.assertEqual(len({s['id'] for s in values}),33)
+
+    def test_research_source_records_and_nav(self):
+        source=feedlib.normalize_source({'name':'Independent Research','type':'Research','url':'https://example.org/research.xml'})
+        self.assertEqual(source['type'],'Research')
+        article=item(source,'example')
+        feed=b.build_snapshot([source],{},[([article],{'status':'ok'})],NOW)
+        self.assertEqual(feed['items'][0]['type'],'Research')
+        html=(ROOT/'site'/'index.html').read_text(encoding='utf-8')
+        self.assertIn('data-view="Research"',html)
+        self.assertIn("'Research':['THREAT RESEARCH'",html)
+        self.assertIn("x.type==='News'||x.type==='Research'",html)
 
     def test_preserves_14_days_and_per_source_250(self):
         s=src('A','https://example.com/feed.xml')

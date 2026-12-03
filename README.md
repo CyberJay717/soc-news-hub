@@ -4,18 +4,18 @@
 
 **Website:** https://CyberJay717.github.io/soc-news-hub/ (after deployment)
 
-This edition preserves the original Phase 1.7 interface: synthwave/retro-80s design, source monitor, News, Advisories, Community Chatter, My Mix, Trending, watchlists, saved articles, read state, browser-local notes, muted sources/keywords, Markdown export, and CRT effects. It does **not** substitute the simplified starter interface.
+This edition preserves the original Phase 1.7 interface: synthwave/retro-80s design, source monitor, News, Threat Research, Advisories, Community Chatter, My Mix, Trending, watchlists, saved articles, read state, browser-local notes, muted sources/keywords, Markdown export, and CRT effects. It does **not** substitute the simplified starter interface.
 
 ## Architecture
 
 - `site/index.html`: original Neon Frequency dashboard with GitHub Pages-compatible feed calls and profile backup controls.
-- `sources.json`: shared public RSS/Atom source list (10 original sources plus 9 community candidates; 15 community feeds total). Stable source IDs preserved.
+- `sources.json`: shared public RSS/Atom source list (33 configured sources: 15 community, 8 news, 4 advisory, 6 research; original 19 source identities preserved). Stable source IDs preserved.
 - `scripts/feedlib.py`: original Phase 1.7 feed parser, topic categorization, hostname safety and headline trend grouping (96-hour multi-source trends).
 - `scripts/build_feed.py`: GitHub Actions snapshot generator with 14-day retention, up to 250 items **per source**, outage retention and URL deduplication.
 - `site/data/feed.json`: generated, published feed snapshot. GitHub Actions commits this file to retain the rolling archive across workflow runs.
 - `.github/workflows/pages.yml`: scheduled hourly collection and GitHub Pages deployment. The schedule is **best effort** and may be delayed by GitHub.
 - `docs/PROFILE_MIGRATION.md`: instructions for moving browser-local bookmarks and settings from the old localhost origin to GitHub Pages.
-- `tests/test_build_feed.py`: 14 offline regression tests; no dependencies beyond Python 3.12.
+- `tests/test_build_feed.py`: 16 offline regression tests; no dependencies beyond Python 3.12.
 
 ### What changes compared with the localhost release?
 
@@ -93,3 +93,9 @@ Read [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), and [profil
 ## Phase A: Community source expansion
 
 The nine new community RSS candidates, Hacker News fallback, HTTP retry discipline, and source-health fields are documented in [Community Expansion](docs/COMMUNITY_EXPANSION.md). Run `python scripts/audit_sources.py` to probe their live availability. `.github/workflows/community-audit.yml` also runs that audit when a PR changes sources or collector code. Candidates should be reviewed based on the actual GitHub Actions audit, not assumed healthy.
+
+## Phase B: Professional source expansion
+
+The new **Threat Research** dashboard channel separates original research from general news. Fourteen new candidate RSS/Atom feeds bring the total to 33 configured sources without changing previous source IDs or personal browser settings. See [Professional Feed Expansion](docs/PROFESSIONAL_EXPANSION.md) for all sources, verification status, and release gates. 
+
+Run `python scripts/audit_professional_sources.py` for read-only live source health results. A dedicated PR validation workflow audits these sources on GitHub Actions before they are accepted for production. Not all publishers permit or reliably respond to automated clients; review any errors and remove or replace persistent failures.
