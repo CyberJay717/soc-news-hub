@@ -1,9 +1,2082 @@
 {
-  "items": [],
-  "trending": [],
+  "items": [
+    {
+      "id": "4178000e262f9790634a",
+      "title": "WinSystemHarden 1.4",
+      "summary": "I just saw this over at MajorGeeks ( https://www.majorgeeks.com/files/details/winsystemharden.html ). Has anyone tried it, or know anything about it?",
+      "url": "https://www.wilderssecurity.com/threads/winsystemharden-1-4.461443/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T18:05:16+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "a8a797a16b767f5b7d12",
+      "title": "Apple Stores Running Short on iPhone Duo Repair Parts",
+      "summary": "Wednesday December 2, 2026 12:59 pm PST by Juli Clover So many iPhone Duos are having screen issues that Apple is having a hard time keeping up with replacement parts, reports Bloomberg . Apple this week sent out a memo informing retail employees about component shortag",
+      "url": "https://www.wilderssecurity.com/threads/apple-stores-running-short-on-iphone-duo-repair-parts.461441/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T18:04:17+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "bdba5bcc5b7631eb8b6c",
+      "title": "3P-Matrix-lite new version is available in Chrome Webstore with improved functionality",
+      "summary": "uMatrix-style third-party traffic control via Declarative Net Request 3P-Matrix-lite gives you control over third-party traffic in your browser using a simple five-level slider. It is inspired by the classic uMatrix extension but built entirely on Chrome's native Declar",
+      "url": "https://malwaretips.com/threads/3p-matrix-lite-new-version-is-available-in-chrome-webstore-with-improved-functionality.142331/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T17:59:13+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "9b21d3269250d91c14a7",
+      "title": "Opera GX, Opera’s first gaming browser",
+      "summary": "Hello, We are excited to let you know that we just opened up the subscription to the early access program for Opera GX, a new and special version of our browser made with those of you who play games in mind. While we can’t reveal more about this new desktop browser just",
+      "url": "https://www.wilderssecurity.com/threads/opera-gx-operas-first-gaming-browser.416849/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T17:56:06+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "ecec31223f9c107fdb54",
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the contro",
+      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-03T17:43:10+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "3dd0b4732c2baaed8925",
+      "title": "Brave as default browser",
+      "summary": "While sandboxed, Brave keeps asking me to set it as the default browser when it already is? Doesn't happen when not sandboxed. SB 1.19.1 Win 11 Pro 26H2 26320.10022",
+      "url": "https://www.wilderssecurity.com/threads/brave-as-default-browser.461386/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T17:26:20+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "aa0bd2d6397c15e13a7d",
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been acti",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-03T17:24:41+00:00",
+      "topics": [
+        "Malware",
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "39e7ccb95ad5cc2cff2e",
+      "title": "Malwarebytes Anti-Malware Updates",
+      "summary": "Hello, Malwarebytes 3.0 Beta (3.0.2.1175) has just been released for public testing. Announcing Beta of Malwarebytes 3.0, a Next-Generation Antivirus Replacement (includes download link) Today we have released the beta of our next-generation product, Malwarebytes 3.0! T",
+      "url": "https://www.wilderssecurity.com/threads/malwarebytes-anti-malware-updates.389946/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T17:12:15+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "b10a612f3057998885a6",
+      "title": "CyberLock 9.0",
+      "summary": "Hey Guys! We have all new versions of most of our software! A while back I tested Sirius without WhitelistCloud and the old VoodooAi and it performed significantly better, so I planned on completely removing WhitelistCloud and VoodooAi, but I knew it was going to take a",
+      "url": "https://malwaretips.com/threads/cyberlock-9-0.139828/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T17:11:42+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "227d32d01da2707dbb99",
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to ",
+      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-03T17:04:49+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "4cbaf4c9d4ca0e8c9eea",
+      "title": "Opera --> New Stable Version Released!",
+      "summary": "Top changes (vs Opera 15): W3C geolocation API, form auto-filler, support for jump-lists on Windows, support for presentation mode on Mac, better performance, tons of bug-fixes, opera:flags, using Chromium 29 engine. Click to expand... http://my.opera.com/desktopteam/bl",
+      "url": "https://www.wilderssecurity.com/threads/opera-new-stable-version-released.352486/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T16:51:49+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "0b25f1e494d1a81eb9ec",
+      "title": "Latest Telegram Updates.",
+      "summary": "Version 6.5.1 Drag-n-drop chats to folders. Fix crash in adding Recommended folders. Fix crash in crafting gifts selection layer. Fix disappeared Login Email button in Settings. Fix Tab focusing chats search when autocompleting hashtags or mentions. Click to expand... h",
+      "url": "https://www.wilderssecurity.com/threads/latest-telegram-updates.459195/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T16:49:18+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "4891b46b233012dec01d",
+      "title": "AIDA64 updates and discussion thread",
+      "summary": "AIDA64 is an hardware diagnostic tool, and much more. It has currently two non-free versions: - Extreme Edition AIDA64 Extreme Edition is a streamlined Windows diagnostic and benchmarking software for home users and enthusiasts - Business Edition AIDA64 Business Edition",
+      "url": "https://www.wilderssecurity.com/threads/aida64-updates-and-discussion-thread.353420/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T16:42:47+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "13931e042bf9631b82b2",
+      "title": "Nero AI Video Upscaler PRO - Free 1 Year",
+      "summary": "Nero AI Video Upscaler: With state-of-the-art AI technology, Nero AI Video Upscaler PRO takes your videos to a whole new level. Upscale movies, clips, and recordings to up to 4K or 8K—with razor-sharp clarity, rich detail, and vibrant colors. This breathes new life into",
+      "url": "https://malwaretips.com/threads/nero-ai-video-upscaler-pro-free-1-year.149177/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T16:32:55+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "9e69876b5683a269d689",
+      "title": "AnyVibe 3.0.0 - Free 6 months",
+      "summary": "Features​ Audiosoftware AI-Powered Audio Enhancement – Automatically improves overall audio quality by cleaning and optimizing sound using intelligent processing. Automatic Quality Boost – Enhances clarity, balance, and loudness without manual adjustments... Read more",
+      "url": "https://malwaretips.com/threads/anyvibe-3-0-0-free-6-months.149175/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T16:06:37+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "b0776017c6efe604fef5",
+      "title": "Ashampoo Photo Recovery 3 for free",
+      "summary": "Features of Ashampoo Photo Recovery: Photo Recovery : The tool effectively recovers accidentally deleted or corrupted photos from various storage devices. Compatibility : Fully compatible with the latest Windows version (Windows 11). 64-bit Support : More robust... Read",
+      "url": "https://malwaretips.com/threads/ashampoo-photo-recovery-3-for-free.149174/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T16:03:36+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "42b71d4ab716ba4c8924",
+      "title": "FluentCleaner",
+      "summary": "modern, transparent, no spyware, no scareware, no dark patterns, no upsell garbage, no fake registry magic Click to expand... https://github.com/builtbybel/FluentCleaner Anyone tried it yet?",
+      "url": "https://www.wilderssecurity.com/threads/fluentcleaner.459971/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T16:02:34+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "3e558066630166586966",
+      "title": "AnyDesk - Remote Desktop Software",
+      "summary": "AnyDesk provides a remote desktop designed for users wanting more than just the standard desktop sharing utility. The application aims to help you connect to the home PC from work, or the opposite, enabling you to easily access the documents that you need, whenever you ",
+      "url": "https://www.wilderssecurity.com/threads/anydesk-remote-desktop-software.447958/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T15:59:21+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "ee4ae966b22478e8bf5e",
+      "title": "Ashampoo Photo Commander 18 for free",
+      "summary": "Ashampoo Photo Commander is the easiest way to manage, edit, and view your best digital photos. With Ashampoo Photo Commander, you'll be able to import photos and organize your images into groups and virtual picture albums, not to mention take advantage of tagging, whic",
+      "url": "https://malwaretips.com/threads/ashampoo-photo-commander-18-for-free.149173/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T15:56:17+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "a92efe2c8b7a2cc16ece",
+      "title": "Coming soon, a new Bitdefender \"unified\" app",
+      "summary": "We'll find out more in the future, but here is the tease: https://community.bitdefender.com/en/discussion/comment/362744?utm_source=community-share#Comment_362744 I can understand the reasoning behind this. However, with the new Bitdefender app that will be released soo",
+      "url": "https://malwaretips.com/threads/coming-soon-a-new-bitdefender-unified-app.141746/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T15:23:27+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "f313e7f27b2c56ebf09b",
+      "title": "Microsoft is adding Copilot to a core Windows feature where no one wants it",
+      "summary": "When Microsoft announced the revamped search experience some time ago, I couldn’t believe that the company had seemingly come to its sense. Away with the universally disliked Bing Search integration to create a cleaner, less convoluted search experience that put the foc",
+      "url": "https://malwaretips.com/threads/microsoft-is-adding-copilot-to-a-core-windows-feature-where-no-one-wants-it.149172/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T15:10:22+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "a84608d867d5a770fa62",
+      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-03T15:01:11+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "70c482792979fa579c44",
+      "title": "balenaEtcher Releases & Discussion",
+      "summary": "FYI. New: balenaEtcher Portable 1.7.9 (Flash OS images to SD cards & USB drives) Released for the PA Platform, courtesy of PortableApps.com",
+      "url": "https://www.wilderssecurity.com/threads/balenaetcher-releases-discussion.451821/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T15:00:11+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "bd0dbcecc25fd250cf1e",
+      "title": "TeamViewer 15 rolls out quietly, improves audio transmission quality but little else",
+      "summary": "TeamViewer 15 rolls out quietly, improves audio transmission quality but little else November 20, 2019 https://betanews.com/2019/11/20/teamviewer-15/ TeamViewer GmbH has released TeamViewer 15.0, its remote access tool for Windows, Linux and Mac computers, plus iOS and ",
+      "url": "https://www.wilderssecurity.com/threads/teamviewer-15-rolls-out-quietly-improves-audio-transmission-quality-but-little-else.423353/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T14:58:23+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "e9c82cedca7e807c2177",
+      "title": "Adguard 2026 is it dead? Long time user, had to uninstall it. PC reboots and webpage crashes.",
+      "summary": "Sorry if I am late to the party, you guys probably have been on top of this for weeks. But recently, for the last oh, maybe 3 weeks my PC would reboot all by itself, with no warning while watching videos or streaming. I thought it was MS or possibly an AV, but it was Ad",
+      "url": "https://malwaretips.com/threads/adguard-2026-is-it-dead-long-time-user-had-to-uninstall-it-pc-reboots-and-webpage-crashes.149169/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T14:53:01+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "606d15edb2ecc4fd2ece",
+      "title": "Bork Tuesday, Any Problems Yet?",
+      "summary": "Borkday is here again! It tends to hit me around Wednesday lol. I have a lucky 13 this month lol. As usual, I'll wait a while before applying these. Has anyone had any problems? View attachment 245215",
+      "url": "https://www.wilderssecurity.com/threads/bork-tuesday-any-problems-yet.370217/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T14:47:28+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "0bb95cd7b83efaae3702",
+      "title": "Adguard - Ad Blocker",
+      "summary": "I haven't tried this one yet, but I figured I would share. The sofware looks interesting and seems quite affordable. http://adguard.com/en/welcome.html",
+      "url": "https://www.wilderssecurity.com/threads/adguard-ad-blocker.342850/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T14:43:07+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "641cf2b631edef10a1cd",
+      "title": "LibreWolf Browser",
+      "summary": "A fork of Firefox, focused on privacy, security and freedom. https://librewolf-community.gitlab.io/ Sounds interesting to me.",
+      "url": "https://www.wilderssecurity.com/threads/librewolf-browser.437744/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T14:42:24+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "b03ddac5bda1cb8cce2a",
+      "title": "Wireshark Releases",
+      "summary": "The current stable release of Wireshark is 2.0.0. It supersedes all previous releases. Release notes . Wireshark is the world’s most popular network protocol analyzer. It is used for troubleshooting, analysis, development and education. Click to expand...",
+      "url": "https://www.wilderssecurity.com/threads/wireshark-releases.382491/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T14:38:39+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "884a37ea432e22a6f050",
+      "title": "Social Media - developments",
+      "summary": "This article clearly addresses the issues that big social media platforms are currently facing. It also delves into a protocol named 'ActivityPub' and why it has caught the attention and investment (again) of some of the big names -and new players- who want to use it. T",
+      "url": "https://www.wilderssecurity.com/threads/social-media-developments.451187/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T14:35:21+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "f57e30d95eda6265d70c",
+      "title": "Make your video test requests!",
+      "summary": "Hello A little idea I had this morning... A lot of people watch my videos, and I thank you from the bottom of my heart! Seeing that you like it motivates me to continue making them. You should know that I spend about 2 to 3 hours per video, in preparation, sampling, tes",
+      "url": "https://malwaretips.com/threads/make-your-video-test-requests.114888/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T14:25:18+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "563bea0a0c09f6091a63",
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-03T14:14:17+00:00",
+      "topics": [
+        "Phishing",
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "e8f296c1db7a8bd5d7da",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer",
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-03T14:13:09+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "1566bb324db37a19758b",
+      "title": "Safe Surfing Sentinel browser extension for Chrome protects against Scams, Snooping and Skimmers",
+      "summary": "Hi @7Oz-64 asked me in the 3P Matrix Lite thread whether the updated 3PM also protected against Magecart ( yes it does ). This made me realize that I was better protected against third-party code threats than my wife who does a lot more online shopping than I do. So I d",
+      "url": "https://malwaretips.com/threads/safe-surfing-sentinel-browser-extension-for-chrome-protects-against-scams-snooping-and-skimmers.149108/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T14:12:32+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "7a99e2190e049d1b200e",
+      "title": "Microsoft Defender disk writes",
+      "summary": "While monitoring disk writes to find out if Brave excessively write to SSD as reported occasionally; I have found that MSD has written more than half a gig in approximately 9 hours! Why would MSD require to write all the amount of data?",
+      "url": "https://malwaretips.com/threads/microsoft-defender-disk-writes.149024/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T14:08:10+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "576cb2e483db3ec1669c",
+      "title": "Do you use Global Privacy Control?",
+      "summary": "Just curiosity: Global Privacy Control — Take Control Of Your Privacy",
+      "url": "https://malwaretips.com/threads/do-you-use-global-privacy-control.138097/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T14:05:43+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "0f30930087094502cfee",
+      "title": "Introducing RxCloud CyberLab",
+      "summary": "RxCloud CyberLab Website RxCloud CyberLab Spoiler: Preview The first 100% free &... Read more",
+      "url": "https://malwaretips.com/threads/introducing-rxcloud-cyberlab.137466/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T14:04:30+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "7be9dc82a4e45829f7c6",
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-03T13:30:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "2927b5146f9ee69eba8d",
+      "title": "Download Sentinel a browser extension for Chrome which warns for risky downloads",
+      "summary": "Hi a few days back I posted about having vibe codes an extension, I have not send it to Chrome webstore, but will do so when I manage to get a mechanisme working which does not need tabs permission. This is the release candidate of en extension to help protect against r",
+      "url": "https://malwaretips.com/threads/download-sentinel-a-browser-extension-for-chrome-which-warns-for-risky-downloads.141828/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T13:06:52+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "eff25d451ec7b8caa626",
+      "title": "AdGuard for Windows - Beta Updates Thread",
+      "summary": "The main focus of this release was to fix bugs and improve user experience. We performed tough tests and were unable to crash the app! But you can surely fix it, right? For starters, we implemented low-level DNS settings, added the Finnish language and updated other tra",
+      "url": "https://malwaretips.com/threads/adguard-for-windows-beta-updates-thread.124450/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T13:06:29+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "1d432376306ff30bcddb",
+      "title": "Britain to ban ransom payments, tighten cyberattack reporting rules",
+      "summary": "By Reuters December 3, 2026 LONDON, Dec 3 (Reuters) - Britain on Thursday said it would ban hospitals, councils, schools and critical national infrastructure operators from paying ransoms to hackers in a bid to curb cyberattacks, while medium and large companies will be",
+      "url": "https://www.wilderssecurity.com/threads/britain-to-ban-ransom-payments-tighten-cyberattack-reporting-rules.461451/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T13:02:32+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "55d46b0d4ce5951a2a74",
+      "title": "Titanium Browser for Android - Comes with extensions support",
+      "summary": "I'm spinning it now. After the demise of Kiwi browser with extensions support for chromium here comes Helium Browser for Android with extensions support and built-in WebRTC Leak protection. It accepts full uBO (not uBO Lite) extension. An experimental Chromium-based web",
+      "url": "https://malwaretips.com/threads/titanium-browser-for-android-comes-with-extensions-support.141403/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T13:00:28+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "192ed689dd493e13d4d1",
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necess",
+      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-03T12:34:55+00:00",
+      "topics": [
+        "Phishing",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "29dfe9e515e60b92b0e8",
+      "title": "Vivaldi Desktop Browser Stable Releases",
+      "summary": "Minor update (3) for Vivaldi Desktop Browser 5.6 This update includes fixes for the download panel and borders on older Windows. December 20, 2022 https://vivaldi.com/blog/desktop/minor-update-three-5-6/",
+      "url": "https://www.wilderssecurity.com/threads/vivaldi-desktop-browser-stable-releases.451302/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T12:18:02+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "f11a210e09a09b6cb10b",
+      "title": "OS drive image-level backup software with exclusion of files and folders",
+      "summary": "Some people say that by definition disk/drive image-level backup software can’t exclude files and directories. Example of such software that only does raw block level image backup would be Linux dd. Linux dd reads and writes raw blocks or bytes sequentially from start t",
+      "url": "https://www.wilderssecurity.com/threads/os-drive-image-level-backup-software-with-exclusion-of-files-and-folders.461445/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T12:09:51+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "97f29546b32e036691d1",
+      "title": "Brave Browser Discussion & Update Thread",
+      "summary": "Beta version 0.11.6 of Brave has activated its Brave Payments, which lets you send micropayments to websites as a reward for not hitting you with ads or trackers. https://techcrunch.com/2016/09/01/a...ou-can-support-sites-with-cash-not-ad-clicks/",
+      "url": "https://www.wilderssecurity.com/threads/brave-browser-discussion-update-thread.388288/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T12:03:48+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "a441413a888a7b37b15e",
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
+      "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilitie",
+      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-03T12:03:32+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "99a321d4d6d7430fdbd4",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-03T11:33:14+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "c49d170e90fcd434063f",
+      "title": "How would attacks against classical cryptography affect SSH? Which countermeasures should I take? [closed]",
+      "summary": "Organizations like NIST tell us to move to post-quantum crypo as soon as possible, and a recent statement by Cloudflare, Amazon and others indicates that the issue may be even more urgent than previously expected. Which parts of SSH would be affected by a successful att",
+      "url": "https://security.stackexchange.com/questions/288497/how-would-attacks-against-classical-cryptography-affect-ssh-which-countermeasur",
+      "source": "Information Security Stack Exchange",
+      "source_id": "c8850c3045e7a8f4",
+      "type": "Community",
+      "date": "2026-12-03T11:13:51+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "700339701500742b0cab",
+      "title": "Multron Download Manager – fast modern download manager for Windows, macOS and Linux (videos, torrents, browser extension)",
+      "summary": "Hi everyone, We're a small team of two developers, winball501 and iemirakman, and we'd like to share the app we've been building: Multron Download Manager . It's a fast, modern download manager for direct links, videos from 1,800+ sites, cloud-drive files and torrents, ",
+      "url": "https://malwaretips.com/threads/multron-download-manager-%E2%80%93-fast-modern-download-manager-for-windows-macos-and-linux-videos-torrents-browser-extension.143920/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T10:36:05+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "5eb35f9c7266778a1a92",
+      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-03T10:20:08+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "42f94d107cd3a3db17ef",
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 upd",
+      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-03T09:33:45+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "8b8ba335dec956716915",
+      "title": "A new Chrome clone: Helium",
+      "summary": "Helium blocks ads, trackers, phishing websites, and other nonsense by default, thanks to community filters and uBlock Origin. The browser itself doesn't have any ads, trackers, or analytics. Helium also doesn't make any web requests without your explicit consent, it mak",
+      "url": "https://malwaretips.com/threads/a-new-chrome-clone-helium.137896/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T09:17:35+00:00",
+      "topics": [
+        "Phishing"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "7942acfc77069026cf86",
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-03T09:08:34+00:00",
+      "topics": [
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "2cc0f4612d67fddb020f",
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-",
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-03T08:56:46+00:00",
+      "topics": [
+        "Phishing"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "c054ed907b122ffa521c",
+      "title": "TeamViewer for Windows",
+      "summary": "The free version is available for personal use only. This includes connecting between your personal devices or helping friends and family with remote support. Using TeamViewer for work-related purposes, within an organization, or any activity generating revenue (e.g., c",
+      "url": "https://malwaretips.com/threads/teamviewer-for-windows.113982/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T08:24:13+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "a0212e124ddb50a3cfc7",
+      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+      "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-03T07:25:58+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "5fa7706ab66fc8c43914",
+      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+      "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the sec",
+      "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-03T07:03:36+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "e9c033e48eb65dc1c984",
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of",
+      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-03T06:44:42+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "d33ff9a6516f265783dd",
+      "title": "Foxconn discloses data breach after ransomware gang demands $15 million ransom",
+      "summary": "Foxconn, the world's largest contract electronics manufacturer, recently disclosed a security breach. This comes after a cybercrime group known as WhiteArmor claimed to have exfiltrated 55 GB of data from the company. Officially named Hon Hai Precision Industry, Foxconn",
+      "url": "https://www.wilderssecurity.com/threads/foxconn-discloses-data-breach-after-ransomware-gang-demands-15-million-ransom.461450/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T06:40:34+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "ad8767ad0c145fde2b67",
+      "title": "Starlink raises the safety bar, sending 1,000 satellites back to Earth",
+      "summary": "Elon Musk's Starlink will deorbit approximately 1,000 satellites to comply with its new safety requirements. At last count, the total number of active satellites in orbit was roughly 17,000, and just over 11,000 of those were part of the Starlink constellation. Click to",
+      "url": "https://www.wilderssecurity.com/threads/starlink-raises-the-safety-bar-sending-1-000-satellites-back-to-earth.461449/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T06:16:35+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "bb20608cb795aecb22fc",
+      "title": "Flock to lay off 28% of its staff",
+      "summary": "Flock, the embattled public safety company, is laying off more than a quarter of its staff. The company announced the reductions in an internal email Wednesday, which was later published to its website. Click to expand... Flock — which sells a license plate reader that ",
+      "url": "https://www.wilderssecurity.com/threads/flock-to-lay-off-28-of-its-staff.461448/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T06:12:56+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "82e925dae5b81c6412cb",
+      "title": "Zoho stops training developers because it doesn’t think they’ll get jobs",
+      "summary": "Indian SaaS contender Zoho has decided to end its software development education program because it thinks graduates have poor job prospects. Zoho operates the Zoho Schools of Learning, a private educational institution that offers courses in technology, design, and bus",
+      "url": "https://www.wilderssecurity.com/threads/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs.461447/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T06:09:43+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "0090f7582a7f2be83d34",
+      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+      "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cl",
+      "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-03T05:44:47+00:00",
+      "topics": [
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "89a029d81b96b9dce321",
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-02T22:32:39+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "87e14e2bb0ea698941bc",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "summary": "Comments",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-12-02T22:25:01+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "568c9afe2641f9184824",
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-02T21:06:22+00:00",
+      "topics": [
+        "Phishing",
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "0d7d70425280b3df479a",
+      "title": "New TZRat Android malware silently livestreams victims’ screens",
+      "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-02T20:57:23+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00",
+      "trend_id": "9d041ca422049d11",
+      "trend_sources": 2,
+      "trend_mentions": 2
+    },
+    {
+      "id": "ff760f5494b96183bb45",
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-02T19:30:57+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "cebf48e7b4519a829a71",
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-02T19:28:48+00:00",
+      "topics": [
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "d611d8adab94a03c986c",
+      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+      "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accou",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-02T17:18:56+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "789b48013d06157bdc79",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
+      "summary": "Comments",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-12-02T16:29:47+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "62da508ab2d1c8d7fd42",
+      "title": "pCloud confirms hackers accessed encrypted password vaults",
+      "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-02T16:06:23+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "b32df80fdbb4a528681c",
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's securit",
+      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-02T15:30:43+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "d7bd654454255521e2cd",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the Unite",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "Krebs on Security",
+      "source_id": "4359bb4a3387d403",
+      "type": "News",
+      "date": "2026-12-02T15:17:48+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "a29280b136cf3f7d8d3b",
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. ",
+      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-02T14:57:04+00:00",
+      "topics": [
+        "Phishing",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "c9848f02fb64af1d16f2",
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0),",
+      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-02T13:30:23+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "b783b84089e872de3fbf",
+      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-02T13:05:42+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "6e640f0a999ee258b6aa",
+      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that g",
+      "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-02T11:30:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "4b4a0647b640d0804870",
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users",
+      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-02T09:26:17+00:00",
+      "topics": [
+        "Malware",
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00",
+      "trend_id": "9d041ca422049d11",
+      "trend_sources": 2,
+      "trend_mentions": 2
+    },
+    {
+      "id": "b7df70d5c4d852e6014d",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but ",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-02T06:22:12+00:00",
+      "topics": [
+        "Phishing"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "a6a214dad0768b7f4b2c",
+      "title": "Advent of Sysadmin 2026",
+      "summary": "Comments",
+      "url": "https://sadservers.com/advent2026",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-12-02T00:02:31+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "495932b2e82b686c6975",
+      "title": "How can I verify the integrity and authenticity of the initial HTML document in a web application?",
+      "summary": "I’m looking for a way to protect a web application against a compromised or malicious web server that may intentionally serve modified HTML or JavaScript to users. I understand that Subresource Integrity (SRI) can verify the integrity of external JavaScript and CSS file",
+      "url": "https://security.stackexchange.com/questions/288492/how-can-i-verify-the-integrity-and-authenticity-of-the-initial-html-document-in",
+      "source": "Information Security Stack Exchange",
+      "source_id": "c8850c3045e7a8f4",
+      "type": "Community",
+      "date": "2026-12-01T23:36:33+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "ff9575c29d05a1b46128",
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS ",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-01T16:50:26+00:00",
+      "topics": [
+        "Malware",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "6878f47ca6d438f9dc8a",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an atta",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-01T16:31:45+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "d8d26f88efd5b30c32f3",
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit c",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-01T15:40:23+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "2cd16292e7922220bfa3",
+      "title": "age and post-quantum cryptography",
+      "summary": "Comments",
+      "url": "https://age-encryption.org/pq-warning",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-12-01T14:56:05+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "030493a203878f2efe46",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain securi",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-01T12:36:27+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "ed819520aa28dd584073",
+      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards,",
+      "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-01T11:33:30+00:00",
+      "topics": [
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "3a88e20489a026db98e5",
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separ",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-01T10:23:27+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "348acc0e42968921c341",
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Cit",
+      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-01T09:37:01+00:00",
+      "topics": [
+        "Phishing",
+        "Malware",
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "3d53a8485597df35e61c",
+      "title": "Advent of CVE - 24 daily security puzzles on a 100% static site",
+      "summary": "I built Advent of CVE for openSUSE Hack Week 26 as a lightweight, Advent-of-Code-style daily security calendar running Dec 1 to Dec 24. Each day unlocks a 3-5 minute, 2-part puzzle (200 pts / 2 stars) based on real, publicly patched CVEs across four tracks: Linux, Cloud",
+      "url": "https://adventofcve.com/",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-12-01T09:14:30+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "ffbec2fe534e82ebeba2",
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a U",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-01T07:38:25+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "d17b58a381785eabed54",
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign mini",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-01T06:26:48+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "3f1a66cbef067fb3b46d",
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.2",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-01T06:20:22+00:00",
+      "topics": [
+        "Vulnerabilities",
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "a98c77e84b1b9d42c0c2",
+      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you c",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-01T05:27:31+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "e485ad793bfa63857e29",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are l",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-01T05:10:24+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "237ecd3248153da5ee50",
+      "title": "Security boundary requirements for isolating untrusted development workers from existing protected applications [closed]",
+      "summary": "I am developing a local software development engine that executes untrusted generated code. The existing applications, permissions, signing keys, authorization mechanisms, and emergency stop controls must remain unchanged. The system owner and authorized administrators ",
+      "url": "https://security.stackexchange.com/questions/288490/security-boundary-requirements-for-isolating-untrusted-development-workers-from",
+      "source": "Information Security Stack Exchange",
+      "source_id": "c8850c3045e7a8f4",
+      "type": "Community",
+      "date": "2026-12-01T02:59:07+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "bfa7f7f6a13f36ef83db",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to k",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-01T02:29:47+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "da6c07163f0b6cb69e52",
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to s",
+      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-11-30T17:53:41+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "61baf4443e676035985a",
+      "title": "usb2shell: Root on Linux from a USB Plug-In",
+      "summary": "Comments",
+      "url": "https://www.usb2shell.com/",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-30T17:34:10+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "2e73c3a916c913f846b1",
+      "title": "How Immutable is Your Immutable Root of Trust?",
+      "summary": "Comments",
+      "url": "https://danielmangum.com/posts/how-immutable-rot/",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-30T17:21:22+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "a53cd26686a73d63da07",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing pro",
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-11-30T16:38:52+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "6713cf517506133019bf",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last",
+      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-11-30T16:02:56+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "18f5e7a73796beccac55",
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week",
+      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-11-30T15:16:38+00:00",
+      "topics": [
+        "Malware",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "f2c92ea6261484b69ce4",
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, ",
+      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-11-30T12:23:02+00:00",
+      "topics": [
+        "Phishing",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "390ff334b384dc1011b1",
+      "title": "What security guarantees should session revocation provide for concurrent database transactions?",
+      "summary": "In a multi-tenant SaaS application using JWT authentication, how should session revocation affect protected database operations that are already in progress? Consider a design where authorization is validated inside a database transaction and relevant authority records ",
+      "url": "https://security.stackexchange.com/questions/288487/what-security-guarantees-should-session-revocation-provide-for-concurrent-databa",
+      "source": "Information Security Stack Exchange",
+      "source_id": "c8850c3045e7a8f4",
+      "type": "Community",
+      "date": "2026-11-29T14:44:58+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "f8f0092ff360deb46a4e",
+      "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
+      "summary": "Comments",
+      "url": "https://yawn.net/blog/mte-for-mastodon/",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-28T19:57:07+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "2cab3fba36f5ff44740d",
+      "title": "ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers",
+      "summary": "A platform set up by former members of No Tech for Apartheid EU, where workers in tech can disclose relevant information about their companies' complicity in militarization, genocide, violation of human rights, and privacy violation of citizens. Comments",
+      "url": "https://orcaresist.org/index.html",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-28T19:03:30+00:00",
+      "topics": [
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "31661059a5f8e471d116",
+      "title": "What's the catch with telegram WEB proxies?",
+      "summary": "When I'm going to add mtproto -proxy in the Windows desktop Telegram client, it shows a pretty clear message : This proxy may display a sponsored channel in your chat list. This doesn't reveal any of your Telegram traffic. But when proxy type is web instead of mtproto, ",
+      "url": "https://security.stackexchange.com/questions/288485/whats-the-catch-with-telegram-web-proxies",
+      "source": "Information Security Stack Exchange",
+      "source_id": "c8850c3045e7a8f4",
+      "type": "Community",
+      "date": "2026-11-26T23:20:38+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "9e47886794fd567c494c",
+      "title": "Multiple Vulnerabilities in Juniper Products Could Allow for Arbitrary Code Execution",
+      "summary": "Multiple vulnerabilities have been discovered in Juniper Session Smart Router and Session Smart Conductor, the most severe of which could allow for arbitrary command execution as root. Session Smart Router is Juniper’s software-based SD-WAN router, and Session Smart Con",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-juniper-products-could-allow-for-arbitrary-code-execution_2026-143",
+      "source": "CIS Advisories",
+      "source_id": "1325ef79144357aa",
+      "type": "Advisory",
+      "date": "2026-11-26T16:40:54+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "f7b9b001707cf8856088",
+      "title": "Slow Ubuntu security response times",
+      "summary": "Comments",
+      "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-25T20:10:24+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "d3db385935cc4b61ce9d",
+      "title": "Update on a security incident involving 1Password’s backend systems",
+      "summary": "Comments",
+      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-25T17:43:13+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "d285f36f61f6f9c00cc1",
+      "title": "Multiple Vulnerabilities in VMware Products Could Allow for Arbitrary Code Execution",
+      "summary": "Multiple vulnerabilities have been discovered in VMware products, the most severe of which could allow for arbitrary code execution. Successful exploitation of the most severe of these vulnerabilities could result in arbitrary code execution. Depending on the privileges",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-vmware-products-could-allow-for-arbitrary-code-execution_2026-142",
+      "source": "CIS Advisories",
+      "source_id": "1325ef79144357aa",
+      "type": "Advisory",
+      "date": "2026-11-25T14:46:58+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "640f124066d3477c96c3",
+      "title": "Multiple Vulnerabilities in Mozilla Products Could Allow for Arbitrary Code Execution",
+      "summary": "Multiple vulnerabilities have been discovered in Mozilla products, the most severe of which could allow for arbitrary code execution. Mozilla Firefox is a web browser used to access the Internet. Mozilla Firefox ESR is a version of the web browser intended to be deploye",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-mozilla-products-could-allow-for-arbitrary-code-execution_2026-141",
+      "source": "CIS Advisories",
+      "source_id": "1325ef79144357aa",
+      "type": "Advisory",
+      "date": "2026-11-25T14:43:29+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "725625f17e041d0afdaf",
+      "title": "Taking over US Treasury subdomains for $3 each",
+      "summary": "Comments",
+      "url": "https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-25T10:27:49+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "b187810bbfd6049a935a",
+      "title": "How should I store a printed backup of my password manager recovery code at home? [duplicate]",
+      "summary": "I have printed the recovery code for my password manager on paper as a backup. I am worried about the risks: fire or water damage, a visitor seeing it, or someone finding it during a break-in. What is a practical, safe way to store a single printed code at home?",
+      "url": "https://security.stackexchange.com/questions/288482/how-should-i-store-a-printed-backup-of-my-password-manager-recovery-code-at-home",
+      "source": "Information Security Stack Exchange",
+      "source_id": "c8850c3045e7a8f4",
+      "type": "Community",
+      "date": "2026-11-25T05:07:55+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "1acb4f08e40f698bc0de",
+      "title": "From formal verification to bug-finding in CHERIoT",
+      "summary": "Comments",
+      "url": "https://cheriot.org/verification/2026/11/24/griotte-verification-effort.html",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-24T23:52:41+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "f42a1790390cb492fced",
+      "title": "iTerm2 Arbitrary Command Execution via Kitty Image Protocol APC Response Injection",
+      "summary": "Comments",
+      "url": "https://ii4gsp.github.io/iterm2-rce/",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-24T14:06:14+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "1bfe18cbdd52f4e8f1e2",
+      "title": "Bluetooth2Shell: One tap of pairing is all it takes",
+      "summary": "Comments",
+      "url": "https://bluetooth2shell.com/",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-23T20:57:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "f00b67002c16c76ff158",
+      "title": "On self-healing code and the obvious issue (2023)",
+      "summary": "Comments",
+      "url": "https://gynvael.coldwind.pl/?id=766",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-23T07:46:17+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "7bddfe3e5048dddb35e9",
+      "title": "De-fanging dangerous triggers in GitHub Actions across an organization",
+      "summary": "Comments",
+      "url": "https://pyfound.blogspot.com/2026/11/de-fanging-dangerous-triggers-in-github.html",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-23T03:02:13+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "2926a491157201ec20ff",
+      "title": "What are faster alternatives to Cloudflare's security verification? [closed]",
+      "summary": "Why do so many sites use Cloudflare's slow security verification, which takes a handful of seconds to complete? Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you",
+      "url": "https://security.stackexchange.com/questions/287479/what-are-faster-alternatives-to-cloudflares-security-verification",
+      "source": "Information Security Stack Exchange",
+      "source_id": "c8850c3045e7a8f4",
+      "type": "Community",
+      "date": "2026-11-22T19:49:45+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "d1835bc065e00b76785d",
+      "title": "Narnia2 Pwntools: Inject padding to not corrupt the stack on shellcode execution",
+      "summary": "Narnia2 binary includes no traditional protections (NX, ASLR, PIE, etc) which enables simply injecting shellcode. I used gdb to find $esp at ret , and crafted payload: (132 * b\"A\") + p32(ret_esp + 10) + k * b\"\\x90\" + asm(shellcraft.sh()) Yet results in SIGSEV. pwntool's",
+      "url": "https://security.stackexchange.com/questions/287477/narnia2-pwntools-inject-padding-to-not-corrupt-the-stack-on-shellcode-execution",
+      "source": "Information Security Stack Exchange",
+      "source_id": "c8850c3045e7a8f4",
+      "type": "Community",
+      "date": "2026-11-22T15:01:08+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "26b70f0914c8a7e09d53",
+      "title": "CSRF tokens are unnecessary with CORS and no forms?",
+      "summary": "Suppose I allow only one origin in my CORS - this won't allow any non-safe requests to be sent to my server from other websites. Which leaves us with form-submissions that are still allowed from other websites. But all my endpoints require application/json , so form-sub",
+      "url": "https://security.stackexchange.com/questions/287475/csrf-tokens-are-unnecessary-with-cors-and-no-forms",
+      "source": "Information Security Stack Exchange",
+      "source_id": "c8850c3045e7a8f4",
+      "type": "Community",
+      "date": "2026-11-22T12:42:16+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "8fd6e04bca551086dec8",
+      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced",
+      "summary": "Comments",
+      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-22T02:03:46+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "1eab095ebd4353cdcb0d",
+      "title": "GhostScript CVE 2026-125396: \"Upload2Shell\"",
+      "summary": "Here's the NVD page for the CVE with some additional useful context . Comments",
+      "url": "https://pwn.ai/upload2shell/research.html",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-22T00:52:23+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "5cbaef3877ebb8fb19a0",
+      "title": "Weak certificate for Windows 11 \"Root Agency\"; is it used?",
+      "summary": "Troubleshooting the recent unreliability of Windows 11 HELLO, I found certutil . I don't really understand much of the complexity, but I came across certutil -viewstore displaying a \"Root Agency\" certificate with validity 1996-05-28 to 2040-01-01 as the only certificate",
+      "url": "https://security.stackexchange.com/questions/287472/weak-certificate-for-windows-11-root-agency-is-it-used",
+      "source": "Information Security Stack Exchange",
+      "source_id": "c8850c3045e7a8f4",
+      "type": "Community",
+      "date": "2026-11-21T20:24:52+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "73407832a8c421184c0a",
+      "title": "How 2 Security Research (MLG)",
+      "summary": "Comments",
+      "url": "https://www.youtube.com/watch?v=dXQ_9WN6KLQ",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-21T16:57:15+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "93008cd7432374453385",
+      "title": "Does iLEAPP or any related tool provide iOS logs for app re-installation? [closed]",
+      "summary": "This follows up on https://apple.stackexchange.com/questions/488450/how-to-find-the-date-of-app-re-installation-or-re-download/488454#comment735887_488454 I just can't make sense of the artifacts list of the projects at https://leapps.org/artifacts . Can someone help?",
+      "url": "https://security.stackexchange.com/questions/287470/does-ileapp-or-any-related-tool-provide-ios-logs-for-app-re-installation",
+      "source": "Information Security Stack Exchange",
+      "source_id": "c8850c3045e7a8f4",
+      "type": "Community",
+      "date": "2026-11-21T14:57:07+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "0247e1e7b3d171812761",
+      "title": "GnuPG Security Advisory for GPGME (T8557,CVE-2026-129975)",
+      "summary": "Comments",
+      "url": "https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-21T10:09:19+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "ef50c52ec8520d1ab55c",
+      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+      "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company wa",
+      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+      "source": "Krebs on Security",
+      "source_id": "4359bb4a3387d403",
+      "type": "News",
+      "date": "2026-11-21T00:36:39+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "1587a3fba1378aa6bc6e",
+      "title": "A Vulnerability in VMware Products Could Allow for Authentication Bypass",
+      "summary": "A vulnerability has been discovered in VMware vCenter, which could allow for authentication bypass. VMware vCenter Server is a centralized management platform used to administer VMware vSphere environments, including ESXi hosts and the virtual machines running on them. ",
+      "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-vmware-products-could-allow-for-authentication-bypass_2026-140",
+      "source": "CIS Advisories",
+      "source_id": "1325ef79144357aa",
+      "type": "Advisory",
+      "date": "2026-11-20T20:40:39+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "5f98fc8be57b0b7d3505",
+      "title": "Multiple Vulnerabilities in Mitel MiCollab Could Allow for Arbitrary Code Execution",
+      "summary": "Multiple vulnerabilities have been discovered in Mitel MiCollab, the most severe of which could allow for arbitrary code execution. Mitel MiCollab is a unified communications and collaboration platform that combines voice, video, chat, conferencing, and mobility feature",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-mitel-micollab-could-allow-for-arbitrary-code-execution_2026-139",
+      "source": "CIS Advisories",
+      "source_id": "1325ef79144357aa",
+      "type": "Advisory",
+      "date": "2026-11-20T20:39:44+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "146ff72ed57b44f5d176",
+      "title": "Multiple Vulnerabilities in PHP Could Allow for Remote Code Execution",
+      "summary": "Multiple vulnerabilities have been discovered in PHP, the most severe of which could allow for remote code execution. PHP is a widely used, open-source server-side scripting language designed primarily for web development. Successful exploitation of the most severe of t",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-php-could-allow-for-remote-code-execution_2026-137",
+      "source": "CIS Advisories",
+      "source_id": "1325ef79144357aa",
+      "type": "Advisory",
+      "date": "2026-11-20T18:02:56+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "9a75638b64d8ee0412d7",
+      "title": "Crafting Targeted MP4 Fuzzers",
+      "summary": "Comments",
+      "url": "https://atredis.com/blog/2026/11/16/crafting-targeted-mp4-fuzzers/",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-11-20T10:52:02+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "53b012af85a9297adf35",
+      "title": "Multiple Vulnerabilities in Google Chrome Could Allow for Arbitrary Code Execution",
+      "summary": "Multiple vulnerabilities have been discovered in Google Chrome, the most severe of which could allow for arbitrary code execution. Successful exploitation of the most severe of these vulnerabilities could allow for arbitrary code execution in the context of the logged o",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-google-chrome-could-allow-for-arbitrary-code-execution_2026-138",
+      "source": "CIS Advisories",
+      "source_id": "1325ef79144357aa",
+      "type": "Advisory",
+      "date": "2026-11-19T20:59:57+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    }
+  ],
+  "trending": [
+    {
+      "id": "9d041ca422049d11",
+      "title": "New TZRat Android malware silently livestreams victims’ screens",
+      "mentions": 2,
+      "source_count": 2,
+      "sources": [
+        "BleepingComputer",
+        "The Hacker News"
+      ],
+      "latest": "2026-12-02T20:57:23+00:00"
+    }
+  ],
   "trend_window_hours": 96,
   "stale_hours": 72,
-  "sources": [],
-  "checked": null,
-  "refreshing": false
+  "sources": [
+    {
+      "id": "9676afaed1a7332b",
+      "name": "BleepingComputer",
+      "type": "News",
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "status": "ok",
+      "health": "healthy",
+      "count": 15,
+      "latest_article": "2026-12-03T15:01:11+00:00",
+      "last_checked": "2026-12-03T18:10:28.647642+00:00",
+      "last_success": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "4359bb4a3387d403",
+      "name": "Krebs on Security",
+      "type": "News",
+      "url": "https://krebsonsecurity.com/feed/",
+      "status": "ok",
+      "health": "healthy",
+      "count": 2,
+      "latest_article": "2026-12-02T15:17:48+00:00",
+      "last_checked": "2026-12-03T18:10:28.647642+00:00",
+      "last_success": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "6ebfe03c7f39a4b5",
+      "name": "The Hacker News",
+      "type": "News",
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "status": "ok",
+      "health": "healthy",
+      "count": 35,
+      "latest_article": "2026-12-03T17:43:10+00:00",
+      "last_checked": "2026-12-03T18:10:28.647642+00:00",
+      "last_success": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "1325ef79144357aa",
+      "name": "CIS Advisories",
+      "type": "Advisory",
+      "url": "https://www.cisecurity.org/feed/advisories",
+      "status": "ok",
+      "health": "quiet",
+      "count": 7,
+      "latest_article": "2026-11-26T16:40:54+00:00",
+      "last_checked": "2026-12-03T18:10:28.647642+00:00",
+      "last_success": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "c8850c3045e7a8f4",
+      "name": "Information Security Stack Exchange",
+      "type": "Community",
+      "url": "https://security.stackexchange.com/feeds",
+      "status": "ok",
+      "health": "healthy",
+      "count": 11,
+      "latest_article": "2026-12-03T11:13:51+00:00",
+      "last_checked": "2026-12-03T18:10:28.647642+00:00",
+      "last_success": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "ed24c6bd27df75e3",
+      "name": "Lobsters — Security",
+      "type": "Community",
+      "url": "https://lobste.rs/t/security.rss",
+      "status": "ok",
+      "health": "healthy",
+      "count": 22,
+      "latest_article": "2026-12-02T22:25:01+00:00",
+      "last_checked": "2026-12-03T18:10:28.647642+00:00",
+      "last_success": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "af7031f1a3e789be",
+      "name": "MalwareTips Forums",
+      "type": "Community",
+      "url": "https://malwaretips.com/forums/-/index.rss",
+      "status": "ok",
+      "health": "healthy",
+      "count": 20,
+      "latest_article": "2026-12-03T17:59:13+00:00",
+      "last_checked": "2026-12-03T18:10:28.647642+00:00",
+      "last_success": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "1252a140e25bc567",
+      "name": "Wilders Security Forums",
+      "type": "Community",
+      "url": "https://www.wilderssecurity.com/forums/-/index.rss",
+      "status": "ok",
+      "health": "healthy",
+      "count": 25,
+      "latest_article": "2026-12-03T18:05:16+00:00",
+      "last_checked": "2026-12-03T18:10:28.647642+00:00",
+      "last_success": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "d39cd672fa0c156e",
+      "name": "Hacker News — Cybersecurity",
+      "type": "Community",
+      "url": "https://hnrss.org/newest?q=cybersecurity",
+      "status": "error",
+      "health": "error",
+      "count": 0,
+      "error": "HTTP 502: Bad Gateway",
+      "last_checked": "2026-12-03T18:10:28.647642+00:00",
+      "last_success": null,
+      "latest_article": null
+    },
+    {
+      "id": "99eb12b5c07fca24",
+      "name": "Infosec.Exchange — #infosec",
+      "type": "Community",
+      "url": "https://infosec.exchange/tags/infosec.rss",
+      "status": "ok",
+      "health": "empty",
+      "count": 0,
+      "latest_article": null,
+      "last_checked": "2026-12-03T18:10:28.647642+00:00",
+      "last_success": "2026-12-03T18:10:28.647642+00:00"
+    }
+  ],
+  "checked": "2026-12-03T18:10:28.647642+00:00",
+  "refreshing": false,
+  "retention_days": 14,
+  "max_articles_per_source": 250
 }
