@@ -40,7 +40,7 @@ def normalize_source(value):
  if not isinstance(name,str) or not 1 <= len(name.strip()) <= 70 or any(ord(c)<32 for c in name):
   raise ValueError('Source name must contain 1–70 printable characters')
  if kind=='Reddit': kind='Community'  # legacy source records remain readable
- if kind not in ('News','Advisory','Community'): raise ValueError('Type must be News, Advisory, or Community')
+ if kind not in ('News','Advisory','Community','Research'): raise ValueError('Type must be News, Advisory, Community, or Research')
  if not isinstance(url,str) or len(url)>1500 or url != url.strip(): raise ValueError('Invalid feed URL')
  parsed=urlparse(url)
  # HTTPS, public DNS, and standard port only. No embedded credentials / query fragments.

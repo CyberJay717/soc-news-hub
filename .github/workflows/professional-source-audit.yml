@@ -1,0 +1,31 @@
+name: News, advisory and research - validate PR
+
+on:
+  pull_request:
+    paths:
+      - 'sources.json'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'site/index.html'
+      - '.github/workflows/professional-source-audit.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out PR
+        uses: actions/checkout@v4
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run offline tests
+        run: python -m unittest discover -s tests -v
+      - name: Audit live professional RSS and Atom sources
+        shell: bash
+        run: |
+          python scripts/audit_professional_sources.py | tee -a "$GITHUB_STEP_SUMMARY"
