@@ -233,6 +233,13 @@
     .trend-disclaimer{font:10px/1.55 var(--mono);color:#8d96b9;margin:0;padding:4px 16px 15px}
     .source-health-summary{padding:10px 15px;border-bottom:1px solid #363653;background:#131a32;font:10px/1.6 var(--mono);color:#aab5d8}
     .source-summary-good{color:var(--green)}.source-summary-warn{color:var(--gold)}.source-summary-error{color:#ff92aa}
+    .source-diagnostics{background:#11182e;border-bottom:1px solid #363653;color:#afbbda;font:10px/1.6 var(--mono)}
+    .source-diagnostics summary{padding:9px 15px;color:var(--cyan);cursor:pointer;letter-spacing:.3px;font-weight:700}
+    .source-diagnostics summary:focus-visible{outline:2px solid var(--cyan);outline-offset:-2px}
+    .source-diagnostics-content{display:grid;gap:7px;padding:0 15px 11px}
+    .source-diagnostics-good{color:var(--green)}
+    .source-diagnostics-alert{color:#f4b6c5;border-left:2px solid #ff92aa;padding-left:8px}
+    .source-diagnostics-info{color:#9ca9ca}
     .source-health-detail{min-width:0;flex:1}
     .source-health-meta{font:10px/1.6 var(--mono);color:#929bbd;margin-top:3px;overflow-wrap:anywhere}
     .source-status.quiet{color:var(--gold)}.source-status.undated{color:#9cb6d7}.source-status.empty{color:#c3a8d6}.source-status.pending{color:#aeb3cf}
@@ -357,7 +364,7 @@
       <div class="area-heading"><div><h2>Signal feed</h2><p class="area-sub" id="feedSubtitle">New intelligence, straight from the source.</p></div><div class="actions"><button class="btn secondary" id="manageWatch" type="button">⌁ WATCHLIST</button><button class="btn secondary" id="openPersonalize" type="button">◈ PERSONALIZE</button><button class="btn secondary" id="openProfile" type="button">⇪ PROFILE BACKUP</button><button class="btn secondary" id="manageSources" type="button">⚙ SOURCE DIRECTORY</button><button class="btn secondary" id="fxToggle" title="Disable or enable decorative CRT effects" aria-pressed="false">CRT FX: ON</button><button class="btn primary" id="refresh">↻ CHECK FOR UPDATES</button></div></div>
       <div class="filters"><label class="search-wrap"><span class="search-glyph" aria-hidden="true">⌕</span><input class="field" id="search" type="search" placeholder="SEARCH THREATS, CVEs, SOURCES…" aria-label="Search article titles, summaries, and sources"></label><select class="field" id="sourceFilter" aria-label="Filter by source"><option value="">All sources</option></select><select class="field" id="topic" aria-label="Filter by topic"><option>All topics</option><option>Phishing</option><option>Malware</option><option>Vulnerabilities</option><option>Threat actors</option><option>SOC operations</option><option>General</option></select><select class="field" id="sort" aria-label="Sort articles"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="personal">My Mix ranking</option></select></div><div class="filter-strip" id="activeFilters" hidden></div>
       <div class="workspace"><section class="panel" aria-label="Feed results"><div class="panel-header"><h3 id="feedTitle">Latest transmissions</h3><span class="panel-caption" id="count">Scanning…</span></div><div class="review-tools"><label class="unread-choice"><input id="unreadOnly" type="checkbox"> UNREAD ONLY</label><label class="unread-choice"><input id="watchOnly" type="checkbox"> WATCH HITS ONLY</label><label class="unread-choice" id="showMutedLabel"><input id="showMuted" type="checkbox"> SHOW MUTED</label><span class="unread-counter" id="unreadCount">— UNREAD</span><span class="muted-counter" id="mutedCount" title="Muted keyword matches from your visible sources">0 MUTED</span><button class="tiny-btn" id="markVisibleRead" type="button">✓ MARK DISPLAYED READ</button></div><div id="savedTools" class="saved-tools" hidden><span class="hint" id="savedToolsCount">Saved articles are private to this browser.</span><div class="saved-tool-actions"><button class="btn secondary" type="button" id="copySaved">⧉ COPY MARKDOWN</button><button class="btn primary" type="button" id="downloadSaved">↓ DOWNLOAD .MD</button></div><p class="manager-alert" role="status" id="savedStatus" style="width:100%;margin:0" aria-live="polite"></p></div><div id="feed" class="feed"><div class="empty"><strong>SCANNING FREQUENCIES</strong>Connecting to feeds…</div></div></section>
-        <aside class="rail" aria-label="Additional intelligence"><section class="panel mix-panel"><div class="panel-header"><h3>My frequencies</h3><button class="tiny-btn" id="railPersonalize" type="button">◈ TUNE</button></div><div class="mix-summary" id="mixSummary">Tune favorite topics for My Mix.</div><div class="mix-tags" id="mixTags"></div><div class="mix-rail-foot"><button class="tiny-btn" id="openMyMix" type="button">↗ OPEN MY MIX</button></div><p class="watch-disclaimer">A reading preference, not a threat priority or severity score.</p></section><section class="panel watch-panel"><div class="panel-header"><h3>Watch frequencies</h3><button class="tiny-btn" id="railWatch" type="button">+ EDIT</button></div><div class="watch-summary" id="watchSummary">No watch terms configured.</div><div class="watch-list" id="watchList"></div><p class="watch-disclaimer">Keyword matches in loaded headlines and summaries. Not detections or automated alerts.</p></section><section class="panel trend-panel"><div class="panel-header"><h3>Trend radar</h3><span class="panel-caption">96H COVERAGE</span></div><div class="trend-list" id="trendList"><div class="empty">Scanning for cross-source stories…</div></div><p class="trend-disclaimer">Coverage counts reflect all configured sources. Personal hiding may reduce stories you see. Not forum votes or threat severity.</p></section><section class="panel"><div class="panel-header"><h3>Source monitor</h3><button class="tiny-btn" type="button" id="railManage">⚙ SOURCES</button></div><div class="source-health-summary" id="healthSummary">Awaiting source checks…</div><div id="sources"><div class="empty">Awaiting source status…</div></div></section><section class="panel"><div class="panel-header"><h3>Topic frequencies</h3><span class="panel-caption">BY COUNT</span></div><div class="topic-list" id="topicList"><div class="empty">Awaiting data…</div></div></section><div class="rail-note"><b>OPERATOR NOTE //</b> All incoming reporting is unverified until checked. Popularity and article counts do not indicate threat severity.<br><br>Bookmarks, notes, watch terms, read status and personal source, topic and muted-keyword preferences are stored in this browser only. Saved exports contain article metadata and summaries, not the full article. Sharing files is optional. Community feeds can be unavailable or rate limited.</div></aside>
+        <aside class="rail" aria-label="Additional intelligence"><section class="panel mix-panel"><div class="panel-header"><h3>My frequencies</h3><button class="tiny-btn" id="railPersonalize" type="button">◈ TUNE</button></div><div class="mix-summary" id="mixSummary">Tune favorite topics for My Mix.</div><div class="mix-tags" id="mixTags"></div><div class="mix-rail-foot"><button class="tiny-btn" id="openMyMix" type="button">↗ OPEN MY MIX</button></div><p class="watch-disclaimer">A reading preference, not a threat priority or severity score.</p></section><section class="panel watch-panel"><div class="panel-header"><h3>Watch frequencies</h3><button class="tiny-btn" id="railWatch" type="button">+ EDIT</button></div><div class="watch-summary" id="watchSummary">No watch terms configured.</div><div class="watch-list" id="watchList"></div><p class="watch-disclaimer">Keyword matches in loaded headlines and summaries. Not detections or automated alerts.</p></section><section class="panel trend-panel"><div class="panel-header"><h3>Trend radar</h3><span class="panel-caption">96H COVERAGE</span></div><div class="trend-list" id="trendList"><div class="empty">Scanning for cross-source stories…</div></div><p class="trend-disclaimer">Coverage counts reflect all configured sources. Personal hiding may reduce stories you see. Not forum votes or threat severity.</p></section><section class="panel"><div class="panel-header"><h3>Source monitor</h3><button class="tiny-btn" type="button" id="railManage">⚙ SOURCES</button></div><div class="source-health-summary" id="healthSummary">Awaiting source checks…</div><details class="source-diagnostics" id="sourceDiagnostics"><summary>◈ 7-DAY COLLECTION DIAGNOSTICS</summary><div class="source-diagnostics-content" id="sourceDiagnosticsContent">History begins after the next collection.</div></details><div id="sources"><div class="empty">Awaiting source status…</div></div></section><section class="panel"><div class="panel-header"><h3>Topic frequencies</h3><span class="panel-caption">BY COUNT</span></div><div class="topic-list" id="topicList"><div class="empty">Awaiting data…</div></div></section><div class="rail-note"><b>OPERATOR NOTE //</b> All incoming reporting is unverified until checked. Popularity and article counts do not indicate threat severity.<br><br>Bookmarks, notes, watch terms, read status and personal source, topic and muted-keyword preferences are stored in this browser only. Saved exports contain article metadata and summaries, not the full article. Sharing files is optional. Community feeds can be unavailable or rate limited.</div></aside>
       </div>
     </section>
     <footer class="footer"><span>SOC NEWS HUB // OPEN SOURCE COMMUNITY EDITION</span><span>DESIGNED FOR HUMANS ON THE NIGHT SHIFT ✦</span></footer>
@@ -426,7 +433,7 @@
 </dialog>
 <script>
 'use strict';
-let items = [], sources = [], trends = [], staleHours=72, view = 'All intelligence', sourceFilter = '', trendFocus = '';
+let items = [], sources = [], trends = [], sourceHealth=null, staleHours=72, view = 'All intelligence', sourceFilter = '', trendFocus = '';
 let readSet=new Set();
 try { const raw=JSON.parse(localStorage.getItem('soc-news-read-v1')||'[]'); if(Array.isArray(raw))readSet=new Set(raw.filter(x=>typeof x==='string')); } catch(_) {} 
 const watchKey='soc-news-watch-v1',savedDataKey='soc-news-saved-records-v1',mutedKey='soc-news-muted-sources-v1';
@@ -611,13 +618,35 @@ function selectSource(id) {
   paintActiveFilters();paintSources();paintTrends();render();
   $('feedTitle').scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
 }
+function paintSourceDiagnostics(){
+  const out=$('sourceDiagnosticsContent');out.replaceChildren();
+  if(!sourceHealth||!Array.isArray(sourceHealth.sources)||!sourceHealth.sources.length){
+    out.append(el('div','source-diagnostics-info','No observed history yet. Collection reliability starts with the first monitored deployment.'));return;
+  }
+  const records=sourceHealth.sources;
+  const checks=records.reduce((n,s)=>n+(Number(s.attempts)||0),0);
+  const good=records.reduce((n,s)=>n+(Number(s.successful_checks)||0),0);
+  const percent=checks?(Math.round(1000*good/checks)/10+'%'): 'not available';
+  out.append(el('div','source-diagnostics-info','OBSERVED 7D // '+percent+' successful ('+good+'/'+checks+' actual checks)'));
+  const warnings=records.filter(s=>s.alert);
+  if(warnings.length){
+    out.append(el('div','source-diagnostics-info',warnings.length+' source'+(warnings.length===1?'':'s')+' need maintenance:'));
+    for(const s of warnings.slice(0,8))out.append(el('div','source-diagnostics-alert',s.name+' · '+s.alert));
+    if(warnings.length>8)out.append(el('div','source-diagnostics-info','+'+(warnings.length-8)+' additional warnings'));
+  }else{
+    out.append(el('div','source-diagnostics-good','No persistent maintenance alerts.'));
+  }
+  out.append(el('div','source-diagnostics-info','Quiet and empty feeds are informational. Reliability measures collection, not publisher credibility.'));
+}
 function paintSources() {
-  const out = $('sources'); out.replaceChildren();
+  const out = $('sources'); out.replaceChildren();paintSourceDiagnostics();
+  const healthById=new Map((sourceHealth&&Array.isArray(sourceHealth.sources)?sourceHealth.sources:[]).map(x=>[x.id,x]));
   const good=sources.filter(x=>x.status==='ok' && (x.health||'healthy')==='healthy').length;
   const quiet=sources.filter(x=>x.status==='ok' && x.health==='quiet').length;
   const failures=sources.filter(x=>x.status==='error'||x.status==='rate_limited').length;
-  const other=sources.length-good-quiet-failures;
-  $('healthSummary').replaceChildren(el('span','source-summary-good',good+' ACTIVE'),document.createTextNode('  /  '),el('span','source-summary-warn',quiet+' QUIET'),document.createTextNode('  /  '),el('span','source-summary-error',failures+' FETCH ERRORS'),document.createTextNode(other?'  /  '+other+' UNKNOWN':''));
+  const empty=sources.filter(x=>x.status==='ok'&&x.health==='empty').length;
+  const other=sources.length-good-quiet-failures-empty;
+  $('healthSummary').replaceChildren(el('span','source-summary-good',good+' ACTIVE'),document.createTextNode('  /  '),el('span','source-summary-warn',quiet+' QUIET'),document.createTextNode('  /  '),el('span','source-summary-warn',empty+' EMPTY'),document.createTextNode('  /  '),el('span','source-summary-error',failures+' FETCH ERRORS'),document.createTextNode(other?'  /  '+other+' OTHER':''));
   for (const x of sources) {
     const health=(x.status==='error'||x.status==='rate_limited')?x.status:x.status==='pending'?'pending':(x.health||'healthy');
     const label={healthy:'CURRENT',quiet:'QUIET '+staleHours+'H+',undated:'UNDATED',empty:'EMPTY',error:'FETCH FAILED',rate_limited:'429 / WAITING',pending:'PENDING'}[health]||'UNKNOWN';
@@ -626,7 +655,11 @@ function paintSources() {
     sourceBtn.type='button';sourceBtn.title='Show only '+x.name;sourceBtn.setAttribute('aria-label','Show only '+x.name);sourceBtn.setAttribute('aria-pressed',String(sourceFilter===x.id));sourceBtn.addEventListener('click',()=>selectSource(x.id));
     const metadata=health==='rate_limited'?(x.error||'Source rate limit')+(x.retry_at?' · Next attempt after '+fmt(x.retry_at):''):health==='error'?(x.error||'Feed retrieval failed'):(x.latest_article?'Latest: '+fmt(x.latest_article):x.status==='pending'?'Waiting for first check':x.health==='empty'?'No items returned':'No dated articles');
     const checked=x.last_checked?' · Checked '+fmt(x.last_checked):'';
-    const meta=el('div','source-health-meta',metadata+checked);
+    const hist=healthById.get(x.id);
+    const success=hist&&Number.isFinite(hist.success_rate)?' · 7d '+hist.success_rate+'% ('+hist.attempts+' checks)':hist?' · 7d: baseline':'';
+    const last=hist&&hist.last?' · Parsed '+hist.last.parsed+' / New '+hist.last.new+' / Retained '+hist.last.retained+(hist.last.rejected?' / Rejected '+hist.last.rejected:'')+(hist.last.repeated?' / Repeated '+hist.last.repeated:''):'';
+    const flag=hist&&hist.alert?' · ATTENTION: '+hist.alert:'';
+    const meta=el('div','source-health-meta',metadata+checked+success+last+flag);
     if(x.last_success && (health==='error'||health==='rate_limited'))meta.title='Last successful fetch: '+fmt(x.last_success);
     if(x.error) status.title=x.error;
     info.append(sourceBtn,meta);row.append(info,status);out.append(row);
@@ -649,6 +682,12 @@ async function load() {
   try {
     const response = await fetch('./data/feed.json?check='+Date.now(),{cache:'no-store'}); if (!response.ok) throw new Error('HTTP '+response.status);
     const data = await response.json();
+    // A missing optional diagnostic snapshot must never make articles unavailable.
+    try{
+      const healthResponse=await fetch('./data/source-health.json?check='+Date.now(),{cache:'no-store'});
+      sourceHealth=healthResponse.ok?await healthResponse.json():null;
+      if(!sourceHealth||!Array.isArray(sourceHealth.sources))sourceHealth=null;
+    }catch(_){sourceHealth=null;}
     items = data.items || []; sources = data.sources || []; trends = data.trending || []; staleHours=data.stale_hours||72; paintSourceOptions();
     $('total').textContent=items.length; $('news').textContent=items.filter(x=>x.type==='News'||x.type==='Research').length;
     $('community').textContent=items.filter(x=>x.type==='Community'||x.type==='Reddit').length;
