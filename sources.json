@@ -58,5 +58,59 @@
     "name": "Infosec.Exchange — #infosec",
     "type": "Community",
     "url": "https://infosec.exchange/tags/infosec.rss"
+  },
+  {
+    "id": "d83196bcb02953bb",
+    "name": "Lemmy — BlueTeamSec",
+    "type": "Community",
+    "url": "https://infosec.pub/feeds/c/blueteamsec.xml?sort=New"
+  },
+  {
+    "id": "da556f569d38aaff",
+    "name": "Lemmy — Cybersecurity",
+    "type": "Community",
+    "url": "https://infosec.pub/feeds/c/cybersecurity.xml?sort=New"
+  },
+  {
+    "id": "e69049945523766e",
+    "name": "Zeek Community",
+    "type": "Community",
+    "url": "https://community.zeek.org/latest.rss"
+  },
+  {
+    "id": "3edc49bcf69c1291",
+    "name": "Suricata Forum",
+    "type": "Community",
+    "url": "https://forum.suricata.io/posts.rss"
+  },
+  {
+    "id": "d4a254f10e445c0d",
+    "name": "Elastic Security Discussions",
+    "type": "Community",
+    "url": "https://discuss.elastic.co/c/security/83.rss"
+  },
+  {
+    "id": "7020f2bf9d58a4ea",
+    "name": "Reverse Engineering Stack Exchange",
+    "type": "Community",
+    "url": "https://reverseengineering.stackexchange.com/feeds"
+  },
+  {
+    "id": "b03e4581e2a50673",
+    "name": "oss-security Mailing List",
+    "type": "Community",
+    "url": "https://seclists.org/rss/oss-sec.rss"
+  },
+  {
+    "id": "3ecc3d9ebad8e25a",
+    "name": "Full Disclosure Mailing List",
+    "type": "Community",
+    "url": "https://seclists.org/rss/fulldisclosure.rss"
+  },
+  {
+    "id": "80eaa3b950e73190",
+    "name": "Infosec.Exchange — #dfir",
+    "type": "Community",
+    "url": "https://infosec.exchange/tags/dfir.rss"
   }
 ]

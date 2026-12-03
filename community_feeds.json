@@ -28,5 +28,50 @@
     "name": "Infosec.Exchange — #infosec",
     "type": "Community",
     "url": "https://infosec.exchange/tags/infosec.rss"
+  },
+  {
+    "name": "Lemmy — BlueTeamSec",
+    "type": "Community",
+    "url": "https://infosec.pub/feeds/c/blueteamsec.xml?sort=New"
+  },
+  {
+    "name": "Lemmy — Cybersecurity",
+    "type": "Community",
+    "url": "https://infosec.pub/feeds/c/cybersecurity.xml?sort=New"
+  },
+  {
+    "name": "Zeek Community",
+    "type": "Community",
+    "url": "https://community.zeek.org/latest.rss"
+  },
+  {
+    "name": "Suricata Forum",
+    "type": "Community",
+    "url": "https://forum.suricata.io/posts.rss"
+  },
+  {
+    "name": "Elastic Security Discussions",
+    "type": "Community",
+    "url": "https://discuss.elastic.co/c/security/83.rss"
+  },
+  {
+    "name": "Reverse Engineering Stack Exchange",
+    "type": "Community",
+    "url": "https://reverseengineering.stackexchange.com/feeds"
+  },
+  {
+    "name": "oss-security Mailing List",
+    "type": "Community",
+    "url": "https://seclists.org/rss/oss-sec.rss"
+  },
+  {
+    "name": "Full Disclosure Mailing List",
+    "type": "Community",
+    "url": "https://seclists.org/rss/fulldisclosure.rss"
+  },
+  {
+    "name": "Infosec.Exchange — #dfir",
+    "type": "Community",
+    "url": "https://infosec.exchange/tags/dfir.rss"
   }
 ]

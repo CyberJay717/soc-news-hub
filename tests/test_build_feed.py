@@ -29,8 +29,8 @@ def item(s,ident,age_hours=2,url=None,dated=True):
 class PageCollectorTests(unittest.TestCase):
     def test_real_config_stable_source_ids(self):
         values=b.load_sources()
-        self.assertEqual(len(values),10)
-        self.assertEqual(sum(s['type']=='Community' for s in values),6)
+        self.assertEqual(len(values),19)
+        self.assertEqual(sum(s['type']=='Community' for s in values),15)
         self.assertTrue(all(len(s['id'])==16 for s in values))
 
     def test_preserves_14_days_and_per_source_250(self):
@@ -85,6 +85,57 @@ class PageCollectorTests(unittest.TestCase):
         for url in ['http://example.com/feed','https://localhost/feed','https://127.0.0.1/private','https://192.168.1.1/feed']:
             with self.subTest(url=url),self.assertRaises(ValueError):
                 feedlib.normalize_source({'name':'Test','url':url})
+
+    def test_stable_existing_ids_after_community_expansion(self):
+        values=b.load_sources()
+        self.assertEqual(values[8]['name'],'Hacker News — Cybersecurity')
+        self.assertEqual(values[8]['id'],'d39cd672fa0c156e')
+        self.assertIn('Lemmy — BlueTeamSec', {s['name'] for s in values})
+
+    def test_transient_fetch_retries_then_returns_success(self):
+        from unittest.mock import patch
+        source=feedlib.normalize_source({'name':'Example','type':'Community','url':'https://example.com/feed'})
+        failures=[([],{'status':'error','error':'HTTP 502: Bad Gateway'}),
+                  ([],{'status':'ok','count':0,'health':'empty'})]
+        delays=[]
+        with patch.object(b.feedlib,'fetch',side_effect=failures) as mocked:
+            result=b.collect_source(source,{},NOW,sleeper=delays.append)
+        self.assertEqual(result[1]['status'],'ok')
+        self.assertEqual(mocked.call_count,2)
+        self.assertEqual(delays,[0.5])
+
+    def test_429_not_retried(self):
+        from unittest.mock import patch
+        source=feedlib.normalize_source({'name':'Example','type':'Community','url':'https://example.com/feed'})
+        with patch.object(b.feedlib,'fetch',return_value=([],{'status':'rate_limited'})) as mocked:
+            res=b.collect_source(source,{},NOW,sleeper=lambda _:None)
+        self.assertEqual(res[1]['status'],'rate_limited')
+        self.assertEqual(mocked.call_count,1)
+
+    def test_hacker_news_fallback_preserves_source_id(self):
+        from unittest.mock import patch
+        hn=next(s for s in b.load_sources() if s['name']=='Hacker News — Cybersecurity')
+        fallback=([item(hn,'hn-fallback')], {'status':'ok','fetch_method':'hn_algolia_fallback'})
+        with patch.object(b.feedlib,'fetch',return_value=([],{'status':'error','error':'HTTP 502: Bad Gateway'})) as first, patch.object(b.hn_fallback,'fetch',return_value=fallback) as second:
+            result=b.collect_source(hn,{},NOW,sleeper=lambda _:None)
+        self.assertEqual(first.call_count,3)
+        self.assertEqual(second.call_count,1)
+        self.assertEqual(result[0][0]['source_id'],hn['id'])
+
+    def test_source_failure_streak_and_recovery(self):
+        s=src('A','https://example.com/feed.xml')
+        prev={'sources':[{'id':s['id'],'consecutive_failures':2,'last_success':NOW.isoformat()}]}
+        result=b.build_snapshot([s],prev,[([] ,{'status':'error','error':'HTTP 502: Bad Gateway'})],NOW)
+        self.assertEqual(result['sources'][0]['consecutive_failures'],3)
+        self.assertEqual(result['sources'][0]['last_success'],NOW.isoformat())
+        recovered=b.build_snapshot([s],result,[([],{'status':'ok','fetch_method':'rss'})],NOW)
+        self.assertEqual(recovered['sources'][0]['consecutive_failures'],0)
+
+    def test_hn_eligibility_is_narrow(self):
+        import hn_fallback
+        hn=next(s for s in b.load_sources() if s['name']=='Hacker News — Cybersecurity')
+        self.assertTrue(hn_fallback.eligible(hn))
+        self.assertFalse(hn_fallback.eligible({'url':'https://hnrss.org/newest?q=python','type':'Community'}))
 
     def test_output_and_original_design_contract(self):
         html=(ROOT/'site'/'index.html').read_text(encoding='utf-8')

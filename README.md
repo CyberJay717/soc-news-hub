@@ -9,13 +9,13 @@ This edition preserves the original Phase 1.7 interface: synthwave/retro-80s des
 ## Architecture
 
 - `site/index.html`: original Neon Frequency dashboard with GitHub Pages-compatible feed calls and profile backup controls.
-- `sources.json`: shared public RSS/Atom source list (10 original sources; 6 community sources). Stable source IDs preserved.
+- `sources.json`: shared public RSS/Atom source list (10 original sources plus 9 community candidates; 15 community feeds total). Stable source IDs preserved.
 - `scripts/feedlib.py`: original Phase 1.7 feed parser, topic categorization, hostname safety and headline trend grouping (96-hour multi-source trends).
 - `scripts/build_feed.py`: GitHub Actions snapshot generator with 14-day retention, up to 250 items **per source**, outage retention and URL deduplication.
 - `site/data/feed.json`: generated, published feed snapshot. GitHub Actions commits this file to retain the rolling archive across workflow runs.
 - `.github/workflows/pages.yml`: scheduled hourly collection and GitHub Pages deployment. The schedule is **best effort** and may be delayed by GitHub.
 - `docs/PROFILE_MIGRATION.md`: instructions for moving browser-local bookmarks and settings from the old localhost origin to GitHub Pages.
-- `tests/test_build_feed.py`: eight offline regression tests; no dependencies beyond Python 3.12.
+- `tests/test_build_feed.py`: 14 offline regression tests; no dependencies beyond Python 3.12.
 
 ### What changes compared with the localhost release?
 
@@ -89,3 +89,7 @@ The feed snapshot is committed about once per hour, creating repository history 
 - This repository continues the MIT license from the starter. Verify ownership/authorization for any source code or assets before releasing them publicly.
 
 Read [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), and [profile migration instructions](docs/PROFILE_MIGRATION.md) before release.
+
+## Phase A: Community source expansion
+
+The nine new community RSS candidates, Hacker News fallback, HTTP retry discipline, and source-health fields are documented in [Community Expansion](docs/COMMUNITY_EXPANSION.md). Run `python scripts/audit_sources.py` to probe their live availability. `.github/workflows/community-audit.yml` also runs that audit when a PR changes sources or collector code. Candidates should be reviewed based on the actual GitHub Actions audit, not assumed healthy.
