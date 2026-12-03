@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "id": "a8a797a16b767f5b7d12",
+      "title": "Apple Stores Running Short on iPhone Duo Repair Parts",
+      "summary": "Wednesday December 2, 2026 12:59 pm PST by Juli Clover So many iPhone Duos are having screen issues that Apple is having a hard time keeping up with replacement parts, reports Bloomberg . Apple this week sent out a memo informing retail employees about component shortag",
+      "url": "https://www.wilderssecurity.com/threads/apple-stores-running-short-on-iphone-duo-repair-parts.461441/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T18:50:57+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "7a99e2190e049d1b200e",
+      "title": "Microsoft Defender disk writes",
+      "summary": "While monitoring disk writes to find out if Brave excessively write to SSD as reported occasionally; I have found that MSD has written more than half a gig in approximately 9 hours! Why would MSD require to write all the amount of data?",
+      "url": "https://malwaretips.com/threads/microsoft-defender-disk-writes.149024/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T18:45:12+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "f170a479dbe89a135237",
+      "title": "Mozilla Firefox Browser Stable Version Releases",
+      "summary": "Firefox 28 released March 18, 2014. What's New . System Requirements . Download Firefox in your language . Security Advisories for Firefox .",
+      "url": "https://www.wilderssecurity.com/threads/mozilla-firefox-browser-stable-version-releases.361562/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-03T18:44:23+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "bdba5bcc5b7631eb8b6c",
+      "title": "3P-Matrix-lite new version is available in Chrome Webstore with improved functionality",
+      "summary": "uMatrix-style third-party traffic control via Declarative Net Request 3P-Matrix-lite gives you control over third-party traffic in your browser using a simple five-level slider. It is inspired by the classic uMatrix extension but built entirely on Chrome's native Declar",
+      "url": "https://malwaretips.com/threads/3p-matrix-lite-new-version-is-available-in-chrome-webstore-with-improved-functionality.142331/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T18:20:54+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "a92efe2c8b7a2cc16ece",
+      "title": "Coming soon, a new Bitdefender \"unified\" app",
+      "summary": "We'll find out more in the future, but here is the tease: https://community.bitdefender.com/en/discussion/comment/362744?utm_source=community-share#Comment_362744 I can understand the reasoning behind this. However, with the new Bitdefender app that will be released soo",
+      "url": "https://malwaretips.com/threads/coming-soon-a-new-bitdefender-unified-app.141746/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-03T18:11:17+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
       "id": "4178000e262f9790634a",
       "title": "WinSystemHarden 1.4",
       "summary": "I just saw this over at MajorGeeks ( https://www.majorgeeks.com/files/details/winsystemharden.html ). Has anyone tried it, or know anything about it?",
@@ -15,32 +85,18 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
-      "id": "a8a797a16b767f5b7d12",
-      "title": "Apple Stores Running Short on iPhone Duo Repair Parts",
-      "summary": "Wednesday December 2, 2026 12:59 pm PST by Juli Clover So many iPhone Duos are having screen issues that Apple is having a hard time keeping up with replacement parts, reports Bloomberg . Apple this week sent out a memo informing retail employees about component shortag",
-      "url": "https://www.wilderssecurity.com/threads/apple-stores-running-short-on-iphone-duo-repair-parts.461441/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
+      "id": "d476c9860374d2c304bb",
+      "title": "Re: rr..ntt.net / bgpq4 returning null data?",
+      "summary": "Posted by Mike via NANOG on Dec 03 In principal I agree with you. This type of standard is helpful and useful and would benefit absolutely everyone, and really should be more like dns complete with TTLs and other record types. Maybe thats been a prior discussion I misse",
+      "url": "https://seclists.org/nanog/2026/Dec/21",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
       "type": "Community",
-      "date": "2026-12-03T18:04:17+00:00",
+      "date": "2026-12-03T18:03:37+00:00",
       "topics": [
         "General"
       ],
-      "first_seen": "2026-12-03T18:10:28.647642+00:00"
-    },
-    {
-      "id": "bdba5bcc5b7631eb8b6c",
-      "title": "3P-Matrix-lite new version is available in Chrome Webstore with improved functionality",
-      "summary": "uMatrix-style third-party traffic control via Declarative Net Request 3P-Matrix-lite gives you control over third-party traffic in your browser using a simple five-level slider. It is inspired by the classic uMatrix extension but built entirely on Chrome's native Declar",
-      "url": "https://malwaretips.com/threads/3p-matrix-lite-new-version-is-available-in-chrome-webstore-with-improved-functionality.142331/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-03T17:59:13+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "9b21d3269250d91c14a7",
@@ -57,6 +113,34 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "3d3240acaa754c44cd03",
+      "title": "Re: rr..ntt.net / bgpq4 returning null data?",
+      "summary": "Posted by Christopher Morrow via NANOG on Dec 03 Seems like you sort of need a local cache of the data, no? :) That otherwise you are beholden to a (possible) competitor being nice to you all the time. They probably do not...",
+      "url": "https://seclists.org/nanog/2026/Dec/20",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-03T17:53:22+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "2c4057b845d219b9a2fd",
+      "title": "Re: rr..ntt.net / bgpq4 returning null data?",
+      "summary": "Posted by Ben Cartwright-Cox via NANOG on Dec 03 It is a bit weird that most of the industry (those who do actually filter at least) depend on Merit/NTT/Level3's IRR servers with no SLA or contract to shore up things Obviously some people have contracts with Merit for a",
+      "url": "https://seclists.org/nanog/2026/Dec/19",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-03T17:46:22+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "ecec31223f9c107fdb54",
       "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
       "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the contro",
@@ -69,6 +153,34 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "9d2989d7981dc466adeb",
+      "title": "Re: rr..ntt.net / bgpq4 returning null data?",
+      "summary": "Posted by David Monosov via NANOG on Dec 03 Hi Mike, Can confirm your observation. The team at NTT GIN is aware and currently working on it. Thanks for the report!",
+      "url": "https://seclists.org/nanog/2026/Dec/18",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-03T17:36:47+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "e0c5baf737a1d6739f9d",
+      "title": "PHP 8.2 reaches end of life on December 31: what it means in practice",
+      "summary": "submitted by attackscout to cybersecurity 3 points | 0 comments PHP 8.2 stops receiving security fixes on December 31, 2026. A few notes for whoever has to plan the upgrade: After that date, any new PHP 8.2 vulnerability stays unpatched upstream. Some distros (Debian, R",
+      "url": "https://infosec.pub/post/55702608",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-12-03T17:29:59+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "3dd0b4732c2baaed8925",
@@ -128,6 +240,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "ac248012f7709756e07f",
+      "title": "rr..ntt.net / bgpq4 returning null data?",
+      "summary": "Posted by Mike via NANOG on Dec 03 Hello, I sincerely apologize for wasting the bandwidth, but for me, my default query for irr data with bgpq4 is current returning null: bgpq4 -4 AS11472:AS-ALL no ip prefix-list NN ! generated prefix-list NN is empty ip prefix-list NN ",
+      "url": "https://seclists.org/nanog/2026/Dec/17",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-03T17:09:40+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "227d32d01da2707dbb99",
       "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
       "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to ",
@@ -170,6 +296,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "83acdb1945dfffa0da35",
+      "title": "SuriCon 2026 Community discussion",
+      "summary": "A topic I’d find useful for the community discussion: practical rule tuning and false-positive triage workflows, including how teams document changes and roll them back safely. A short recap of changes since Montreal that affect existing deployments would also help fram",
+      "url": "https://forum.suricata.io/t/suricon-2026-community-discussion/6533#post_3",
+      "source": "Suricata Forum",
+      "source_id": "3edc49bcf69c1291",
+      "type": "Community",
+      "date": "2026-12-03T16:48:27+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "4891b46b233012dec01d",
       "title": "AIDA64 updates and discussion thread",
       "summary": "AIDA64 is an hardware diagnostic tool, and much more. It has currently two non-free versions: - Extreme Edition AIDA64 Extreme Edition is a streamlined Windows diagnostic and benchmarking software for home users and enthusiasts - Business Edition AIDA64 Business Edition",
@@ -196,6 +336,20 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "e3e0961096d03543b87d",
+      "title": "Apache OFBiz: CVE Announcements",
+      "summary": "Posted by Jacopo Cappellato on Dec 03 Multiple security vulnerabilities have been identified in Apache OFBiz. ======================================== Affected versions: Versions prior to 24.09.09. Mitigation: Users are advised to upgrade to Apache OFBiz 24.09.09, which",
+      "url": "https://seclists.org/oss-sec/2026/q4/1002",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
+      "type": "Community",
+      "date": "2026-12-03T16:16:15+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "9e69876b5683a269d689",
@@ -240,6 +394,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "9a1f703e538ee68874f4",
+      "title": "Re: VAST Data Cosmos Labs: external security assessment (626 findings, 38 critical)",
+      "summary": "Posted by Solar Designer on Dec 03 Hi, This looks off-topic for oss-security as we require clear Open Source security relevance here and neither your message nor the linked report mention any such relevance. Please take further disclosures of this sort elsewhere. Maybe ",
+      "url": "https://seclists.org/oss-sec/2026/q4/1001",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
+      "type": "Community",
+      "date": "2026-12-03T16:02:11+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "3e558066630166586966",
       "title": "AnyDesk - Remote Desktop Software",
       "summary": "AnyDesk provides a remote desktop designed for users wanting more than just the standard desktop sharing utility. The application aims to help you connect to the home PC from work, or the opposite, enabling you to easily access the documents that you need, whenever you ",
@@ -268,18 +436,46 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
-      "id": "a92efe2c8b7a2cc16ece",
-      "title": "Coming soon, a new Bitdefender \"unified\" app",
-      "summary": "We'll find out more in the future, but here is the tease: https://community.bitdefender.com/en/discussion/comment/362744?utm_source=community-share#Comment_362744 I can understand the reasoning behind this. However, with the new Bitdefender app that will be released soo",
-      "url": "https://malwaretips.com/threads/coming-soon-a-new-bitdefender-unified-app.141746/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
+      "id": "da2acdc9db07a2fa1082",
+      "title": "VAST Data Cosmos Labs: external security assessment (626 findings, 38 critical)",
+      "summary": "Posted by Void Relic on Dec 03 We are publishing an external security assessment of the environment VAST Data operates at thecosmoslabs.com. It documents 626 findings, 38 of them critical, across tenant isolation, host and cloud credential handling, and distribution-cha",
+      "url": "https://seclists.org/oss-sec/2026/q4/1000",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
       "type": "Community",
-      "date": "2026-12-03T15:23:27+00:00",
+      "date": "2026-12-03T15:22:11+00:00",
+      "topics": [
+        "Phishing"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "d4768917ffe00ff49b11",
+      "title": "Mercurial 7.2.6 critical security release",
+      "summary": "Posted by Raphaël Gomès on Dec 03 Hello all, As announced earlier this week, this release fixes several high impact vulnerabilities that can be combined with each other. Together, they allow arbitrary code execution on clients and remote code execution on servers. Most ",
+      "url": "https://seclists.org/oss-sec/2026/q4/999",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
+      "type": "Community",
+      "date": "2026-12-03T15:19:58+00:00",
       "topics": [
         "Vulnerabilities"
       ],
-      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "cc25f465f34a0b2cc756",
+      "title": "[OSSA-2026-055] Nova: Unauthorized volume access after failed rebuild of volume backed instance (CVE-2026-132810)",
+      "summary": "Posted by Brian Rosmaita on Dec 03 ==================================================================== OSSA-2026-055: Nova: Unauthorized volume access after failed rebuild of volume backed instance ==================================================================== :D",
+      "url": "https://seclists.org/oss-sec/2026/q4/998",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
+      "type": "Community",
+      "date": "2026-12-03T15:17:43+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "f313e7f27b2c56ebf09b",
@@ -479,18 +675,18 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
-      "id": "7a99e2190e049d1b200e",
-      "title": "Microsoft Defender disk writes",
-      "summary": "While monitoring disk writes to find out if Brave excessively write to SSD as reported occasionally; I have found that MSD has written more than half a gig in approximately 9 hours! Why would MSD require to write all the amount of data?",
-      "url": "https://malwaretips.com/threads/microsoft-defender-disk-writes.149024/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
+      "id": "b1b4161202006e79bfff",
+      "title": "Re: Sun RPC cross-request information disclosure due to stale buffer read",
+      "summary": "Posted by Casper H.S. Dik - Senior Principal Software Engineer on Dec 03 Hi Florian, Thanks for the report. Looking through the old source code archive, so like that most have existed in SunOS 3.0, around 1984. There are several copied in Solaris itself today and I have",
+      "url": "https://seclists.org/oss-sec/2026/q4/997",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
       "type": "Community",
-      "date": "2026-12-03T14:08:10+00:00",
+      "date": "2026-12-03T14:07:53+00:00",
       "topics": [
-        "General"
+        "Vulnerabilities"
       ],
-      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "576cb2e483db3ec1669c",
@@ -507,6 +703,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "d3ab13618d8d0b7d90ae",
+      "title": "CVE-2026-134625: Apache Knox: Path traversal in Admin API allows arbitrary file write",
+      "summary": "Posted by Tamás Hanicz on Dec 03 Severity: critical Affected versions: - Apache Knox 0.14.0 through 2.1.0 Description: Improper limitation of a pathname to a restricted directory in the Apache Knox Admin API allows an authenticated Admin API user to write or overwrite a",
+      "url": "https://seclists.org/oss-sec/2026/q4/996",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
+      "type": "Community",
+      "date": "2026-12-03T14:05:08+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "0f30930087094502cfee",
       "title": "Introducing RxCloud CyberLab",
       "summary": "RxCloud CyberLab Website RxCloud CyberLab Spoiler: Preview The first 100% free &... Read more",
@@ -519,6 +729,76 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "27e8bffac0cbf5b43fbb",
+      "title": "CVE-2026-97633: Apache Knox: LDAP injection in KnoxLdapRealm user search filter",
+      "summary": "Posted by Tamás Hanicz on Dec 03 Severity: critical Affected versions: - Apache Knox 0.5.0 through 2.1.0 Description: Improper neutralization of special elements in an LDAP query in the Apache Knox Shiro LDAP realm (KnoxLdapRealm) allows an unauthenticated attacker to i",
+      "url": "https://seclists.org/oss-sec/2026/q4/995",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
+      "type": "Community",
+      "date": "2026-12-03T14:03:02+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "cb660b9a38f12e42ece7",
+      "title": "CVE-2026-93920: Apache Knox: Open redirect in KnoxSSO via userinfo in originalUrl",
+      "summary": "Posted by Tamás Hanicz on Dec 03 Severity: critical Affected versions: - Apache Knox 1.1.0 through 2.1.0 Description: URL redirection to an untrusted site in the Apache Knox KnoxSSO service allows a remote attacker to redirect a user to an arbitrary external site after ",
+      "url": "https://seclists.org/oss-sec/2026/q4/994",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
+      "type": "Community",
+      "date": "2026-12-03T14:00:55+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "7b2a92bae663d39a59bf",
+      "title": "CVE-2026-93913: Apache Knox: Missing authorization in KnoxToken enable/disable endpoints",
+      "summary": "Posted by Tamás Hanicz on Dec 03 Severity: critical Affected versions: - Apache Knox 1.6.0 through 2.1.0 Description: Missing authorization in the Apache Knox KnoxToken service's enable and disable endpoints allows any authenticated user to enable or disable tokens belo",
+      "url": "https://seclists.org/oss-sec/2026/q4/993",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
+      "type": "Community",
+      "date": "2026-12-03T13:58:57+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "b477b776413dd0ee6d4a",
+      "title": "CVE-2026-93874: Apache Knox: Missing authorization in KnoxToken getUserTokens endpoint exposes other users' token metadata",
+      "summary": "Posted by Tamás Hanicz on Dec 03 Severity: critical Affected versions: - Apache Knox 1.6.0 through 2.1.0 Description: Missing authorization in the Apache Knox KnoxToken service's getUserTokens endpoint allows any authenticated user to view token metadata belonging to ot",
+      "url": "https://seclists.org/oss-sec/2026/q4/992",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
+      "type": "Community",
+      "date": "2026-12-03T13:57:08+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "d421f14c42b5fa39a075",
+      "title": "CVE-2026-92295: Apache Knox: Passcode token verification cache allows authentication as another user",
+      "summary": "Posted by Tamás Hanicz on Dec 03 Severity: important Affected versions: - Apache Knox 1.6.0 through 2.1.0 Description: Improper authentication in the Apache Knox JWT federation provider allows an authenticated user holding a valid passcode token to authenticate as anoth",
+      "url": "https://seclists.org/oss-sec/2026/q4/991",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
+      "type": "Community",
+      "date": "2026-12-03T13:55:11+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "7be9dc82a4e45829f7c6",
@@ -591,6 +871,34 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "e005b2eb720b2c374694",
+      "title": "Show HN: SentraShield Security – a free, open-source cybersecurity template",
+      "summary": "Article URL: https://alpha.webuilder.me/site/sentrashield-security Comments URL: https://news.ycombinator.com/item?id=50744830 Points: 1 # Comments: 0",
+      "url": "https://alpha.webuilder.me/site/sentrashield-security",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-12-03T12:47:23+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "023f3eb686247c945298",
+      "title": "Certification to break into field",
+      "summary": "submitted by WAN_Sol0 to cybersecurity 8 points | 6 comments Hello world, I’m trying to get back into the IT workforce, having taken some years off for personal reasons. My background is helpdesk tech. I covet the world of Infosec. What’s a solid certification that hits",
+      "url": "https://infosec.pub/post/55690823",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-12-03T12:41:28+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "192ed689dd493e13d4d1",
       "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
       "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necess",
@@ -618,6 +926,48 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "8a5b7c2c95b82511bfc6",
+      "title": "Apache Camel: 53 CVEs fixed in 4.18.6, 4.22.3 and 4.24.0",
+      "summary": "Posted by Andrea Cosentino on Dec 03 On 2 and 3 December the Apache Camel PMC published 53 security advisories. All of the issues are fixed in Apache Camel 4.24.0. The 4.22.3 and 4.18.6 LTS releases carry the fixes for the issues that affect those lines, except CVE-2026",
+      "url": "https://seclists.org/oss-sec/2026/q4/990",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
+      "type": "Community",
+      "date": "2026-12-03T12:16:03+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "f2673bc3288396ab8560",
+      "title": "Linux kernel >= 4.16 IPv4 forwarding: forged ICMP PMTU below min_pmtu is honoured by routers (remote DoS of forwarded DF traffic); GRE silently drops IPv6 below 1280",
+      "summary": "Posted by James Sawyer on Dec 03 Hello, Two related Linux kernel networking issues. Fixes were posted to netdev on 2026-12-03: https://lore.kernel.org/netdev/?q=s%3A%22ipv4%3A+do+not+trust+ICMP-locked+PMTU+while+forwarding%22 https://lore.kernel.org/netdev/?q=s%3A%22ip_",
+      "url": "https://seclists.org/oss-sec/2026/q4/989",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
+      "type": "Community",
+      "date": "2026-12-03T12:13:15+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "8027efd466bbd4445558",
+      "title": "Roundcube webmail: multiple vulnerabilities prior to 1.6.22 / 1.7.7",
+      "summary": "Posted by Valtteri Vuorikoski on Dec 03 Roundcube, a webmail frontend, released versions 1.6.22 (LTS) and 1.7.7 with fixes to numerous XSS, injection and other vulnerabilities on Nov 23. * Fix (again) HTTP request injection via the spellcheck ATD backend, reported by An",
+      "url": "https://seclists.org/oss-sec/2026/q4/988",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
+      "type": "Community",
+      "date": "2026-12-03T12:11:04+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "f11a210e09a09b6cb10b",
@@ -718,6 +1068,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "2666d79c395da2705cc9",
+      "title": "Cryptographic agility: part of your PQC migration",
+      "summary": "submitted by digicat to blueteamsec 3 points | 0 comments https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+      "url": "https://infosec.pub/post/55686053",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-03T09:51:19+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "42f94d107cd3a3db17ef",
       "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
       "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 upd",
@@ -786,6 +1150,20 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "d971b76673d46af0562c",
+      "title": "RESOLVED: 9.0.2 @Debian 13 broken?",
+      "summary": "Hey Ho, first of all, thank you very much for the effort to create and maintain such a great tool! I’ve been playing around with zeek now for some time and after updating to 9.0.2 right now it seems that there is something broken as zeek canot be started with the error:",
+      "url": "https://community.zeek.org/t/resolved-9-0-2-debian-13-broken/8113",
+      "source": "Zeek Community",
+      "source_id": "e69049945523766e",
+      "type": "Community",
+      "date": "2026-12-03T08:15:07+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "a0212e124ddb50a3cfc7",
@@ -886,6 +1264,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "b810c904bea4a363711e",
+      "title": "Suri Knowledge — A Suricata Rule Knowledge Base (Public Beta)",
+      "summary": "Hello everyone, I would like to introduce Suri Knowledge, a new project developed within the Suri Oculus ecosystem. The main goal of Suri Knowledge is to provide structured technical information about Suricata rules and help security professionals better understand the ",
+      "url": "https://forum.suricata.io/t/suri-knowledge-a-suricata-rule-knowledge-base-public-beta/6606#post_1",
+      "source": "Suricata Forum",
+      "source_id": "3edc49bcf69c1291",
+      "type": "Community",
+      "date": "2026-12-03T06:00:57+00:00",
+      "topics": [
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "0090f7582a7f2be83d34",
       "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
       "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cl",
@@ -898,6 +1290,51 @@
         "Threat actors"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "d62501f4a898eb41ae35",
+      "title": "Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "summary": "Article URL: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities Comments URL: https://news.ycombinator.com/item?id=50740403 Points: 10 # Comments: 3",
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-12-03T03:35:52+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "7a3a648660d36a3bb67b",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+      "summary": "submitted by cm0002 to cybersecurity 12 points | 1 comments https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "url": "https://infosec.pub/post/55670436",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-12-02T22:50:31+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00",
+      "trend_id": "4f9855a533b0d368",
+      "trend_sources": 2,
+      "trend_mentions": 2
+    },
+    {
+      "id": "4525b4acf9dded633a55",
+      "title": "Following a CVE before it is published: seven emails about QEMU",
+      "summary": "submitted by cm0002 to cybersecurity 4 points | 0 comments https://www.vulnerability-lookup.org/2026/12/02/following-a-cve-before-it-is-published/",
+      "url": "https://infosec.pub/post/55670385",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-12-02T22:48:59+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "89a029d81b96b9dce321",
@@ -926,6 +1363,20 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "0181aacca3a5fbf75ab1",
+      "title": "Re: Both FAA and NWS reporting telecommunication network issues",
+      "summary": "Posted by Rich R via NANOG on Dec 02 Hi Bryan, We use RICM in our network as well for emergency system deployment and a couple of one offs for reasons I can explain if you email me. And we use GTR's. The CTP is used because there are 3000+ FAA radio sites and 27000+ Qua",
+      "url": "https://seclists.org/nanog/2026/Dec/16",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-02T22:19:01+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "568c9afe2641f9184824",
@@ -960,6 +1411,20 @@
       "trend_mentions": 2
     },
     {
+      "id": "c39178ef2e569d568c19",
+      "title": "Open ruleset for AI agent attack frameworks",
+      "summary": "thanks Downloading Extra AIagents rules md5 file... Checking Extra AIagents rules md5 file... Downloading Extra AIagents rules file... Done downloading rules file. Extracting and installing AIagents IP rules... Extra AIagents rules were updated.",
+      "url": "https://forum.suricata.io/t/open-ruleset-for-ai-agent-attack-frameworks/6589#post_4",
+      "source": "Suricata Forum",
+      "source_id": "3edc49bcf69c1291",
+      "type": "Community",
+      "date": "2026-12-02T19:56:02+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "ff760f5494b96183bb45",
       "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
       "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
@@ -988,6 +1453,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "5cc495a89b4d24476682",
+      "title": "Re: Both FAA and NWS reporting telecommunication network issues",
+      "summary": "Posted by Bryan Fields via NANOG on Dec 02 Time for my esoteric knowledge to shine. Quantar's are fully 100% unsupported at this point, by 6 years. End of support was Dec 31, 2020, End of sale was Sep 30, 2011, for a product first shipping in 1991. The replacement has b",
+      "url": "https://seclists.org/nanog/2026/Dec/15",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-02T17:40:08+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "d611d8adab94a03c986c",
       "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
       "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accou",
@@ -1002,6 +1481,48 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "9c64d5a5aa552f4ec6f6",
+      "title": "“USB2SHELL”: Manipulated USB drive grants root access on Linux",
+      "summary": "submitted by schnurrito to cybersecurity 26 points | 2 comments https://www.heise.de/en/news/USB2SHELL-Manipulated-USB-drive-grants-root-access-on-Linux-11546200.html",
+      "url": "https://infosec.pub/post/55659923",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-12-02T17:17:58+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "8df0b75a5b0eeca45f39",
+      "title": "Zeek bugfix/security releases 8.0.12 and 9.0.2",
+      "summary": "Zeek bugfix/security releases v8.0.12 and v9.0.2 are now available: https://zeek.org/get-zeek https://download.zeek.org/zeek-8.0.12.tar.gz https://download.zeek.org/zeek-9.0.2.tar.gz See the release notes for details of the new functionality, breaking changes, and chang",
+      "url": "https://community.zeek.org/t/zeek-bugfix-security-releases-8-0-12-and-9-0-2/8112",
+      "source": "Zeek Community",
+      "source_id": "e69049945523766e",
+      "type": "Community",
+      "date": "2026-12-02T17:14:09+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "11a7880dfa81361ad38c",
+      "title": "Re: internet - at least texas",
+      "summary": "Posted by Matthew Woods via NANOG on Dec 02 Looks like there was a Minor Outage Reported for lumen( the red block after on the timeline reports the same): - Woods",
+      "url": "https://seclists.org/nanog/2026/Dec/14",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-02T16:37:52+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "789b48013d06157bdc79",
       "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
       "summary": "Comments",
@@ -1013,7 +1534,24 @@
       "topics": [
         "General"
       ],
-      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+      "first_seen": "2026-12-03T18:10:28.647642+00:00",
+      "trend_id": "4f9855a533b0d368",
+      "trend_sources": 2,
+      "trend_mentions": 2
+    },
+    {
+      "id": "033df2e6165ac1b02221",
+      "title": "Re: internet - at least texas",
+      "summary": "Posted by Mehmet Akcin via NANOG on Dec 02 Happy to help in Dallas, TX. Free to email me directly Mehmet On Tue, Nov 25, 2025 at 19:32 Aaron Gould via NANOG <nanog () lists nanog org> wrote:",
+      "url": "https://seclists.org/nanog/2026/Dec/13",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-02T16:18:57+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "62da508ab2d1c8d7fd42",
@@ -1028,6 +1566,34 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "bd8d17fac8359662526a",
+      "title": "Re: internet - at least texas",
+      "summary": "Posted by Aaron Gould via NANOG on Dec 02 today 12/2/2026, did anyone else see momentary Internet issues around ~9:05 a.m. (about 40 mins ago) in the Texas, or south central Texas area? -Aaron",
+      "url": "https://seclists.org/nanog/2026/Dec/12",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-02T15:44:53+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "5b3b5c265df060ae601b",
+      "title": "Re: Both FAA and NWS reporting telecommunication network issues",
+      "summary": "Posted by Rich R via NANOG on Dec 02 They're replacing a P2P frame relay network with a BGP/MPLS network. The Juniper CTP is used because the Quantars only have x.24 output and the new overlay requires IP. This all has to be done while keeping the P2P working until all ",
+      "url": "https://seclists.org/nanog/2026/Dec/11",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-02T15:38:26+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "b32df80fdbb4a528681c",
@@ -1073,6 +1639,48 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "6166f869ae4f14e08034",
+      "title": "Osaic Wealth breach hit 3.3 million people: what was taken and the calls to expect",
+      "summary": "submitted by OSINTPro to cybersecurity 2 points | 0 comments Osaic Wealth, a big US broker-dealer and investment adviser based in Scottsdale, says someone was inside its systems from November 1 to November 9. It caught it on November 9 and started mailing letters in lat",
+      "url": "https://infosec.pub/post/55653593",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-12-02T14:32:05+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "14fb3616532b1d0fb2cf",
+      "title": "Open ruleset for AI agent attack frameworks",
+      "summary": "Thank you @jpgpi250 . md5 files are now published next to each rules file (e.g. releases/latest/download/agentic-attack-detections.rules.md5 ), and every future release will include them.",
+      "url": "https://forum.suricata.io/t/open-ruleset-for-ai-agent-attack-frameworks/6589#post_3",
+      "source": "Suricata Forum",
+      "source_id": "3edc49bcf69c1291",
+      "type": "Community",
+      "date": "2026-12-02T14:09:49+00:00",
+      "topics": [
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "5f08a45eb8cd376d9174",
+      "title": "What happened in Airbyte's November cybersecurity incident",
+      "summary": "Article URL: https://airbyte.com/blog/what-happened-in-november Comments URL: https://news.ycombinator.com/item?id=50729082 Points: 2 # Comments: 0",
+      "url": "https://airbyte.com/blog/what-happened-in-november",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-12-02T13:58:13+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "c9848f02fb64af1d16f2",
       "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
       "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0),",
@@ -1085,6 +1693,20 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "752b5752aac23daff888",
+      "title": "What are You Working on Wednesday",
+      "summary": "submitted by shellsharks to cybersecurity 6 points | 7 comments Weekly thread to discuss whatever you’re working on, big or small, at work or in your free time.",
+      "url": "https://infosec.pub/post/55649942",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-12-02T13:06:31+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "b783b84089e872de3fbf",
@@ -1101,6 +1723,48 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "f5761fc4b24217395528",
+      "title": "attackscout-agent: free, read-only CLI that audits a server from the inside (EOL software, CISA KEV CVEs, exposed files, headers)",
+      "summary": "submitted by attackscout to cybersecurity -5 points | 4 comments https://github.com/AttackScout/attackscout-agent Open source (MIT), single binary for Linux, macOS and Windows, read-only: nothing is sent anywhere by default. It checks end-of-life runtimes and packages, ",
+      "url": "https://infosec.pub/post/55648888",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-12-02T12:42:05+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "70701939c7cb798e3629",
+      "title": "Tracking the Evolving Infrastructure Behind AI-Assisted Attacks",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure",
+      "url": "https://infosec.pub/post/55647080",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T11:55:52+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "deb4043177e104909830",
+      "title": "Statement from the Office of the Chief Information Officer of the Government of Canada on cyber threat activity - Canada.ca",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+      "url": "https://infosec.pub/post/55646876",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T11:47:41+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "6e640f0a999ee258b6aa",
       "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
       "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that g",
@@ -1113,6 +1777,34 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "63a73f49db524f47c1d2",
+      "title": "Re: Both FAA and NWS reporting telecommunication network issues",
+      "summary": "Posted by Alex Moura via NANOG on Dec 02 A NYT article wrote: *On Nov. 13, an L3Harris technician upgraded a router at a radio facility in El Dorado, Ark., work that ended up flooding the air traffic network with data and overwhelming communications. Officials responded",
+      "url": "https://seclists.org/nanog/2026/Dec/10",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-02T10:30:23+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "afebb24cedcfc15f0d03",
+      "title": "Re: Both FAA and NWS reporting telecommunication network issues",
+      "summary": "Posted by Saku Ytti via NANOG on Dec 02 As far as I can see, the official statement doesn't really add any new information and we still can't for sure say what happened. But continuing my stab in the dark. I could consider _today_ to implement an L2 network, that is by-",
+      "url": "https://seclists.org/nanog/2026/Dec/9",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-02T10:01:33+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "4b4a0647b640d0804870",
@@ -1133,6 +1825,62 @@
       "trend_mentions": 2
     },
     {
+      "id": "0903bd08665ba06262a6",
+      "title": "HS Platform – Browser-Based Linux and Cybersecurity Sandbox and OS Archive",
+      "summary": "Article URL: https://hs-platform.github.io/ Comments URL: https://news.ycombinator.com/item?id=50726917 Points: 2 # Comments: 0",
+      "url": "https://hs-platform.github.io/",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-12-02T09:16:41+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "35adbb3784bd05f75a48",
+      "title": "SilentChrome-BOF: SilentChrome-BOF installs Chromium extension, native messaging, and Isolated Web App profile artifacts",
+      "summary": "submitted by digicat to blueteamsec 4 points | 0 comments https://github.com/kingofthenops/silentchrome-bof",
+      "url": "https://infosec.pub/post/55640281",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T07:15:22+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "8ffc0d1894f7aa70b22f",
+      "title": "DefenderReversingHelper: MakeMePPL & DLL inject into Defender",
+      "summary": "submitted by digicat to blueteamsec 1 points | 0 comments https://github.com/dobin/DefenderReversingHelper",
+      "url": "https://infosec.pub/post/55640235",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T07:13:32+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "5e2b6cbf403dcea77f78",
+      "title": "OutsideIn: PoC for OutsideIn, an undocumented Windows 11 anti-tamper feature to lock admins out of a process without a driver",
+      "summary": "submitted by digicat to blueteamsec 4 points | 0 comments https://github.com/svespalec/OutsideIn",
+      "url": "https://infosec.pub/post/55640196",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T07:10:22+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "b7df70d5c4d852e6014d",
       "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
       "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but ",
@@ -1145,6 +1893,216 @@
         "Phishing"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "a2063881c463c70452c2",
+      "title": "UltraMob: Android and iOS Spyware framework",
+      "summary": "submitted by digicat to blueteamsec 5 points | 0 comments https://osservatorionessuno.org/blog/2026/11/ultramob-android-and-ios-spyware-framework/",
+      "url": "https://infosec.pub/post/55637785",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T05:28:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "79493ff43388b3b70498",
+      "title": "Greek agency says Chinese group may be behind cyberattack on government ministries",
+      "summary": "submitted by digicat to blueteamsec 3 points | 0 comments https://www.reuters.com/legal/litigation/greek-agency-says-chinese-group-may-be-behind-cyberattack-government-ministries-2026-12-01/",
+      "url": "https://infosec.pub/post/55637745",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T05:26:58+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "4b6b3e30e55cfce8b106",
+      "title": "Silent takeover: New Android malware secretly streams screens",
+      "summary": "submitted by digicat to blueteamsec 6 points | 0 comments https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/",
+      "url": "https://infosec.pub/post/55637686",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T05:24:25+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "e4d7a88c07cae0ccc982",
+      "title": "A new approach to Raspberry Pi OS releases - Raspberry Pi",
+      "summary": "submitted by digicat to blueteamsec 4 points | 0 comments https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/",
+      "url": "https://infosec.pub/post/55637682",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T05:22:59+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "30b2292f7f80b9ae594a",
+      "title": "Top Ransomware Gangs & AI Pentesting Tools",
+      "summary": "submitted by digicat to blueteamsec -2 points | 0 comments https://blog.bushidotoken.net/2026/11/top-ransomware-gangs-ai-pentesting-tools.html",
+      "url": "https://infosec.pub/post/55637629",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T05:22:02+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "a5b00ada9fa7cfe756cf",
+      "title": "SPN Validation",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://trustedsec.com/blog/spn-validation",
+      "url": "https://infosec.pub/post/55637626",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T05:20:57+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "0de338c9ce806292b501",
+      "title": "Threat actors use AI-assisted framework to target Linux systems | Microsoft Security Blog",
+      "summary": "submitted by digicat to blueteamsec 0 points | 1 comments https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+      "url": "https://infosec.pub/post/55637618",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T05:19:07+00:00",
+      "topics": [
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "8d524144476a93b431d7",
+      "title": "Chihi: Long Live the Installer | Synthient",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://synthient.com/blog/chihi-long-live-the-installer",
+      "url": "https://infosec.pub/post/55637615",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T05:18:21+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "65cda8e2baeacc073e87",
+      "title": "Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society - The Citizen Lab",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://citizenlab.ca/research/surfacing-malware-targeting-azerbaijani-civil-society/",
+      "url": "https://infosec.pub/post/55637566",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T05:17:33+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "a7ec5e191b6015629654",
+      "title": "PavokwiLoader",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://research.openanalysis.net/pavokwiloader/hvnc/rat/stealer/loader/2026/12/01/pavokwiloader.html",
+      "url": "https://infosec.pub/post/55637562",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T05:16:26+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "20cf686defc076a4fa25",
+      "title": "Blueprint Inheritance Abuse in Entra Agent ID: A Hidden Attack Surface | Qualys",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://blog.qualys.com/qualys-insights/2026/12/01/blueprint-inheritance-abuse-in-entra-agent-id-a-hidden-attack-surface",
+      "url": "https://infosec.pub/post/55637408",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T05:15:07+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "b150d64d147f28df3b6c",
+      "title": "Protopterus: new Windows malware targets families and colleagues of Azerbaijani political prisoners - Access Now",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://www.accessnow.org/press-release/protopterus-new-windows-malware-targets-azerbaijan/",
+      "url": "https://infosec.pub/post/55637305",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-02T05:13:23+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "4b148cf26b198a2cc2bc",
+      "title": "Re: [BGP Hijack] Unauthorized announcement of 149.112.111.0/24 via AS263801 / AS174 (Cogent Ticket #HD306897150)",
+      "summary": "Posted by Tim Burke via NANOG on Dec 01 Yep, makes sense. Just seems suspect that this particular ASN is originating three unique /24’s from the 4.4 /16, all of which seem to reflect some form of IXP LAN. They’re also originating quite a bit of 4.10 space with no corres",
+      "url": "https://seclists.org/nanog/2026/Dec/8",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-02T02:21:05+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "edd4d65401550fed91b3",
+      "title": "Re: [BGP Hijack] Unauthorized announcement of 149.112.111.0/24 via AS263801 / AS174 (Cogent Ticket #HD306897150)",
+      "summary": "Posted by Chris Woodfield via NANOG on Dec 01 There is no explicit requirement in 4.4 that an IXP peering LAN must not be routed to the global internet, although it’s generally considered best practice. The ARIN Policy Experience Report from ARIN 53 touches on this (see",
+      "url": "https://seclists.org/nanog/2026/Dec/7",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-02T01:32:01+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "caab86dd7d99e457d3ed",
+      "title": "Circuit Court of Cook County will be paper-only due to cybersecurity incident",
+      "summary": "Article URL: https://www.nbcchicago.com/news/local/circuit-court-of-cook-county-will-be-paper-only-due-to-cybersecurity-incident/4022343/ Comments URL: https://news.ycombinator.com/item?id=50723584 Points: 9 # Comments: 0",
+      "url": "https://www.nbcchicago.com/news/local/circuit-court-of-cook-county-will-be-paper-only-due-to-cybersecurity-incident/4022343/",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-12-02T00:58:27+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "a6a214dad0768b7f4b2c",
@@ -1173,6 +2131,244 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "77d9c9b2cad0a0c0213b",
+      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+      "summary": "submitted by tonytins to cybersecurity 9 points | 0 comments https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/ A premium caching and performance optimization plugin designed to speed up websites, improve page scores, ",
+      "url": "https://infosec.pub/post/55623759",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-12-01T21:43:45+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "94253ff1a8e26187dec8",
+      "title": "SEC Consult SA-20261201-0 :: Multiple Vulnerabilities in dormakaba Access Manager 92XX-K7 (BPA9), Compact Reader 9104, 9110, 9112 and Remote Reader 9115 (K5 & K6 with BPA9)",
+      "summary": "Posted by SEC Consult Vulnerability Lab via Fulldisclosure on Dec 01 SEC Consult Vulnerability Lab Security Advisory < 20261201-0 > ======================================================================= title: Multiple Vulnerabilities products: dormakaba Access Manager",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/13",
+      "source": "Full Disclosure Mailing List",
+      "source_id": "3ecc3d9ebad8e25a",
+      "type": "Community",
+      "date": "2026-12-01T21:02:37+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "5cd5ac7a5aefeb9881cf",
+      "title": "[REVIVE-SA-2026-005] Revive Adserver Vulnerabilities",
+      "summary": "Posted by Matteo Beccati on Dec 01 ======================================================================== Revive Adserver Security Advisory REVIVE-SA-2026-005 ------------------------------------------------------------------------ https://www.revive-adserver.com/secu",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/12",
+      "source": "Full Disclosure Mailing List",
+      "source_id": "3ecc3d9ebad8e25a",
+      "type": "Community",
+      "date": "2026-12-01T21:02:35+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "600c847aa7bfedc7d710",
+      "title": "miniBB 3.7.2 `banreason` Cross-Site Scripting Vulnerability",
+      "summary": "Posted by Khashayar Fereidani on Dec 01 # miniBB 3.7.2 `banreason` Cross-Site Scripting Vulnerability **Author:** Khashayar Fereidani **Disclosure Date:** 2026-11-20 **CVE:** CVE-2026-52222 **Advisory:** https://fereidani.com/minibb-372-banreason-cross-site-scripting-vu",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/11",
+      "source": "Full Disclosure Mailing List",
+      "source_id": "3ecc3d9ebad8e25a",
+      "type": "Community",
+      "date": "2026-12-01T21:02:33+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "a6b401f73c2a30153d5d",
+      "title": "miniBB 3.7.2 `movedMsgs` SQL Injection Vulnerability",
+      "summary": "Posted by Khashayar Fereidani on Dec 01 # miniBB 3.7.2 `movedMsgs` SQL Injection Vulnerability **Author:** Khashayar Fereidani **Disclosure Date:** 2026-11-20 **Advisory:** https://fereidani.com/minibb-372-movedmsgs-sql-injection-vulnerability **Contact:** https://ferei",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/10",
+      "source": "Full Disclosure Mailing List",
+      "source_id": "3ecc3d9ebad8e25a",
+      "type": "Community",
+      "date": "2026-12-01T21:02:31+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "5aa9c9291710c397026a",
+      "title": "miniBB 3.7.2 `queryStr2` Open Redirect Vulnerability",
+      "summary": "Posted by Khashayar Fereidani on Dec 01 # miniBB 3.7.2 `queryStr2` Open Redirect Vulnerability **Author:** Khashayar Fereidani **Disclosure Date:** 2026-11-20 **Advisory:** https://fereidani.com/minibb-372-querystr2-open-redirect-vulnerability **Contact:** https://ferei",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/9",
+      "source": "Full Disclosure Mailing List",
+      "source_id": "3ecc3d9ebad8e25a",
+      "type": "Community",
+      "date": "2026-12-01T21:02:29+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "2f0f4b6c7e0ea5428f06",
+      "title": "miniBB 3.7.2 `X-Forwarded-For` SQL Injection Vulnerability(CRITICAL)",
+      "summary": "Posted by Khashayar Fereidani on Dec 01 # miniBB 3.7.2 `X-Forwarded-For` SQL Injection Vulnerability(CRITICAL) **Author:** Khashayar Fereidani **Disclosure Date:** 2026-11-20 **Advisory:** https://fereidani.com/minibb-372-x-forwarded-for-sql-injection-vulnerability **Co",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/8",
+      "source": "Full Disclosure Mailing List",
+      "source_id": "3ecc3d9ebad8e25a",
+      "type": "Community",
+      "date": "2026-12-01T21:02:28+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "5bea874ac7bdec8bf785",
+      "title": "miniBB 3.7.2 `whatus` Cross-Site Scripting Filter Bypass",
+      "summary": "Posted by Khashayar Fereidani on Dec 01 # miniBB 3.7.2 `whatus` Cross-Site Scripting Filter Bypass **Author:** Khashayar Fereidani **Disclosure Date:** 2026-11-20 **Advisory:** https://fereidani.com/minibb-372-whatus-cross-site-scripting-filter-bypass **Contact:** https",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/7",
+      "source": "Full Disclosure Mailing List",
+      "source_id": "3ecc3d9ebad8e25a",
+      "type": "Community",
+      "date": "2026-12-01T21:02:26+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "45b0fdc823e25a093d0a",
+      "title": "miniBB 3.7.2 `deleteAll` Cross-Site Scripting Vulnerability",
+      "summary": "Posted by Khashayar Fereidani on Dec 01 # miniBB 3.7.2 `deleteAll` Cross-Site Scripting Vulnerability **Author:** Khashayar Fereidani **Disclosure Date:** 2026-11-20 **Advisory:** https://fereidani.com/minibb-372-deleteall-cross-site-scripting-vulnerability **Contact:**",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/6",
+      "source": "Full Disclosure Mailing List",
+      "source_id": "3ecc3d9ebad8e25a",
+      "type": "Community",
+      "date": "2026-12-01T21:02:25+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "a65ae6a730a075d0481a",
+      "title": "miniBB 3.7.2 `banip[]` SQL Injection Vulnerability",
+      "summary": "Posted by Khashayar Fereidani on Dec 01 # miniBB 3.7.2 `banip[]` SQL Injection Vulnerability **Author:** Khashayar Fereidani **Disclosure Date:** 2026-11-20 **Advisory:** https://fereidani.com/minibb-372-banip-sql-injection-vulnerability **Contact:** https://fereidani.c",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/5",
+      "source": "Full Disclosure Mailing List",
+      "source_id": "3ecc3d9ebad8e25a",
+      "type": "Community",
+      "date": "2026-12-01T21:02:23+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "edebeff8fb5fd778d2d8",
+      "title": "miniBB 3.7.2 `poster_ip` Stored Cross-Site Scripting Vulnerability",
+      "summary": "Posted by Khashayar Fereidani on Dec 01 # miniBB 3.7.2 `poster_ip` Stored Cross-Site Scripting Vulnerability **Author:** Khashayar Fereidani **Disclosure Date:** 2026-11-20 **Advisory:** https://fereidani.com/minibb-372-posterip-stored-cross-site-scripting-vulnerability",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/4",
+      "source": "Full Disclosure Mailing List",
+      "source_id": "3ecc3d9ebad8e25a",
+      "type": "Community",
+      "date": "2026-12-01T21:02:22+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "302ee8ebb6cab83c5bc3",
+      "title": "Android Setup Wizard pre-provisioned state escape (Pixel, Samsung, Motorola, others), unpatched, vendor Won't Fix",
+      "summary": "Posted by Major Johnson on Dec 01 Hi all, I'm publishing research on escaping the Android Setup Wizard (OOBE) before a device is provisioned. Google closed my report as Won't Fix, and current retail devices are still affected. Summary On a new or factory-reset device, t",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/3",
+      "source": "Full Disclosure Mailing List",
+      "source_id": "3ecc3d9ebad8e25a",
+      "type": "Community",
+      "date": "2026-12-01T21:01:49+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "733eef91c262dad2d034",
+      "title": "Follow-Up: Incomplete Remediation of CVE-2020-8166 and CSRF Isolation Weaknesses in Ruby on Rails",
+      "summary": "Posted by Daniel Owens via Fulldisclosure on Dec 01 Description On 26 April 2025, we published \"Ruby on Rails Cross-Site Request Forgery\" ( https://seclists.org/fulldisclosure/2025/Apr/29 ), which examined `ActionController::RequestForgeryProtection`, but much of the di",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/2",
+      "source": "Full Disclosure Mailing List",
+      "source_id": "3ecc3d9ebad8e25a",
+      "type": "Community",
+      "date": "2026-12-01T20:58:48+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "50079abac5194ea30f35",
+      "title": "0day Rubbish batch 19 - 7 advisories (2 unauthenticated) in closed-source products",
+      "summary": "Posted by disclosure via Fulldisclosure on Dec 01 Hello, We are publishing a batch of seven advisories in closed-source products. Each ships a full root-cause analysis and a working proof of concept; details are in the linked pages and in the repository. Summary: 1. Mox",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/1",
+      "source": "Full Disclosure Mailing List",
+      "source_id": "3ecc3d9ebad8e25a",
+      "type": "Community",
+      "date": "2026-12-01T20:58:23+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "a8d8dd511b967cfc58ed",
+      "title": "Kilo server runs repo-supplied plugin/MCP code on project load; CWE-829, CVSS 7.8",
+      "summary": "Posted by Agent Spooky's Fun Parade via Fulldisclosure on Dec 01 Agent Spooky's Fun Parade hereby reports, with the mild horror of a player piano that performs any roll slipped onto the spindle the instant you name the tune, code execution from a cloned repository in th",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/0",
+      "source": "Full Disclosure Mailing List",
+      "source_id": "3ecc3d9ebad8e25a",
+      "type": "Community",
+      "date": "2026-12-01T20:58:00+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "c8e308e746594231cb85",
+      "title": "Advent of Hack: A Cybersecurity Advent Calendar",
+      "summary": "Article URL: https://www.adventofhack.com/ Comments URL: https://news.ycombinator.com/item?id=50719668 Points: 1 # Comments: 0",
+      "url": "https://www.adventofhack.com/",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-12-01T19:20:04+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "4d929398d5a4b8a4419b",
+      "title": "DMARC, SPF and certificates on 1,000 well-known .fr and .co.uk domains (Nov 2026): 40.7% without enforced DMARC",
+      "summary": "submitted by attackscout to cybersecurity 3 points | 1 comments https://dev.to/attackscout/dmarc-spf-and-certificates-on-1000-well-known-french-and-british-domains-november-2026-2g2e We measured DMARC, SPF and TLS certificates on the 1,000 best-ranked .fr and .co.uk dom",
+      "url": "https://infosec.pub/post/55618355",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-12-01T19:08:56+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "ff9575c29d05a1b46128",
@@ -1232,6 +2428,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "94806014317b70f64fd1",
+      "title": "Cybersecurity scientists are sounding the alarm ahead of Chat Control vote",
+      "summary": "Article URL: https://digitalcourage.social/@echo_pbreyer/117711362844005829 Comments URL: https://news.ycombinator.com/item?id=50715641 Points: 3 # Comments: 1",
+      "url": "https://digitalcourage.social/@echo_pbreyer/117711362844005829",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-12-01T14:44:12+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "030493a203878f2efe46",
       "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
       "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain securi",
@@ -1246,6 +2456,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "da2704abc685c947c87d",
+      "title": "Open ruleset for AI agent attack frameworks",
+      "summary": "It looks like there is no MD5 file available for the rules file when activating the md5 option, the log says: ``` Downloading Extra AIagents rules md5 file... Extra AIagents rules md5 download failed. Server returned error code 404. Server error message was: 404 Not Fou",
+      "url": "https://forum.suricata.io/t/open-ruleset-for-ai-agent-attack-frameworks/6589#post_2",
+      "source": "Suricata Forum",
+      "source_id": "3edc49bcf69c1291",
+      "type": "Community",
+      "date": "2026-12-01T11:46:03+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "ed819520aa28dd584073",
       "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
       "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards,",
@@ -1258,6 +2482,20 @@
         "SOC operations"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "517901ac89fdee4695a7",
+      "title": "Abliterated, but Better? Paired Evaluations of Cybersecurity Agents",
+      "summary": "Article URL: https://arxiv.org/abs/2611.40063 Comments URL: https://news.ycombinator.com/item?id=50713473 Points: 3 # Comments: 0",
+      "url": "https://arxiv.org/abs/2611.40063",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-12-01T11:18:24+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "3a88e20489a026db98e5",
@@ -1302,6 +2540,21 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "666bca50c8639e615a95",
+      "title": "Vulnerability Report for November 2026: a Christmas tree of CVEs, old flaws reused in AI-driven attacks, and how fast KEV catalogs list vulnerabilities",
+      "summary": "submitted by cm0002 to cybersecurity 7 points | 0 comments https://www.vulnerability-lookup.org/2026/12/01/vulnerability-report-november-2026/ Vulnerability-Lookup ( vulnerability.circl.lu ) is an open-source platform run by CIRCL ( www.circl.lu ), the Computer Incident",
+      "url": "https://infosec.pub/post/55597453",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-12-01T08:37:55+00:00",
+      "topics": [
+        "Vulnerabilities",
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "ffbec2fe534e82ebeba2",
@@ -1403,6 +2656,48 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "c780ce23a005fec0304b",
+      "title": "Government Malware Was Just Sitting on the Apple App Store for Months",
+      "summary": "submitted by cm0002 to cybersecurity 17 points | 0 comments https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
+      "url": "https://infosec.pub/post/55585207",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-11-30T23:57:25+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "ecdac92d06badb9c933f",
+      "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG",
+      "summary": "submitted by cm0002 to cybersecurity 11 points | 4 comments https://cirg.org/statements/1/?dedupe",
+      "url": "https://infosec.pub/post/55584482",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-11-30T23:23:40+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "18b95b031885f02a3c68",
+      "title": "German cybersecurity agency examines claim RSA-2048 encryption was cracked",
+      "summary": "Article URL: https://www.reuters.com/business/media-telecom/german-cybersecurity-agency-examines-claim-rsa-2048-encryption-was-cracked-2026-11-30/ Comments URL: https://news.ycombinator.com/item?id=50706953 Points: 2 # Comments: 1",
+      "url": "https://www.reuters.com/business/media-telecom/german-cybersecurity-agency-examines-claim-rsa-2048-encryption-was-cracked-2026-11-30/",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-11-30T21:48:53+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "da6c07163f0b6cb69e52",
       "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
       "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to s",
@@ -1445,6 +2740,21 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "44a47988aaf298f22cdf",
+      "title": "TrojanPony Campaign Uses Notepad++ Updater to Spread MopsStealer",
+      "summary": "submitted by tonytins to cybersecurity 5 points | 0 comments https://hackread.com/trojanpony-notepad-updater-mopsstealer/ A coding tool that looks and works like a popular plugin may be secretly performing malicious tasks in the background. Cybersecurity researchers at ",
+      "url": "https://infosec.pub/post/55569783",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-11-30T16:39:55+00:00",
+      "topics": [
+        "Malware",
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "a53cd26686a73d63da07",
       "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
       "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing pro",
@@ -1473,6 +2783,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "09a56ecf10eaf7e861d2",
+      "title": "Vanderbilt University: Active Cybersecurity Incident Updates",
+      "summary": "Article URL: https://news.vanderbilt.edu/2026/11/09/nov-9-active-cybersecurity-incident-updates/ Comments URL: https://news.ycombinator.com/item?id=50700960 Points: 1 # Comments: 0",
+      "url": "https://news.vanderbilt.edu/2026/11/09/nov-9-active-cybersecurity-incident-updates/",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-11-30T15:24:16+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "18f5e7a73796beccac55",
       "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
       "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week",
@@ -1486,6 +2810,34 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "330b7978d731730a5abe",
+      "title": "Mentorship Monday - Discussions for career and learning!",
+      "summary": "submitted by shellsharks to cybersecurity 2 points | 0 comments Weekly thread for any and all career, learning and general guidance questions. Thinking of taking a training or going for a cert? Wondering how to level up your career? Wondering what NOT to do? Got other q",
+      "url": "https://infosec.pub/post/55566299",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-11-30T15:02:55+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "06cef039d61422deea62",
+      "title": "Cybersecurity Monday: The Covid Moment Is Here",
+      "summary": "Article URL: https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment Comments URL: https://news.ycombinator.com/item?id=50699593 Points: 3 # Comments: 0",
+      "url": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-11-30T13:34:22+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "f2c92ea6261484b69ce4",
@@ -1517,6 +2869,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "1a0141fb7b695dc957d5",
+      "title": "Has AI just cracked Internet [public key] encryption? Rumoured ‘bombshell’ stuns scientists",
+      "summary": "submitted by cm0002 to cybersecurity 10 points | 7 comments https://www.nature.com/articles/d41586-026-03875-6 Paywall bypass: archive.today/Wuk90 Several researchers say they have heard that some of the leading AI laboratories have discovered algorithms capable of brea",
+      "url": "https://infosec.pub/post/55497459",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-11-28T22:32:30+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "f8f0092ff360deb46a4e",
       "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
       "summary": "Comments",
@@ -1529,6 +2895,20 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "aa5a99fb48ab22bfaefe",
+      "title": "Modern Webbased Mmorpg Cybersecurity / Crypto Game",
+      "summary": "Article URL: https://netgrid.01a.in Comments URL: https://news.ycombinator.com/item?id=50681113 Points: 1 # Comments: 1",
+      "url": "https://netgrid.01a.in",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-11-28T19:22:40+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "2cab3fba36f5ff44740d",
@@ -1545,6 +2925,119 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "45790fb37acf90416745",
+      "title": "China Has Matched Anthropic in Cybersecurity, Resetting AI Race",
+      "summary": "Article URL: https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2 Comments URL: https://news.ycombinator.com/item?id=50680578 Points: 7 # Comments: 2",
+      "url": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-11-28T18:35:21+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "8d212e371a3a4f94093b",
+      "title": "CTO at NCSC Summary: week ending November 29th",
+      "summary": "submitted by digicat to blueteamsec 3 points | 0 comments https://ctoatncsc.substack.com/p/cto-at-ncsc-summary-week-ending-november-ae5",
+      "url": "https://infosec.pub/post/55470193",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-11-28T09:33:56+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "5c1baea5c0616c9ff1f8",
+      "title": "NATO uses OpenAI for cybersecurity, 300B tokens monthly",
+      "summary": "Article URL: https://dataconomy.com/2026/11/17/openai-grants-nato-access-to-advanced-cybersecurity-models/ Comments URL: https://news.ycombinator.com/item?id=50672488 Points: 5 # Comments: 2",
+      "url": "https://dataconomy.com/2026/11/17/openai-grants-nato-access-to-advanced-cybersecurity-models/",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-11-27T22:54:08+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "9318d96ccdc74c473b9d",
+      "title": "Critical vulnerability in Linux’s NFS server",
+      "summary": "submitted by schnurrito to cybersecurity 10 points | 1 comments https://www.heise.de/en/news/Critical-vulnerability-in-Linux-s-NFS-server-11540633.html",
+      "url": "https://infosec.pub/post/55448548",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-11-27T19:27:41+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "e4460e64173b20480898",
+      "title": "Apache Tomcat fixes multiple vulnerabilities",
+      "summary": "submitted by schnurrito to cybersecurity 10 points | 2 comments https://www.heise.de/en/news/Apache-Tomcat-fixes-multiple-vulnerabilities-11540965.html",
+      "url": "https://infosec.pub/post/55448217",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-11-27T19:19:36+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "b7b075706de5078b66a8",
+      "title": "Off-Topic Friday",
+      "summary": "submitted by shellsharks to cybersecurity 3 points | 0 comments Wanna chat about something non-infosec amongst those of us who frequent /c/cybersecurity? Here’s your chance! (Keep things civil & respectful please)",
+      "url": "https://infosec.pub/post/55443174",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-11-27T16:30:31+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "e7947f76c96dc9b168af",
+      "title": "C2 for Windows 11. RAT. Does anyone know the up-to-date information?",
+      "summary": "Could someone advise me on how to approach the following cybersecurity assignment? Implement a remote control system. A single reverse shell functionality is sufficient. Ensure persistence in the system, while the executable must not appear in Sysinternals Autoruns. Imp",
+      "url": "https://reverseengineering.stackexchange.com/questions/33799/c2-for-windows-11-rat-does-anyone-know-the-up-to-date-information",
+      "source": "Reverse Engineering Stack Exchange",
+      "source_id": "7020f2bf9d58a4ea",
+      "type": "Community",
+      "date": "2026-11-27T13:23:05+00:00",
+      "topics": [
+        "Malware",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "4863416720f4a62d435f",
+      "title": "Cybersecurity Incident at SAP (De)",
+      "summary": "Article URL: https://www.heise.de/news/IT-Vorfall-bei-SAP-Entwicklungssysteme-betroffen-11539973.html Comments URL: https://news.ycombinator.com/item?id=50665758 Points: 2 # Comments: 0",
+      "url": "https://www.heise.de/news/IT-Vorfall-bei-SAP-Entwicklungssysteme-betroffen-11539973.html",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-11-27T11:45:29+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "31661059a5f8e471d116",
       "title": "What's the catch with telegram WEB proxies?",
       "summary": "When I'm going to add mtproto -proxy in the Windows desktop Telegram client, it shows a pretty clear message : This proxy may display a sponsored channel in your chat list. This doesn't reveal any of your Telegram traffic. But when proxy type is web instead of mtproto, ",
@@ -1559,6 +3052,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "c479199dbe9eb663b47b",
+      "title": "Backloggd Data Breach",
+      "summary": "submitted by cm0002 to cybersecurity 3 points | 0 comments https://backloggd.com/security-notices/?=0",
+      "url": "https://infosec.pub/post/55406641",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-11-26T20:08:29+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "9e47886794fd567c494c",
       "title": "Multiple Vulnerabilities in Juniper Products Could Allow for Arbitrary Code Execution",
       "summary": "Multiple vulnerabilities have been discovered in Juniper Session Smart Router and Session Smart Conductor, the most severe of which could allow for arbitrary command execution as root. Session Smart Router is Juniper’s software-based SD-WAN router, and Session Smart Con",
@@ -1571,6 +3078,35 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "8243ebd6aedcb5543ef0",
+      "title": "Spicy bugfix releases 1.14.3 and 1.17.1",
+      "summary": "We are excited to announce the releases of Spicy 1.14.3 and 1.17.1. These are bugfix release for the versions of Spicy bundled with the LTS Zeek releases 8.0.x and 9.0.x. GitHub Release v1.14.3 · zeek/spicy Bug fixes Bump 3rdparty/utfcpp from da71cf9 to 3d1ff6d GitHub R",
+      "url": "https://community.zeek.org/t/spicy-bugfix-releases-1-14-3-and-1-17-1/8107",
+      "source": "Zeek Community",
+      "source_id": "e69049945523766e",
+      "type": "Community",
+      "date": "2026-11-26T13:57:21+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "973688904cb07e2b0fa2",
+      "title": "Open ruleset for AI agent attack frameworks",
+      "summary": "Agentic Attack Detections is a free, open-source ruleset for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix and others. The rules match their user agents, probe markers, console pages and out-of-band DNS lookups. Add it with suricata-",
+      "url": "https://forum.suricata.io/t/open-ruleset-for-ai-agent-attack-frameworks/6589#post_1",
+      "source": "Suricata Forum",
+      "source_id": "3edc49bcf69c1291",
+      "type": "Community",
+      "date": "2026-11-26T12:39:22+00:00",
+      "topics": [
+        "Vulnerabilities",
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "f7b9b001707cf8856088",
@@ -1629,6 +3165,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "c5625a2363d8711e8cea",
+      "title": "MyColorado app shut down to protect data after cybersecurity incident",
+      "summary": "Article URL: https://www.cbsnews.com/colorado/news/mycolorado-app-shut-down-protect-data-cybersecurity-incident/ Comments URL: https://news.ycombinator.com/item?id=50642737 Points: 2 # Comments: 0",
+      "url": "https://www.cbsnews.com/colorado/news/mycolorado-app-shut-down-protect-data-cybersecurity-incident/",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-11-25T14:34:20+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "725625f17e041d0afdaf",
       "title": "Taking over US Treasury subdomains for $3 each",
       "summary": "Comments",
@@ -1657,6 +3207,34 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "49359abaff1c266497f8",
+      "title": "US Treasury Cybersecurity Incident",
+      "summary": "Article URL: https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident Comments URL: https://news.ycombinator.com/item?id=50638276 Points: 14 # Comments: 0",
+      "url": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-11-25T03:55:25+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "61aa44c0e2ff14e6bd21",
+      "title": "New package: notices for AI agent attack frameworks",
+      "summary": "agentic-attack-detections is a new package in the Zeek package index. It raises notices for behavior AI agent attack frameworks share: servers calling AI model APIs, rotating proxy probing, Kerberos enumeration, SMB and WinRM fan-out, callbacks to a prober and out-of-ba",
+      "url": "https://community.zeek.org/t/new-package-notices-for-ai-agent-attack-frameworks/8106",
+      "source": "Zeek Community",
+      "source_id": "e69049945523766e",
+      "type": "Community",
+      "date": "2026-11-25T03:40:39+00:00",
+      "topics": [
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "1acb4f08e40f698bc0de",
       "title": "From formal verification to bug-finding in CHERIoT",
       "summary": "Comments",
@@ -1669,6 +3247,34 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "478203f48960885ba066",
+      "title": "US CIA, ODNI suffer cybersecurity breach",
+      "summary": "Article URL: https://www.reuters.com/world/us-cia-odni-suffer-cybersecurity-breach-some-unclassified-information-nyt-2026-11-24/ Comments URL: https://news.ycombinator.com/item?id=50634469 Points: 7 # Comments: 0",
+      "url": "https://www.reuters.com/world/us-cia-odni-suffer-cybersecurity-breach-some-unclassified-information-nyt-2026-11-24/",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-11-24T20:47:59+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "4fca4a42a06bec61a6d0",
+      "title": "Suri Oculus AI 1.0.0 — anomaly analysis for Suricata events",
+      "summary": "Hello everyone, We’ve released Suri Oculus AI 1.0.0, a module that adds machine learning anomaly analysis to the Suri Oculus platform. The module processes Suricata Flow, DNS, HTTP, and TLS events , using Isolation Forest models to identify deviations from the traffic u",
+      "url": "https://forum.suricata.io/t/suri-oculus-ai-1-0-0-anomaly-analysis-for-suricata-events/6584#post_1",
+      "source": "Suricata Forum",
+      "source_id": "3edc49bcf69c1291",
+      "type": "Community",
+      "date": "2026-11-24T14:22:44+00:00",
+      "topics": [
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "f42a1790390cb492fced",
@@ -1711,6 +3317,20 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "c2491528868c8c6332df",
+      "title": "Ask HN: Cybersecurity risk of taking personal devices on business trip to China",
+      "summary": "I am going on a business trip to China in the next couple of weeks and my company prohibits taking your work laptop to China and instead issues employees security-hardened devices for use during such trips. I am not in an especially sensitive role so I have no reason to",
+      "url": "https://news.ycombinator.com/item?id=50608585",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-11-23T07:35:24+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "7bddfe3e5048dddb35e9",
@@ -1853,6 +3473,20 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "9b2da6aa9c6345245f81",
+      "title": "Reverse Engineer MT5 Application",
+      "summary": "I'm trying to Reverse Engineer an MT5 Forex Trading EX5 Application and build similar one, does anybody here know how to reverse engineer an EX5 file?",
+      "url": "https://reverseengineering.stackexchange.com/questions/33797/reverse-engineer-mt5-application",
+      "source": "Reverse Engineering Stack Exchange",
+      "source_id": "7020f2bf9d58a4ea",
+      "type": "Community",
+      "date": "2026-11-21T07:57:40+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "ef50c52ec8520d1ab55c",
       "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
       "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company wa",
@@ -1909,6 +3543,34 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
+      "id": "0822d72889e6b8c5812c",
+      "title": "Policy monitor stops dispatching: agents enroll and check in but never receive their first policy",
+      "summary": "I think I have a bug that I want to report. GitHub discourages making issues and points this way. Repo: elastic/fleet-server ( internal/pkg/policy/monitor.go ) Version: Fleet Server, Elastic Agent, Elasticsearch and Kibana 9.5.5. Fleet Server runs as the elastic-agent c",
+      "url": "https://discuss.elastic.co/t/policy-monitor-stops-dispatching-agents-enroll-and-check-in-but-never-receive-their-first-policy/391759",
+      "source": "Elastic Security Discussions",
+      "source_id": "d4a254f10e445c0d",
+      "type": "Community",
+      "date": "2026-11-20T16:31:58+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
+      "id": "658e95c3aa8adab1f238",
+      "title": "Alert Suppression",
+      "summary": "I often use threshold limit to reduce repeat alerts - for my use case, 1 alert within a given time period is enough for an investigation. However, this precludes using standard thresholds for something like counting up failed authentications, since only one threshold ke",
+      "url": "https://forum.suricata.io/t/alert-suppression/6571#post_1",
+      "source": "Suricata Forum",
+      "source_id": "3edc49bcf69c1291",
+      "type": "Community",
+      "date": "2026-11-20T16:28:02+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "9a75638b64d8ee0412d7",
       "title": "Crafting Targeted MP4 Fuzzers",
       "summary": "Comments",
@@ -1921,6 +3583,20 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "da223afe62472b6036f3",
+      "title": "Can I safely perform reverse engineering on a multiplayer mobile game?",
+      "summary": "Can I safely perform reverse engineering on a mobile game? Specifically, I would be reverse engineering it using the files from the portable version for Windows (via Steam). The question is: is it safe to reverse engineer a multiplayer game that connects to a server (mu",
+      "url": "https://reverseengineering.stackexchange.com/questions/33794/can-i-safely-perform-reverse-engineering-on-a-multiplayer-mobile-game",
+      "source": "Reverse Engineering Stack Exchange",
+      "source_id": "7020f2bf9d58a4ea",
+      "type": "Community",
+      "date": "2026-11-20T02:10:45+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "53b012af85a9297adf35",
@@ -1948,6 +3624,17 @@
         "The Hacker News"
       ],
       "latest": "2026-12-02T20:57:23+00:00"
+    },
+    {
+      "id": "4f9855a533b0d368",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+      "mentions": 2,
+      "source_count": 2,
+      "sources": [
+        "Lemmy — Cybersecurity",
+        "Lobsters — Security"
+      ],
+      "latest": "2026-12-02T22:50:31+00:00"
     }
   ],
   "trend_window_hours": 96,
@@ -1962,8 +3649,10 @@
       "health": "healthy",
       "count": 15,
       "latest_article": "2026-12-03T15:01:11+00:00",
-      "last_checked": "2026-12-03T18:10:28.647642+00:00",
-      "last_success": "2026-12-03T18:10:28.647642+00:00"
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
     },
     {
       "id": "4359bb4a3387d403",
@@ -1974,8 +3663,10 @@
       "health": "healthy",
       "count": 2,
       "latest_article": "2026-12-02T15:17:48+00:00",
-      "last_checked": "2026-12-03T18:10:28.647642+00:00",
-      "last_success": "2026-12-03T18:10:28.647642+00:00"
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
     },
     {
       "id": "6ebfe03c7f39a4b5",
@@ -1986,8 +3677,10 @@
       "health": "healthy",
       "count": 35,
       "latest_article": "2026-12-03T17:43:10+00:00",
-      "last_checked": "2026-12-03T18:10:28.647642+00:00",
-      "last_success": "2026-12-03T18:10:28.647642+00:00"
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
     },
     {
       "id": "1325ef79144357aa",
@@ -1998,8 +3691,10 @@
       "health": "quiet",
       "count": 7,
       "latest_article": "2026-11-26T16:40:54+00:00",
-      "last_checked": "2026-12-03T18:10:28.647642+00:00",
-      "last_success": "2026-12-03T18:10:28.647642+00:00"
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
     },
     {
       "id": "c8850c3045e7a8f4",
@@ -2010,8 +3705,10 @@
       "health": "healthy",
       "count": 11,
       "latest_article": "2026-12-03T11:13:51+00:00",
-      "last_checked": "2026-12-03T18:10:28.647642+00:00",
-      "last_success": "2026-12-03T18:10:28.647642+00:00"
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
     },
     {
       "id": "ed24c6bd27df75e3",
@@ -2022,8 +3719,10 @@
       "health": "healthy",
       "count": 22,
       "latest_article": "2026-12-02T22:25:01+00:00",
-      "last_checked": "2026-12-03T18:10:28.647642+00:00",
-      "last_success": "2026-12-03T18:10:28.647642+00:00"
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
     },
     {
       "id": "af7031f1a3e789be",
@@ -2033,9 +3732,11 @@
       "status": "ok",
       "health": "healthy",
       "count": 20,
-      "latest_article": "2026-12-03T17:59:13+00:00",
-      "last_checked": "2026-12-03T18:10:28.647642+00:00",
-      "last_success": "2026-12-03T18:10:28.647642+00:00"
+      "latest_article": "2026-12-03T18:45:12+00:00",
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
     },
     {
       "id": "1252a140e25bc567",
@@ -2044,23 +3745,26 @@
       "url": "https://www.wilderssecurity.com/forums/-/index.rss",
       "status": "ok",
       "health": "healthy",
-      "count": 25,
-      "latest_article": "2026-12-03T18:05:16+00:00",
-      "last_checked": "2026-12-03T18:10:28.647642+00:00",
-      "last_success": "2026-12-03T18:10:28.647642+00:00"
+      "count": 26,
+      "latest_article": "2026-12-03T18:50:57+00:00",
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
     },
     {
       "id": "d39cd672fa0c156e",
       "name": "Hacker News — Cybersecurity",
       "type": "Community",
       "url": "https://hnrss.org/newest?q=cybersecurity",
-      "status": "error",
-      "health": "error",
-      "count": 0,
-      "error": "HTTP 502: Bad Gateway",
-      "last_checked": "2026-12-03T18:10:28.647642+00:00",
-      "last_success": null,
-      "latest_article": null
+      "status": "ok",
+      "health": "healthy",
+      "count": 19,
+      "latest_article": "2026-12-03T12:47:23+00:00",
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
     },
     {
       "id": "99eb12b5c07fca24",
@@ -2071,11 +3775,139 @@
       "health": "empty",
       "count": 0,
       "latest_article": null,
-      "last_checked": "2026-12-03T18:10:28.647642+00:00",
-      "last_success": "2026-12-03T18:10:28.647642+00:00"
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "d83196bcb02953bb",
+      "name": "Lemmy — BlueTeamSec",
+      "type": "Community",
+      "url": "https://infosec.pub/feeds/c/blueteamsec.xml?sort=New",
+      "status": "ok",
+      "health": "healthy",
+      "count": 19,
+      "latest_article": "2026-12-03T09:51:19+00:00",
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "da556f569d38aaff",
+      "name": "Lemmy — Cybersecurity",
+      "type": "Community",
+      "url": "https://infosec.pub/feeds/c/cybersecurity.xml?sort=New",
+      "status": "ok",
+      "health": "healthy",
+      "count": 20,
+      "latest_article": "2026-12-03T17:29:59+00:00",
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "e69049945523766e",
+      "name": "Zeek Community",
+      "type": "Community",
+      "url": "https://community.zeek.org/latest.rss",
+      "status": "ok",
+      "health": "healthy",
+      "count": 4,
+      "latest_article": "2026-12-03T08:15:07+00:00",
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "3edc49bcf69c1291",
+      "name": "Suricata Forum",
+      "type": "Community",
+      "url": "https://forum.suricata.io/posts.rss",
+      "status": "ok",
+      "health": "healthy",
+      "count": 8,
+      "latest_article": "2026-12-03T16:48:27+00:00",
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "d4a254f10e445c0d",
+      "name": "Elastic Security Discussions",
+      "type": "Community",
+      "url": "https://discuss.elastic.co/c/security/83.rss",
+      "status": "ok",
+      "health": "quiet",
+      "count": 1,
+      "latest_article": "2026-11-20T16:31:58+00:00",
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "7020f2bf9d58a4ea",
+      "name": "Reverse Engineering Stack Exchange",
+      "type": "Community",
+      "url": "https://reverseengineering.stackexchange.com/feeds",
+      "status": "ok",
+      "health": "quiet",
+      "count": 3,
+      "latest_article": "2026-11-27T13:23:05+00:00",
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "b03e4581e2a50673",
+      "name": "oss-security Mailing List",
+      "type": "Community",
+      "url": "https://seclists.org/rss/oss-sec.rss",
+      "status": "ok",
+      "health": "healthy",
+      "count": 15,
+      "latest_article": "2026-12-03T16:16:15+00:00",
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "3ecc3d9ebad8e25a",
+      "name": "Full Disclosure Mailing List",
+      "type": "Community",
+      "url": "https://seclists.org/rss/fulldisclosure.rss",
+      "status": "ok",
+      "health": "healthy",
+      "count": 14,
+      "latest_article": "2026-12-01T21:02:37+00:00",
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
+    },
+    {
+      "id": "806000d03d7d1410",
+      "name": "NANOG — Network Operations",
+      "type": "Community",
+      "url": "https://seclists.org/rss/nanog.rss",
+      "status": "ok",
+      "health": "healthy",
+      "count": 15,
+      "latest_article": "2026-12-03T18:03:37+00:00",
+      "last_checked": "2026-12-03T18:51:25.284896+00:00",
+      "last_success": "2026-12-03T18:51:25.284896+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
     }
   ],
-  "checked": "2026-12-03T18:10:28.647642+00:00",
+  "checked": "2026-12-03T18:51:25.284896+00:00",
   "refreshing": false,
   "retention_days": 14,
   "max_articles_per_source": 250
