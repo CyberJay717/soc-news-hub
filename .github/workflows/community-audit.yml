@@ -1,0 +1,31 @@
+name: Community feeds - validate PR
+
+on:
+  pull_request:
+    paths:
+      - 'sources.json'
+      - 'community_feeds.json'
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/community-audit.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out pull request
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run offline regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Audit real community RSS feeds
+        shell: bash
+        run: |
+          python scripts/audit_sources.py | tee -a "$GITHUB_STEP_SUMMARY"

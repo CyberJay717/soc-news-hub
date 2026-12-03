@@ -10,11 +10,13 @@ import datetime as dt
 import json
 import os
 import sys
+import time
 from pathlib import Path
 from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import feedlib
+import hn_fallback
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / 'site' / 'data' / 'feed.json'
@@ -139,6 +141,9 @@ def build_snapshot(configured, previous, fetched, timestamp=None):
         row['count'] = len(ordered)
         row['last_checked'] = checked
         row['last_success'] = checked if status.get('status') == 'ok' else prev.get('last_success')
+        row['consecutive_failures'] = (0 if status.get('status') == 'ok'
+                                       else int(prev.get('consecutive_failures') or 0) + 1)
+        row['fetch_method'] = status.get('fetch_method', 'rss')
         row['latest_article'] = latest.isoformat() if latest else None
         if status.get('status') == 'rate_limited':
             try:
@@ -180,20 +185,44 @@ def build_snapshot(configured, previous, fetched, timestamp=None):
     }
 
 
+TRANSIENT_ERRORS = ('HTTP 408:', 'HTTP 500:', 'HTTP 502:', 'HTTP 503:',
+                    'HTTP 504:', 'timed out', 'Temporary failure')
+
+
+def collect_source(source, prior, started_at, sleeper=time.sleep):
+    """Respect 429 backoff, retry transient bridge outages, then fall back for HN.
+
+    No retry on permission errors, malformed feeds, or rate-limit responses.
+    """
+    if prior.get('status') == 'rate_limited' and (iso(prior.get('retry_at')) or started_at) > started_at:
+        return [], {'status':'rate_limited','health':'rate_limited','count':0,
+                    'error':'Rate limited; waiting for upstream backoff',
+                    'retry_after_seconds':int((iso(prior['retry_at']) - started_at).total_seconds())}
+    result = feedlib.fetch(source)
+    for delay in (0.5, 1.0):
+        status = result[1]
+        if status.get('status') != 'error' or not any(
+                marker.lower() in status.get('error', '').lower() for marker in TRANSIENT_ERRORS):
+            break
+        sleeper(delay)
+        result = feedlib.fetch(source)
+    if result[1].get('status') == 'error' and hn_fallback.eligible(source):
+        try:
+            result = hn_fallback.fetch(source)
+        except (ValueError, OSError, TimeoutError, KeyError, TypeError) as exc:
+            original = result[1].get('error', 'bridge unavailable')
+            return [], {'status': 'error', 'health': 'error', 'count': 0,
+                        'error': (original + '; HN fallback: ' + str(exc))[:140]}
+    return result
+
+
 def build():
     configured = load_sources()
     previous = load_previous()
-    # Bound per-host traffic and respect an independent upstream's rate limits.
-    # No Reddit sources are shipped in this Community Edition.
     old_status = {x.get('id'): x for x in previous.get('sources', []) if isinstance(x, dict)}
     started_at = now_utc()
     def collect(source):
-        prior = old_status.get(source['id'], {})
-        if prior.get('status') == 'rate_limited' and (iso(prior.get('retry_at')) or started_at) > started_at:
-            return [], {'status':'rate_limited','health':'rate_limited','count':0,
-                        'error':'Rate limited; waiting for upstream backoff',
-                        'retry_after_seconds':int((iso(prior['retry_at']) - started_at).total_seconds())}
-        return feedlib.fetch(source)
+        return collect_source(source, old_status.get(source['id'], {}), started_at)
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         fetched = list(pool.map(collect, configured))
     result = build_snapshot(configured, previous, fetched)
