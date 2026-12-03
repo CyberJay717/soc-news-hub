@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths-ignore:
       - 'site/data/feed.json'
+      - 'site/data/source-health.json'
   schedule:
     # Avoid the top of the hour when scheduled Actions can be delayed.
     - cron: '17 * * * *'
@@ -36,15 +37,17 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Collect public RSS and Atom sources
         run: python scripts/build_feed.py
-      - name: Commit rolling 14-day feed snapshot
+      - name: Commit feed and source reliability history
         run: |
-          if ! git diff --quiet -- site/data/feed.json; then
+          if ! git diff --quiet -- site/data/feed.json site/data/source-health.json; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add site/data/feed.json
+            git add site/data/feed.json site/data/source-health.json
             git commit -m 'chore: refresh public news snapshot [skip ci]'
             git push origin HEAD:main
           fi
+      - name: Report source maintenance health
+        run: python scripts/report_source_health.py >> "$GITHUB_STEP_SUMMARY"
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site
