@@ -1,12 +1,12 @@
-name: Refresh feeds and deploy Pages
+name: Refresh feeds and publish SOC News Hub
 
 on:
   push:
     branches: [main]
     paths-ignore:
-      - 'site/data/articles.json'
+      - 'site/data/feed.json'
   schedule:
-    # Minute 17 avoids GitHub Actions' busiest top-of-hour queue.
+    # Avoid the top of the hour when scheduled Actions can be delayed.
     - cron: '17 * * * *'
   workflow_dispatch:
 
@@ -16,7 +16,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: github-pages
+  group: soc-news-hub-pages
   cancel-in-progress: false
 
 jobs:
@@ -26,41 +26,31 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Check out repository
+      - name: Check out source
         uses: actions/checkout@v4
-        with:
-          persist-credentials: true
-
-      - name: Set up Python
+      - name: Install Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - name: Test feed parser
+      - name: Run offline acceptance tests
         run: python -m unittest discover -s tests -v
-
-      - name: Collect public RSS/Atom articles
+      - name: Collect public RSS and Atom sources
         run: python scripts/build_feed.py
-
-      # Persist the 14-day rolling article window across otherwise ephemeral runners.
-      - name: Save the feed archive
+      - name: Commit rolling 14-day feed snapshot
         run: |
-          if ! git diff --quiet -- site/data/articles.json; then
+          if ! git diff --quiet -- site/data/feed.json; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add site/data/articles.json
-            git commit -m 'chore: refresh public RSS archive [skip ci]'
+            git add site/data/feed.json
+            git commit -m 'chore: refresh public news snapshot [skip ci]'
             git push origin HEAD:main
           fi
-
-      - name: Configure GitHub Pages
+      - name: Configure Pages
         uses: actions/configure-pages@v5
-
-      - name: Upload website artifact
-        uses: actions/upload-pages-artifact@v3
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v4
         with:
-          path: ./site
-
-      - name: Deploy website
+          path: site
+      - name: Publish site
         id: deployment
         uses: actions/deploy-pages@v4
