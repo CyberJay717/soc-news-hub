@@ -18,11 +18,13 @@ changing existing saved article IDs or user preferences.
 | UK NCSC | Advisory | https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml |
 | Fortinet Outbreak Alerts | Advisory | https://filestore.fortinet.com/fortiguard/rss/outbreakalert.xml |
 | The DFIR Report | Research | https://thedfirreport.com/feed/ |
-| Elastic Security Labs | Research | https://www.elastic.co/security-labs/rss/feed.xml |
+| Google Threat Intelligence | Research | https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/ |
 | Cisco Talos | Research | https://blog.talosintelligence.com/rss/ |
 | Unit 42 | Research | https://unit42.paloaltonetworks.com/feed/ |
 | Volexity Threat Research | Research | https://www.volexity.com/feed/ |
 | SANS Internet Storm Center | Research | https://isc.sans.edu/rssfeed.xml |
+
+The initial GitHub-hosted source audit returned `Feed too large` for Elastic Security Labs (over the 2 MB RSS size limit). Instead of loosening the collector safety limit, the candidate was replaced with the research-focused Google Threat Intelligence feed. Confirm its reachability in the latest PR audit.
 
 ## Operational acceptance
 
