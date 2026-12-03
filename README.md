@@ -13,6 +13,7 @@ This edition preserves the original Phase 1.7 interface: synthwave/retro-80s des
 - `scripts/feedlib.py`: original Phase 1.7 feed parser, topic categorization, hostname safety and headline trend grouping (96-hour multi-source trends).
 - `scripts/build_feed.py`: GitHub Actions snapshot generator with 14-day retention, up to 250 items **per source**, outage retention and URL deduplication.
 - `site/data/feed.json`: generated, published feed snapshot. GitHub Actions commits this file to retain the rolling archive across workflow runs.
+- `site/data/source-health.json`: bounded seven-day RSS collection reliability history, including parser yield and persistent maintenance alerts; automatically published alongside feed data.
 - `.github/workflows/pages.yml`: scheduled hourly collection and GitHub Pages deployment. The schedule is **best effort** and may be delayed by GitHub.
 - `docs/PROFILE_MIGRATION.md`: instructions for moving browser-local bookmarks and settings from the old localhost origin to GitHub Pages.
 - `tests/test_build_feed.py`: 16 offline regression tests; no dependencies beyond Python 3.12.
@@ -99,3 +100,7 @@ The nine new community RSS candidates, Hacker News fallback, HTTP retry discipli
 The new **Threat Research** dashboard channel separates original research from general news. Fourteen new candidate RSS/Atom feeds bring the total to 33 configured sources without changing previous source IDs or personal browser settings. See [Professional Feed Expansion](docs/PROFESSIONAL_EXPANSION.md) for all sources, verification status, and release gates. 
 
 Run `python scripts/audit_professional_sources.py` for read-only live source health results. A dedicated PR validation workflow audits these sources on GitHub Actions before they are accepted for production. Not all publishers permit or reliably respond to automated clients; review any errors and remove or replace persistent failures.
+
+## Source Monitor 2.0
+
+The existing Source Monitor can now display observed seven-day collection success rates, per-source parser/retention counters, and persistent maintenance warnings. Quiet or empty research publishers remain informational. GitHub Actions displays a short maintenance summary after every scheduled feed build. This changes no article ranking, filters, personal browser settings, or source visibility. See [Source Monitor documentation](docs/SOURCE_MONITOR.md) for thresholds, data handling, and operational limitations.
