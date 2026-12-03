@@ -121,6 +121,9 @@ def build_snapshot(configured, previous, fetched, timestamp=None):
         if not isinstance(new_items, list) or not isinstance(status, dict):
             raise ValueError('Invalid collector result')
         per_source = {key[1]: obj for key, obj in old_items.items() if key[0] == source['id']}
+        old_urls = set(per_source)
+        fetched_urls = set()
+        accepted = new_count = repeats = 0
         for raw in new_items:
             if not valid_article(raw) or raw['source_id'] != source['id']:
                 continue
@@ -130,6 +133,13 @@ def build_snapshot(configured, previous, fetched, timestamp=None):
             item['first_seen'] = old.get('first_seen') or checked
             if article_date(item) is None or article_date(item) < min_date:
                 continue
+            accepted += 1
+            if key in fetched_urls:
+                repeats += 1
+            else:
+                fetched_urls.add(key)
+                if key not in old_urls:
+                    new_count += 1
             # Newly fetched source metadata replaces retained copies for matching URLs.
             per_source[key] = item
             all_mentions.append(item)
@@ -139,10 +149,19 @@ def build_snapshot(configured, previous, fetched, timestamp=None):
         latest = max((iso(a.get('date')) for a in ordered if iso(a.get('date'))), default=None)
         row = {**source, **status}
         row['count'] = len(ordered)
+        # The existing count is the 14-day retained article count.
+        row['fetched_items'] = len(new_items) if status.get('status') == 'ok' else 0
+        row['accepted_items'] = accepted
+        row['rejected_entries'] = max(0, int(status.get('rejected_entries') or 0))
+        row['new_items'] = new_count
+        row['duplicate_items'] = repeats
         row['last_checked'] = checked
         row['last_success'] = checked if status.get('status') == 'ok' else prev.get('last_success')
+        deferred = (status.get('status') == 'rate_limited' and
+                    str(status.get('error') or '').startswith('Rate limited; waiting'))
         row['consecutive_failures'] = (0 if status.get('status') == 'ok'
-                                       else int(prev.get('consecutive_failures') or 0) + 1)
+                                       else int(prev.get('consecutive_failures') or 0) +
+                                       (0 if deferred else 1))
         row['fetch_method'] = status.get('fetch_method', 'rss')
         row['latest_article'] = latest.isoformat() if latest else None
         if status.get('status') == 'rate_limited':
@@ -230,6 +249,10 @@ def build():
     tmp = OUTPUT.with_suffix('.json.tmp')
     tmp.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     os.replace(tmp, OUTPUT)
+    import source_health
+    monitoring = source_health.update(source_health.load(), result['sources'],
+                                      now_utc())
+    source_health.save(monitoring)
     success = sum(x['status'] == 'ok' for x in result['sources'])
     print(f'Collected {len(result["items"])} unique articles across {len(configured)} sources; {success} sources reachable.')
     for row in result['sources']:
