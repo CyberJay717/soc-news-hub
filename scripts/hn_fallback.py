@@ -76,4 +76,6 @@ def fetch(source: dict) -> tuple[list[dict], dict]:
     latest = max((item['date'] for item in items), default=None)
     return items, {'status': 'ok', 'health': 'healthy' if items else 'empty',
                    'count': len(items), 'latest_article': latest,
-                   'fetch_method': 'hn_algolia_fallback'}
+                   'fetch_method': 'hn_algolia_fallback',
+                   'entries_seen': min(len(hits), MAX_HITS),
+                   'rejected_entries': max(0, min(len(hits), MAX_HITS) - len(items))}
