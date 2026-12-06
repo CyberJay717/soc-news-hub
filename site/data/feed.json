@@ -1,18 +1,91 @@
 {
   "items": [
     {
-      "id": "6b201e2fffcd613e7b11",
-      "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
-      "summary": "Greg Otto November 29, 2026 Cryptography Incident Review Group’s launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break. Click to expand...",
-      "url": "https://www.wilderssecurity.com/threads/cryptographers-form-review-group-in-the-midst-of-rumors-over-encryption-discoveries.461410/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
+      "id": "6c702bdbf28287522d36",
+      "title": "Desktops Show Off!",
+      "summary": "How does your Desktop look today?",
+      "url": "https://malwaretips.com/threads/desktops-show-off.70/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
       "type": "Community",
-      "date": "2026-12-06T17:10:58+00:00",
+      "date": "2026-12-06T23:02:59+00:00",
       "topics": [
         "General"
       ],
-      "first_seen": "2026-12-03T19:19:27.767989+00:00"
+      "first_seen": "2026-12-06T23:24:57.527091+00:00"
+    },
+    {
+      "id": "55db6407278c374ae8bf",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. The Acronis Backup plugin connects cPanel, WHM , and Plesk web-hosting control panels to Acronis Cyber Protect Cloud for easy disaster",
+      "url": "https://malwaretips.com/threads/hackers-exploit-new-acronis-backup-vulnerability-in-the-wild.149205/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-06T22:50:31+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-05T18:02:26.022221+00:00",
+      "trend_id": "4434dbee248406a3",
+      "trend_sources": 2,
+      "trend_mentions": 2
+    },
+    {
+      "id": "884a37ea432e22a6f050",
+      "title": "Social Media - developments",
+      "summary": "This article clearly addresses the issues that big social media platforms are currently facing. It also delves into a protocol named 'ActivityPub' and why it has caught the attention and investment (again) of some of the big names -and new players- who want to use it. T",
+      "url": "https://www.wilderssecurity.com/threads/social-media-developments.451187/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-06T22:22:38+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "950342db264bcb4ba1c3",
+      "title": "Biniware Run",
+      "summary": "I, the developer of Windows Firewall Control , and the former owner of binisoft.org created a new web site named biniware.com where I will publish new tools that I will develop. Currently, I created one new tool called Biniware Run . I also have in mind a new security t",
+      "url": "https://www.wilderssecurity.com/threads/biniware-run.411208/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-06T22:22:11+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-06T17:11:52.420364+00:00"
+    },
+    {
+      "id": "6f17c9b270e68b1711c3",
+      "title": "CVE-2026-145738: composer-patches vulnerable tmpdir handling",
+      "summary": "Posted by Michael Orlitzky on Dec 06 Anyone using PHP's composer with the patches plugin[0] should check on this one. Predictable subdirectories of the system temporary directory (e.g. /tmp) are being used unsafely in two ways: 1. As a temporary download location for re",
+      "url": "https://seclists.org/oss-sec/2026/q4/1021",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
+      "type": "Community",
+      "date": "2026-12-06T21:46:30+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-06T23:24:57.527091+00:00"
+    },
+    {
+      "id": "d3fad4780a68f20e2e2c",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-06T21:27:55+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-06T23:24:57.527091+00:00"
     },
     {
       "id": "1b121aaabef5db9ddb13",
@@ -22,11 +95,264 @@
       "source": "MalwareTips Forums",
       "source_id": "af7031f1a3e789be",
       "type": "Community",
-      "date": "2026-12-06T16:58:09+00:00",
+      "date": "2026-12-06T21:26:04+00:00",
       "topics": [
         "General"
       ],
       "first_seen": "2026-12-06T17:11:52.420364+00:00"
+    },
+    {
+      "id": "a0801fcf344dd0004957",
+      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+      "summary": "A new major Wireshark version was released: version 5.",
+      "url": "https://isc.sans.edu/diary/rss/33578",
+      "source": "SANS Internet Storm Center",
+      "source_id": "7152508e7789b9fb",
+      "type": "Research",
+      "date": "2026-12-06T21:21:01+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-06T23:24:57.527091+00:00"
+    },
+    {
+      "id": "d0f0101cab5e1b403315",
+      "title": "A Vulnerability in Microsoft Azure API Management Could Allow for Privilege Escalation",
+      "summary": "A vulnerability has been discovered in Microsoft Azure API Management (APIM) Classic tiers, which could allow for privilege escalation. Azure API Management is a Microsoft-managed cloud service that organizations use to publish, secure, monitor, and manage APIs, and it ",
+      "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-azure-api-management-could-allow-for-privilege-escalation_2026-144",
+      "source": "CIS Advisories",
+      "source_id": "1325ef79144357aa",
+      "type": "Advisory",
+      "date": "2026-12-06T21:18:44+00:00",
+      "topics": [
+        "Phishing",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-06T23:24:57.527091+00:00"
+    },
+    {
+      "id": "6b201e2fffcd613e7b11",
+      "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
+      "summary": "Greg Otto November 29, 2026 Cryptography Incident Review Group’s launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break. Click to expand...",
+      "url": "https://www.wilderssecurity.com/threads/cryptographers-form-review-group-in-the-midst-of-rumors-over-encryption-discoveries.461410/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-06T21:04:43+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T19:19:27.767989+00:00"
+    },
+    {
+      "id": "35f74626707a83ed737a",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-06T21:01:30+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-06T23:24:57.527091+00:00"
+    },
+    {
+      "id": "8003993edec1d9d90737",
+      "title": "First Beta AdShield extra power tools for Brave (browser)",
+      "summary": "Hi, it is a subset of uBlock Stripped - Dynamic DNR without AdGuard Base filter and ABP-import. It is intended to work as an companion for Brave AdBlocker AdShield-Extra-Power-Tools-for-Brave/AdShield-Extra-1.0.0-extension.zip at main · Kees1958/AdShield-Extra-Power-Too",
+      "url": "https://malwaretips.com/threads/first-beta-adshield-extra-power-tools-for-brave-browser.143117/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-06T20:58:10+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-06T00:08:32.454123+00:00"
+    },
+    {
+      "id": "0547a7f5935401db77ca",
+      "title": "Emsisoft Anti-Malware HOME 2026",
+      "summary": "Emsisoft is a cybersecurity company specializing in anti-malware solutions and advanced threat protection for home users and businesses. Founded in New Zealand, the company focuses on detecting and removing malware, ransomware, and other digital threats. Emsisoft Anti-M",
+      "url": "https://malwaretips.com/threads/emsisoft-anti-malware-home-2026.149179/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-06T19:58:17+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-03T19:19:27.767989+00:00"
+    },
+    {
+      "id": "359af806a8dfc6f4e64c",
+      "title": "Samsung Magician",
+      "summary": "Samsung released Magician ver 4.6. I have a 512GB 850 PRO and still have ver 4.5. If I go to Magician Info it says I am running 4.5 and that is the latest version. So, should I bother updating to 4.6? It almost looks like it has little to do with the 850 PRO. I did chan",
+      "url": "https://www.wilderssecurity.com/threads/samsung-magician.377561/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-06T19:44:28+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-06T23:24:57.527091+00:00"
+    },
+    {
+      "id": "8db9589e587d5815bb03",
+      "title": "MailWasher Updates",
+      "summary": "MailWasher version 7.11.0 (Released 24 May 2017) Version History: https://www.firetrust.com/products/mailwasher-pro/change-log MailWasher Pro: https://www.firetrust.com/products/mailwasher-pro MailWasher Free : http://www.mailwasher.net/ Free version is limited to one e",
+      "url": "https://www.wilderssecurity.com/threads/mailwasher-updates.394232/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-06T19:41:24+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-06T00:08:32.454123+00:00"
+    },
+    {
+      "id": "eeb1763e6eaad5d6d668",
+      "title": "uBlock Origin Lite - Updates Thread",
+      "summary": "GitHub: GitHub - uBlockOrigin/uBOL-home: All uBlock Origin Lite-related issues (including filter-related ones) go here Description​ uBO Lite (uBOL), a permission-less MV3 API-based content blocker. uBOL is entirely declarative, meaning there is no... Click to expand... ",
+      "url": "https://malwaretips.com/threads/ublock-origin-lite-updates-thread.126035/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-06T19:28:28+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-05T18:02:26.022221+00:00"
+    },
+    {
+      "id": "6710d278ee6d4bc8bcfa",
+      "title": "AppGuard",
+      "summary": "Hello, Right now I'm using AppGuard v5.2.9.1. Is this version still good? Would Solo add much if any more protection?",
+      "url": "https://www.wilderssecurity.com/threads/appguard.414376/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-06T19:16:42+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-06T23:24:57.527091+00:00"
+    },
+    {
+      "id": "ba7efde63f0eacdba1de",
+      "title": "Microsoft Weekly: Surface Pro 10 and Laptop 6, a new Microsoft division, and more",
+      "summary": "In this episode of Microsoft Weekly, we look at the new Surface Laptop 10 for Business and the Surface Laptop 6 for Business, a bunch of extra deprecated features in Windows client, the new Microsoft AI division, more lock screen widgets for Windows 10 and 11, and other",
+      "url": "https://malwaretips.com/threads/microsoft-weekly-surface-pro-10-and-laptop-6-a-new-microsoft-division-and-more.129924/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-06T19:10:31+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-06T23:24:57.527091+00:00"
+    },
+    {
+      "id": "f0ba2f1df6f5576a7ed0",
+      "title": "Chrome Stable Channel Update",
+      "summary": "Chrome has been updated to 31.0.1650.48 for Windows, Mac, Linux and Chrome Frame. The update includes 25 security fixes. More",
+      "url": "https://www.wilderssecurity.com/threads/chrome-stable-channel-update.355822/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-06T19:01:29+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-06T00:08:32.454123+00:00"
+    },
+    {
+      "id": "700339701500742b0cab",
+      "title": "Multron Download Manager – fast modern download manager for Windows, macOS and Linux (videos, torrents, browser extension)",
+      "summary": "Hi everyone, We're a small team of two developers, winball501 and iemirakman, and we'd like to share the app we've been building: Multron Download Manager . It's a fast, modern download manager for direct links, videos from 1,800+ sites, cloud-drive files and torrents, ",
+      "url": "https://malwaretips.com/threads/multron-download-manager-%E2%80%93-fast-modern-download-manager-for-windows-macos-and-linux-videos-torrents-browser-extension.143920/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-06T18:58:38+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "7401fc8c6184e3976034",
+      "title": "What is your favorite mobile browser in 2026?",
+      "summary": "If possible, please provide as much information as you can about your mobile browser and any extensions you use. P.S. I still use a smartphone today that would seem like a relic from the Stone Age to all of you. Huawei P30 Lite. As long as it doesn’t break, I have no in",
+      "url": "https://malwaretips.com/threads/what-is-your-favorite-mobile-browser-in-2026.140405/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-06T18:54:47+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-06T17:11:52.420364+00:00"
+    },
+    {
+      "id": "02872656f0c6e5a2b4f4",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-06T18:36:49+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-06T23:24:57.527091+00:00"
+    },
+    {
+      "id": "49aadc38e80d2bbabe56",
+      "title": "Best Free Softwares for Windows",
+      "summary": "After an insanely positive response to my earlier thread in 2014, I have decided to create a new thread as per @Jack 's recommendation. This is still a partial list, and more categories will be added soon. Sadly I had to limit to 1 software per category. Also included o",
+      "url": "https://malwaretips.com/threads/best-free-softwares-for-windows.92400/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-06T18:35:22+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-06T23:24:57.527091+00:00"
+    },
+    {
+      "id": "42b71d4ab716ba4c8924",
+      "title": "FluentCleaner",
+      "summary": "modern, transparent, no spyware, no scareware, no dark patterns, no upsell garbage, no fake registry magic Click to expand... https://github.com/builtbybel/FluentCleaner Anyone tried it yet?",
+      "url": "https://www.wilderssecurity.com/threads/fluentcleaner.459971/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-06T18:27:17+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "8a65f87ea0b277868aef",
+      "title": "Share your favorite Quotes",
+      "summary": "Spoiler",
+      "url": "https://malwaretips.com/threads/share-your-favorite-quotes.106960/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-06T17:49:25+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-06T00:08:32.454123+00:00"
     },
     {
       "id": "204eef8ef24a167b4ef7",
@@ -36,11 +362,25 @@
       "source": "MalwareTips Forums",
       "source_id": "af7031f1a3e789be",
       "type": "Community",
-      "date": "2026-12-06T16:39:04+00:00",
+      "date": "2026-12-06T17:48:27+00:00",
       "topics": [
         "General"
       ],
       "first_seen": "2026-12-06T00:08:32.454123+00:00"
+    },
+    {
+      "id": "e03176974b89257e3629",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-06T17:23:14+00:00",
+      "topics": [
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-06T23:24:57.527091+00:00"
     },
     {
       "id": "4178000e262f9790634a",
@@ -51,20 +391,6 @@
       "source_id": "1252a140e25bc567",
       "type": "Community",
       "date": "2026-12-06T16:34:02+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-03T18:10:28.647642+00:00"
-    },
-    {
-      "id": "42b71d4ab716ba4c8924",
-      "title": "FluentCleaner",
-      "summary": "modern, transparent, no spyware, no scareware, no dark patterns, no upsell garbage, no fake registry magic Click to expand... https://github.com/builtbybel/FluentCleaner Anyone tried it yet?",
-      "url": "https://www.wilderssecurity.com/threads/fluentcleaner.459971/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-06T16:30:35+00:00",
       "topics": [
         "General"
       ],
@@ -95,62 +421,6 @@
       "date": "2026-12-06T16:25:24+00:00",
       "topics": [
         "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-06T00:08:32.454123+00:00"
-    },
-    {
-      "id": "950342db264bcb4ba1c3",
-      "title": "Biniware Run",
-      "summary": "I, the developer of Windows Firewall Control , and the former owner of binisoft.org created a new web site named biniware.com where I will publish new tools that I will develop. Currently, I created one new tool called Biniware Run . I also have in mind a new security t",
-      "url": "https://www.wilderssecurity.com/threads/biniware-run.411208/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-06T16:23:39+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-06T17:11:52.420364+00:00"
-    },
-    {
-      "id": "7401fc8c6184e3976034",
-      "title": "What is your favorite mobile browser in 2026?",
-      "summary": "If possible, please provide as much information as you can about your mobile browser and any extensions you use. P.S. I still use a smartphone today that would seem like a relic from the Stone Age to all of you. Huawei P30 Lite. As long as it doesn’t break, I have no in",
-      "url": "https://malwaretips.com/threads/what-is-your-favorite-mobile-browser-in-2026.140405/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-06T16:20:26+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-06T17:11:52.420364+00:00"
-    },
-    {
-      "id": "8a65f87ea0b277868aef",
-      "title": "Share your favorite Quotes",
-      "summary": "Spoiler",
-      "url": "https://malwaretips.com/threads/share-your-favorite-quotes.106960/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-06T16:17:41+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-06T00:08:32.454123+00:00"
-    },
-    {
-      "id": "8003993edec1d9d90737",
-      "title": "First Beta AdShield extra power tools for Brave (browser)",
-      "summary": "Hi, it is a subset of uBlock Stripped - Dynamic DNR without AdGuard Base filter and ABP-import. It is intended to work as an companion for Brave AdBlocker AdShield-Extra-Power-Tools-for-Brave/AdShield-Extra-1.0.0-extension.zip at main · Kees1958/AdShield-Extra-Power-Too",
-      "url": "https://malwaretips.com/threads/first-beta-adshield-extra-power-tools-for-brave-browser.143117/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-06T16:12:08+00:00",
-      "topics": [
-        "General"
       ],
       "first_seen": "2026-12-06T00:08:32.454123+00:00"
     },
@@ -241,7 +511,7 @@
     {
       "id": "969452cf8eefe4a10c9d",
       "title": "Update WP Rocket in Wordpress if you use it, serious issue here",
-      "summary": "submitted by Tiger to cybersecurity 3 points | 0 comments https://cyber.report/api/s/kev-cve-2026-125812 Attackers are actively exploiting a serious weakness in the WP Rocket plugin for WordPress. They can trick a site into downloading a harmful file and running it, wit",
+      "summary": "submitted by Tiger to cybersecurity 6 points | 0 comments https://cyber.report/api/s/kev-cve-2026-125812 Attackers are actively exploiting a serious weakness in the WP Rocket plugin for WordPress. They can trick a site into downloading a harmful file and running it, wit",
       "url": "https://infosec.pub/post/55822256",
       "source": "Lemmy — Cybersecurity",
       "source_id": "da556f569d38aaff",
@@ -877,34 +1147,6 @@
       "first_seen": "2026-12-05T09:07:35.234321+00:00"
     },
     {
-      "id": "8db9589e587d5815bb03",
-      "title": "MailWasher Updates",
-      "summary": "MailWasher version 7.11.0 (Released 24 May 2017) Version History: https://www.firetrust.com/products/mailwasher-pro/change-log MailWasher Pro: https://www.firetrust.com/products/mailwasher-pro MailWasher Free : http://www.mailwasher.net/ Free version is limited to one e",
-      "url": "https://www.wilderssecurity.com/threads/mailwasher-updates.394232/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-05T21:08:16+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-06T00:08:32.454123+00:00"
-    },
-    {
-      "id": "f0ba2f1df6f5576a7ed0",
-      "title": "Chrome Stable Channel Update",
-      "summary": "Chrome has been updated to 31.0.1650.48 for Windows, Mac, Linux and Chrome Frame. The update includes 25 security fixes. More",
-      "url": "https://www.wilderssecurity.com/threads/chrome-stable-channel-update.355822/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-05T21:02:32+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-06T00:08:32.454123+00:00"
-    },
-    {
       "id": "db0a92d9462bcefd2380",
       "title": "Patch My PC Updater - Check for Software Updates",
       "summary": "Patch My PC Updater is a free, easy-to-use program that keeps over 300 apps up-to-date on your computer. It is an easy way to update or install any of these programs on to your computer. When you open Patch My PC Updater, it will scan your system for outdated programs. ",
@@ -944,20 +1186,6 @@
       "date": "2026-12-05T20:05:27+00:00",
       "topics": [
         "Threat actors"
-      ],
-      "first_seen": "2026-12-05T18:02:26.022221+00:00"
-    },
-    {
-      "id": "eeb1763e6eaad5d6d668",
-      "title": "uBlock Origin Lite - Updates Thread",
-      "summary": "GitHub: GitHub - uBlockOrigin/uBOL-home: All uBlock Origin Lite-related issues (including filter-related ones) go here Description​ uBO Lite (uBOL), a permission-less MV3 API-based content blocker. uBOL is entirely declarative, meaning there is no... Click to expand... ",
-      "url": "https://malwaretips.com/threads/ublock-origin-lite-updates-thread.126035/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-05T19:41:01+00:00",
-      "topics": [
-        "General"
       ],
       "first_seen": "2026-12-05T18:02:26.022221+00:00"
     },
@@ -1172,23 +1400,6 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:51:25.284896+00:00"
-    },
-    {
-      "id": "55db6407278c374ae8bf",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. The Acronis Backup plugin connects cPanel, WHM , and Plesk web-hosting control panels to Acronis Cyber Protect Cloud for easy disaster",
-      "url": "https://malwaretips.com/threads/hackers-exploit-new-acronis-backup-vulnerability-in-the-wild.149205/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-05T15:40:44+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-05T18:02:26.022221+00:00",
-      "trend_id": "4434dbee248406a3",
-      "trend_sources": 2,
-      "trend_mentions": 2
     },
     {
       "id": "2c5a0f18fda342b73ef7",
@@ -1702,7 +1913,7 @@
     {
       "id": "cb5f1c49117a85c9df40",
       "title": "Pipedream Cybersecurity Incident",
-      "summary": "Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE Comments URL: https://news.ycombinator.com/item?id=50770684 Points: 18 # Comments: 2",
+      "summary": "Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE Comments URL: https://news.ycombinator.com/item?id=50770684 Points: 38 # Comments: 6",
       "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
       "source": "Hacker News — Cybersecurity",
       "source_id": "d39cd672fa0c156e",
@@ -2143,6 +2354,20 @@
         "General"
       ],
       "first_seen": "2026-12-05T00:59:47.449774+00:00"
+    },
+    {
+      "id": "a81e5597ae075058eafc",
+      "title": "A Decision Model for Cybersecurity",
+      "summary": "For the past two months, we’ve been building Signal, a decision model for cybersecurity. Give it evidence from a security tool and a question. Signal is designed to return a yes/no judgment, a choice from your own labels, or a score on your scale. The calling app decide",
+      "url": "https://news.ycombinator.com/item?id=50766583",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-12-04T20:44:27+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "b6a869fdc3f42dc9cefc",
@@ -2721,20 +2946,6 @@
         "General"
       ],
       "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "0547a7f5935401db77ca",
-      "title": "Emsisoft Anti-Malware HOME 2026",
-      "summary": "Emsisoft is a cybersecurity company specializing in anti-malware solutions and advanced threat protection for home users and businesses. Founded in New Zealand, the company focuses on detecting and removing malware, ransomware, and other digital threats. Emsisoft Anti-M",
-      "url": "https://malwaretips.com/threads/emsisoft-anti-malware-home-2026.149179/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-04T16:33:46+00:00",
-      "topics": [
-        "Malware"
-      ],
-      "first_seen": "2026-12-03T19:19:27.767989+00:00"
     },
     {
       "id": "49274afd50666c930057",
@@ -3478,20 +3689,6 @@
         "General"
       ],
       "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "884a37ea432e22a6f050",
-      "title": "Social Media - developments",
-      "summary": "This article clearly addresses the issues that big social media platforms are currently facing. It also delves into a protocol named 'ActivityPub' and why it has caught the attention and investment (again) of some of the big names -and new players- who want to use it. T",
-      "url": "https://www.wilderssecurity.com/threads/social-media-developments.451187/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-04T09:29:43+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
       "id": "a134018b18344bc8e791",
@@ -4332,20 +4529,6 @@
         "General"
       ],
       "first_seen": "2026-12-04T08:38:48.333467+00:00"
-    },
-    {
-      "id": "700339701500742b0cab",
-      "title": "Multron Download Manager – fast modern download manager for Windows, macOS and Linux (videos, torrents, browser extension)",
-      "summary": "Hi everyone, We're a small team of two developers, winball501 and iemirakman, and we'd like to share the app we've been building: Multron Download Manager . It's a fast, modern download manager for direct links, videos from 1,800+ sites, cloud-drive files and torrents, ",
-      "url": "https://malwaretips.com/threads/multron-download-manager-%E2%80%93-fast-modern-download-manager-for-windows-macos-and-linux-videos-torrents-browser-extension.143920/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-03T20:48:20+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
       "id": "5635ac02c552322c631c",
@@ -7653,20 +7836,6 @@
       "first_seen": "2026-12-03T18:56:10.033802+00:00"
     },
     {
-      "id": "9e915dd2e46b9ad1bcb9",
-      "title": "Cybersecurity scientists are sounding the alarm ahead of Chat Control vote",
-      "summary": "Hacker News discussion · 1 comments · linked site: digitalcourage.social",
-      "url": "https://news.ycombinator.com/item?id=50715641",
-      "source": "Hacker News — Cybersecurity",
-      "source_id": "d39cd672fa0c156e",
-      "type": "Community",
-      "date": "2026-12-01T14:44:12+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-03T18:51:25.284896+00:00"
-    },
-    {
       "id": "94806014317b70f64fd1",
       "title": "Cybersecurity scientists are sounding the alarm ahead of Chat Control vote",
       "summary": "Article URL: https://digitalcourage.social/@echo_pbreyer/117711362844005829 Comments URL: https://news.ycombinator.com/item?id=50715641 Points: 3 # Comments: 1",
@@ -9653,20 +9822,6 @@
         "General"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
-    },
-    {
-      "id": "2926a491157201ec20ff",
-      "title": "What are faster alternatives to Cloudflare's security verification? [closed]",
-      "summary": "Why do so many sites use Cloudflare's slow security verification, which takes a handful of seconds to complete? Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you",
-      "url": "https://security.stackexchange.com/questions/287479/what-are-faster-alternatives-to-cloudflares-security-verification",
-      "source": "Information Security Stack Exchange",
-      "source_id": "c8850c3045e7a8f4",
-      "type": "Community",
-      "date": "2026-11-22T19:49:45+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-03T18:10:28.647642+00:00"
     }
   ],
   "trending": [
@@ -9749,17 +9904,6 @@
       "latest": "2026-12-04T22:20:20+00:00"
     },
     {
-      "id": "4434dbee248406a3",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "mentions": 2,
-      "source_count": 2,
-      "sources": [
-        "BleepingComputer",
-        "MalwareTips Forums"
-      ],
-      "latest": "2026-12-05T15:40:44+00:00"
-    },
-    {
       "id": "bedc57d394f7404d",
       "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
       "mentions": 2,
@@ -9769,6 +9913,17 @@
         "Lemmy — BlueTeamSec"
       ],
       "latest": "2026-12-06T08:38:05+00:00"
+    },
+    {
+      "id": "4434dbee248406a3",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "mentions": 2,
+      "source_count": 2,
+      "sources": [
+        "BleepingComputer",
+        "MalwareTips Forums"
+      ],
+      "latest": "2026-12-06T22:50:31+00:00"
     }
   ],
   "trend_window_hours": 96,
@@ -9781,16 +9936,16 @@
       "url": "https://www.bleepingcomputer.com/feed/",
       "status": "ok",
       "health": "healthy",
-      "count": 35,
-      "latest_article": "2026-12-06T15:13:25+00:00",
+      "count": 39,
+      "latest_article": "2026-12-06T21:27:55+00:00",
       "entries_seen": 15,
       "rejected_entries": 0,
       "fetched_items": 15,
       "accepted_items": 15,
-      "new_items": 1,
+      "new_items": 4,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -9809,8 +9964,8 @@
       "accepted_items": 1,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -9829,8 +9984,8 @@
       "accepted_items": 35,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -9840,17 +9995,17 @@
       "type": "Advisory",
       "url": "https://www.cisecurity.org/feed/advisories",
       "status": "ok",
-      "health": "quiet",
-      "count": 3,
-      "latest_article": "2026-11-26T16:40:54+00:00",
+      "health": "healthy",
+      "count": 4,
+      "latest_article": "2026-12-06T21:18:44+00:00",
       "entries_seen": 35,
       "rejected_entries": 0,
       "fetched_items": 35,
-      "accepted_items": 3,
-      "new_items": 0,
+      "accepted_items": 4,
+      "new_items": 1,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -9861,16 +10016,16 @@
       "url": "https://security.stackexchange.com/feeds",
       "status": "ok",
       "health": "quiet",
-      "count": 7,
+      "count": 6,
       "latest_article": "2026-12-03T11:13:51+00:00",
       "entries_seen": 30,
       "rejected_entries": 0,
       "fetched_items": 30,
-      "accepted_items": 7,
+      "accepted_items": 6,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -9889,8 +10044,8 @@
       "accepted_items": 18,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -9901,16 +10056,16 @@
       "url": "https://malwaretips.com/forums/-/index.rss",
       "status": "ok",
       "health": "healthy",
-      "count": 90,
-      "latest_article": "2026-12-06T16:58:09+00:00",
+      "count": 93,
+      "latest_article": "2026-12-06T23:02:59+00:00",
       "entries_seen": 20,
       "rejected_entries": 0,
       "fetched_items": 20,
       "accepted_items": 20,
-      "new_items": 4,
+      "new_items": 3,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -9921,16 +10076,16 @@
       "url": "https://www.wilderssecurity.com/forums/-/index.rss",
       "status": "ok",
       "health": "healthy",
-      "count": 86,
-      "latest_article": "2026-12-06T17:10:58+00:00",
+      "count": 88,
+      "latest_article": "2026-12-06T22:22:38+00:00",
       "entries_seen": 25,
       "rejected_entries": 0,
       "fetched_items": 25,
       "accepted_items": 25,
-      "new_items": 3,
+      "new_items": 2,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -9943,16 +10098,16 @@
       "health": "healthy",
       "count": 26,
       "latest_article": "2026-12-05T06:44:01+00:00",
-      "fetch_method": "hn_algolia_fallback",
-      "entries_seen": 35,
+      "entries_seen": 20,
       "rejected_entries": 0,
-      "fetched_items": 35,
-      "accepted_items": 35,
+      "fetched_items": 20,
+      "accepted_items": 20,
       "new_items": 0,
-      "duplicate_items": 34,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
-      "consecutive_failures": 0
+      "duplicate_items": 0,
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
     },
     {
       "id": "99eb12b5c07fca24",
@@ -9969,8 +10124,8 @@
       "accepted_items": 0,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -9987,10 +10142,10 @@
       "rejected_entries": 0,
       "fetched_items": 20,
       "accepted_items": 19,
-      "new_items": 18,
+      "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10007,10 +10162,10 @@
       "rejected_entries": 0,
       "fetched_items": 20,
       "accepted_items": 20,
-      "new_items": 1,
+      "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10020,7 +10175,7 @@
       "type": "Community",
       "url": "https://community.zeek.org/latest.rss",
       "status": "ok",
-      "health": "healthy",
+      "health": "quiet",
       "count": 5,
       "latest_article": "2026-12-03T23:19:43+00:00",
       "entries_seen": 30,
@@ -10029,8 +10184,8 @@
       "accepted_items": 5,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10049,8 +10204,8 @@
       "accepted_items": 7,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10069,8 +10224,8 @@
       "accepted_items": 1,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10089,8 +10244,8 @@
       "accepted_items": 1,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10101,16 +10256,16 @@
       "url": "https://seclists.org/rss/oss-sec.rss",
       "status": "ok",
       "health": "healthy",
-      "count": 33,
-      "latest_article": "2026-12-06T14:12:41+00:00",
+      "count": 34,
+      "latest_article": "2026-12-06T21:46:30+00:00",
       "entries_seen": 15,
       "rejected_entries": 0,
       "fetched_items": 15,
       "accepted_items": 15,
       "new_items": 1,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10129,8 +10284,8 @@
       "accepted_items": 14,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10149,8 +10304,8 @@
       "accepted_items": 15,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10169,8 +10324,8 @@
       "accepted_items": 5,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10189,8 +10344,8 @@
       "accepted_items": 35,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10209,8 +10364,8 @@
       "accepted_items": 10,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10229,8 +10384,8 @@
       "accepted_items": 35,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10247,10 +10402,10 @@
       "rejected_entries": 0,
       "fetched_items": 10,
       "accepted_items": 10,
-      "new_items": 1,
+      "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10269,8 +10424,8 @@
       "accepted_items": 15,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10289,8 +10444,8 @@
       "accepted_items": 7,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10309,8 +10464,8 @@
       "accepted_items": 1,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10329,8 +10484,8 @@
       "accepted_items": 0,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10349,8 +10504,8 @@
       "accepted_items": 0,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10360,7 +10515,7 @@
       "type": "Research",
       "url": "https://blog.talosintelligence.com/rss/",
       "status": "ok",
-      "health": "healthy",
+      "health": "quiet",
       "count": 6,
       "latest_article": "2026-12-03T19:00:00+00:00",
       "entries_seen": 15,
@@ -10369,8 +10524,8 @@
       "accepted_items": 6,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10380,7 +10535,7 @@
       "type": "Research",
       "url": "https://unit42.paloaltonetworks.com/feed/",
       "status": "ok",
-      "health": "healthy",
+      "health": "quiet",
       "count": 9,
       "latest_article": "2026-12-03T23:00:13+00:00",
       "entries_seen": 15,
@@ -10389,8 +10544,8 @@
       "accepted_items": 9,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10409,8 +10564,8 @@
       "accepted_items": 0,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -10421,21 +10576,21 @@
       "url": "https://isc.sans.edu/rssfeed.xml",
       "status": "ok",
       "health": "healthy",
-      "count": 12,
-      "latest_article": "2026-12-04T17:26:31+00:00",
+      "count": 13,
+      "latest_article": "2026-12-06T21:21:01+00:00",
       "entries_seen": 10,
       "rejected_entries": 0,
       "fetched_items": 10,
       "accepted_items": 10,
-      "new_items": 0,
+      "new_items": 1,
       "duplicate_items": 0,
-      "last_checked": "2026-12-06T17:11:52.420364+00:00",
-      "last_success": "2026-12-06T17:11:52.420364+00:00",
+      "last_checked": "2026-12-06T23:24:57.527091+00:00",
+      "last_success": "2026-12-06T23:24:57.527091+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     }
   ],
-  "checked": "2026-12-06T17:11:52.420364+00:00",
+  "checked": "2026-12-06T23:24:57.527091+00:00",
   "refreshing": false,
   "retention_days": 14,
   "max_articles_per_source": 250
