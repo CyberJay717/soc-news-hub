@@ -9,7 +9,7 @@ This edition preserves the original Phase 1.7 interface: synthwave/retro-80s des
 ## Architecture
 
 - `site/index.html`: original Neon Frequency dashboard with GitHub Pages-compatible feed calls and profile backup controls.
-- `sources.json`: shared public RSS/Atom source list (33 configured sources: 15 community, 8 news, 4 advisory, 6 research; original 19 source identities preserved). Stable source IDs preserved.
+- `sources.json`: shared public RSS/Atom source list (34 configured sources: 15 community, 8 news, 4 advisory, 7 research; original 19 source identities preserved). Stable source IDs preserved.
 - `scripts/feedlib.py`: original Phase 1.7 feed parser, topic categorization, hostname safety and headline trend grouping (96-hour multi-source trends).
 - `scripts/build_feed.py`: GitHub Actions snapshot generator with 14-day retention, up to 250 items **per source**, outage retention and URL deduplication.
 - `site/data/feed.json`: generated, published feed snapshot. GitHub Actions commits this file to retain the rolling archive across workflow runs.
@@ -104,3 +104,7 @@ Run `python scripts/audit_professional_sources.py` for read-only live source hea
 ## Source Monitor 2.0
 
 The existing Source Monitor can now display observed seven-day collection success rates, per-source parser/retention counters, and persistent maintenance warnings. Quiet or empty research publishers remain informational. GitHub Actions displays a short maintenance summary after every scheduled feed build. This changes no article ranking, filters, personal browser settings, or source visibility. See [Source Monitor documentation](docs/SOURCE_MONITOR.md) for thresholds, data handling, and operational limitations.
+
+## Huntress Cybersecurity Blog
+
+The public Huntress Cybersecurity Blog RSS feed (`https://www.huntress.com/blog/rss.xml`) has been added to the **Research** channel. The existing News, Advisory, and Community channels are unchanged. The GitHub Actions professional-source audit validates its live RSS parsing and displays the fetch status in the job summary before production acceptance.

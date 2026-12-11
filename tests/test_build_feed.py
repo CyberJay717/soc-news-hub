@@ -29,18 +29,25 @@ def item(s,ident,age_hours=2,url=None,dated=True):
 class PageCollectorTests(unittest.TestCase):
     def test_real_config_stable_source_ids(self):
         values=b.load_sources()
-        self.assertEqual(len(values),33)
+        self.assertEqual(len(values),34)
         self.assertEqual(sum(s['type']=='Community' for s in values),15)
         self.assertTrue(all(len(s['id'])==16 for s in values))
 
     def test_professional_source_expansion_and_stable_existing_ids(self):
         values=b.load_sources()
         counts={kind:sum(s['type']==kind for s in values) for kind in ('News','Advisory','Community','Research')}
-        self.assertEqual(counts, {'News':8,'Advisory':4,'Community':15,'Research':6})
+        self.assertEqual(counts, {'News':8,'Advisory':4,'Community':15,'Research':7})
         self.assertEqual(values[0]['id'],'9676afaed1a7332b')
         self.assertEqual(values[8]['id'],'d39cd672fa0c156e')
         self.assertEqual(values[18]['id'],'806000d03d7d1410')
-        self.assertEqual(len({s['id'] for s in values}),33)
+        self.assertEqual(len({s['id'] for s in values}),34)
+
+    def test_huntress_cybersecurity_blog_configured(self):
+        sources=b.load_sources()
+        huntress=next(s for s in sources if s['name']=='Huntress Cybersecurity Blog')
+        self.assertEqual(huntress['type'],'Research')
+        self.assertEqual(huntress['url'],'https://www.huntress.com/blog/rss.xml')
+        self.assertEqual(huntress['id'],'d90e44ad7d8b72b4')
 
     def test_research_source_records_and_nav(self):
         source=feedlib.normalize_source({'name':'Independent Research','type':'Research','url':'https://example.org/research.xml'})
