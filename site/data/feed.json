@@ -1,6 +1,952 @@
 {
   "items": [
     {
+      "id": "27cfde4861c8d462106e",
+      "title": "AdGuard Home users feedback!",
+      "summary": "A couple of months ago, I switched from NextDNS to Adguard Home. Overall, I have been really happy with it, although I did have to do some tinkering to make it work with Android devices. It's a very polished app and offers almost the same features as NextDNS, but is sel",
+      "url": "https://malwaretips.com/threads/adguard-home-users-feedback.141511/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T13:50:02+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "5d124cd59b0c880b1f63",
+      "title": "Avast official forum was shut down",
+      "summary": "",
+      "url": "https://malwaretips.com/threads/avast-official-forum-was-shut-down.149413/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T13:44:14+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "dc53182911bb25acda2a",
+      "title": "intel TDT",
+      "summary": "hi, please may i ask can someone help me to understand what this is ? Intel TDT please, and what security software supports it ? thank you",
+      "url": "https://malwaretips.com/threads/intel-tdt.131922/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T13:14:54+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "c4a7565d7c426af8ed11",
+      "title": "Microsoft Security Scan Triggered Major Azure Outage",
+      "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-18T12:53:57+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "0f30930087094502cfee",
+      "title": "Introducing RxCloud CyberLab",
+      "summary": "RxCloud CyberLab Website RxCloud CyberLab Spoiler: Preview The first 100% free &... Read more",
+      "url": "https://malwaretips.com/threads/introducing-rxcloud-cyberlab.137466/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T12:35:46+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "add5fac9c0c7c00e2845",
+      "title": "AdGuard for Android - Stable Updates Thread",
+      "summary": "Reworked and faster DNS filtering Better smart TV compatibility Improved connection stability Click to expand... Meet AdGuard v3.4 for Android, it’s time for it to see the world! Having tested two betas, we feel confident to present this version to a wider audience. Spr",
+      "url": "https://malwaretips.com/threads/adguard-for-android-stable-updates-thread.123818/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T12:31:09+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "3a142cd1c99b70ec0b0b",
+      "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
+      "summary": "What happened ​ On November 19, 2026, 1Password began investigating indications that an attacker gained access to an employee’s corporate GitHub account. The actor used the account to access source code and push malicious code to backend services, which downloaded admin",
+      "url": "https://malwaretips.com/threads/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe.149082/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T12:30:09+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-18T00:46:01.864854+00:00"
+    },
+    {
+      "id": "7e9c6ab3f568a80868af",
+      "title": "AdGuard Browser Extension - Stable Updates Thread",
+      "summary": "We have released significant update of Adguard browser extensions for Chrome, Opera, Firefox and Yandex.Browser. At first sight the list of changes seems not very large: Improved integration with Adguard for... Read more",
+      "url": "https://malwaretips.com/threads/adguard-browser-extension-stable-updates-thread.111171/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T12:29:25+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-11T13:17:47.672074+00:00"
+    },
+    {
+      "id": "50ac31267ddbb56ae2bd",
+      "title": "VMware Workstation Pro 26H1 / 26H2",
+      "summary": "VMware Workstation Pro is now free for commercial, educational, and personal use. You no longer require a license key. Click to expand... VMware Workstation Pro 26H1 | 14 MAY 2026 | Build 25388281 What's New​ VMware Workstation Pro 26H1 contains security and bug fixes. ",
+      "url": "https://malwaretips.com/threads/vmware-workstation-pro-26h1-26h2.141362/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T12:25:50+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "f19253e37bb2668bdfa8",
+      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+      "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek",
+      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-18T12:20:42+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "dbcc29fd6cd8e7c42108",
+      "title": "Bandizip - Updates Thread",
+      "summary": "v7.0 Mar 3, 2020 New license system Many new features and modifications Visit Bandizip 7.0 History for details. Download: Latest setup file: V 7.0 - March 03, 2020 Previous version: V 6.26 Portable: 32/64Bit Windows... Click to expand... Read more",
+      "url": "https://malwaretips.com/threads/bandizip-updates-thread.98839/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T12:19:54+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-11T13:17:47.672074+00:00"
+    },
+    {
+      "id": "00f95e01a5c740099079",
+      "title": "Floorp Browser from Japan",
+      "summary": "Has anyone tried this Firefox-based browser developed in Japan? I just recently installed the available Flatpak in Linux openSUSE, and it's running fine so far. The Compact toolbar option is available, and I've also installed the uBlockO Addon. Github Floorp project rep",
+      "url": "https://malwaretips.com/threads/floorp-browser-from-japan.124272/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T12:17:27+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00",
+      "trend_id": "edc2cd1c80c60ee4",
+      "trend_sources": 2,
+      "trend_mentions": 2
+    },
+    {
+      "id": "3039e831c1d1ce4244d7",
+      "title": "Happy Holidays to all; please take the moment to call or spend time with your love ones or friends you haven't talked to in a while.",
+      "summary": "As you never know when the last time you talked to them might have been the last time. For those who are taking care of loves ones that are in Hospice or similar situation please I beg you, pay attention to the day when your love one suddenly feels perfectly fine and li",
+      "url": "https://malwaretips.com/threads/happy-holidays-to-all-please-take-the-moment-to-call-or-spend-time-with-your-love-ones-or-friends-you-havent-talked-to-in-a-while.149408/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T12:16:35+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-17T21:16:14.768234+00:00"
+    },
+    {
+      "id": "14de4ba2247d36362682",
+      "title": "Zen Browser Updates",
+      "summary": "Zen Browser (Firefox fork) was updates to 1.11.4b Changelog: New Features​ Updated to firefox 137.0.2 Enabled automatic picture-in-picture by default (media.videocontrols.picture-in-picture.enable-when-switching-tabs.enabled in about:config) Enabled bottom rounded... Cl",
+      "url": "https://malwaretips.com/threads/zen-browser-updates.135571/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T12:14:32+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "f73f3126c7b15abadde7",
+      "title": "Cracks in the Armor: Inside the WhiteArmor Ransomware Affiliate Panel",
+      "summary": "submitted by digicat to blueteamsec 4 points | 0 comments https://www.cloudsek.com/blog/whitearmor-ransomware-affiliate-panel-inside-extortion-operations",
+      "url": "https://infosec.pub/post/56371806",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T12:12:03+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "da30b071efa4c648eb1e",
+      "title": "Work-On-Behalf: Reverse Engineering an Undocumented Windows Kernel Mechanism",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://rootkit.zone/papers/work-on-behalf/",
+      "url": "https://infosec.pub/post/56371805",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T12:10:58+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "d44ea17dce7e8a0208ff",
+      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+      "url": "https://infosec.pub/post/56371642",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T12:05:14+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "e2f869bfdf1066387e3a",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM ",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-18T12:02:23+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "eb7f16767ce13293073b",
+      "title": "Pushan: Trace-Free Deobfuscation of Virtualization-Obfuscated Binaries",
+      "summary": "submitted by digicat to blueteamsec 3 points | 0 comments https://arxiv.org/abs/2603.18355",
+      "url": "https://infosec.pub/post/56371426",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T12:00:57+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "5e55b2b402a59e0b84d7",
+      "title": "Linking a Russian-Speaking ARTEX Operator To Targeted Swiss Critical Infrastructure Attacks",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://securityjoes.com/blog/linking-a-russian-speaking-artex-operator-to-targeted-swiss-critical-infrastructure-attacks",
+      "url": "https://infosec.pub/post/56371319",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T11:56:29+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "1d084fcca1eefd655132",
+      "title": "Russian National Sentenced to Over 8 Years in Federal Prison for Cyberattacks on Oil and Gas Infrastructure, Fraud and ID Theft",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas",
+      "url": "https://infosec.pub/post/56370959",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T11:51:13+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "3d2aac2d26c289a93918",
+      "title": "Akvan: An AI Worm with no Off Switch — and No Clear Way to Find One",
+      "summary": "submitted by digicat to blueteamsec 3 points | 0 comments https://akvan.eu/",
+      "url": "https://infosec.pub/post/56370956",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T11:50:21+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "b691704d0dc91a02cfb8",
+      "title": "DoYourClone v3.3 - lifetime free",
+      "summary": "DoYourClone is Windows disk cloning and backup software used to migrate data, upgrade from an HDD to an SSD without data loss, create bootable backups, and recover files from crashed PCs in WinPE mode. Key Capabilities – HDD-to-SSD Upgrades: Clone an existing hard drive",
+      "url": "https://malwaretips.com/threads/doyourclone-v3-3-lifetime-free.149417/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T11:48:37+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "4df897c423312e1f2724",
+      "title": "WonderFox Christmas Giveaway 2026 - 5 free software gifts",
+      "summary": "Make this Christmas extra special with RecoveryFox! We're giving away 5 FREE software gifts worth over $200 in total. Enjoy two rounds of Christmas surprises, featuring different software gifts each round. Choose your favorite, enter your email, and claim your FREE gift",
+      "url": "https://malwaretips.com/threads/wonderfox-christmas-giveaway-2026-5-free-software-gifts.149416/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T11:45:22+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "1f60c21cd07024a42bf1",
+      "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
+      "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
+      "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-18T11:45:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "4c647a66301794275a3e",
+      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-18T11:41:57+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "8712fc9b5097ee75187e",
+      "title": "EtherSnake Backdoor Can Survive Microsoft’s NemesIIS Patch",
+      "summary": "submitted by digicat to blueteamsec 3 points | 0 comments https://any.run/cybersecurity-blog/nemesiis-ethersnake-backdoor/",
+      "url": "https://infosec.pub/post/56370819",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T11:40:51+00:00",
+      "topics": [
+        "Malware",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "c1c01ba713a54a3dbbd7",
+      "title": "VMWare Security Advisories, Certifications & Guides",
+      "summary": "VMSA-2013-0006 VMware security updates for vCenter Server VMware Security Advisory Advisory ID: VMSA-2013-0006 Synopsis: VMware security updates for vCenter Server Issue date: 2013-04-25 Updated on: 2013-04-25 (initial advisory) CVE numbers: CVE-2013-3107, CVE-2013-3079",
+      "url": "https://www.wilderssecurity.com/threads/vmware-security-advisories-certifications-guides.346094/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-18T11:39:56+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-17T21:16:14.768234+00:00"
+    },
+    {
+      "id": "cb57190e450eb21350b6",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, an",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-18T11:37:38+00:00",
+      "topics": [
+        "Malware",
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "033448cc4671b8b69384",
+      "title": "NoVirusThanks OSArmor: An Additional Layer of Defense",
+      "summary": "We've released a new experimental security tool: NoVirusThanks OSArmor View attachment 259524 Monitor and block suspicious processes behaviors to prevent infections by malware, ransomware, and other threats. This security application analyzes parent processes and preven",
+      "url": "https://www.wilderssecurity.com/threads/novirusthanks-osarmor-an-additional-layer-of-defense.398859/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-18T11:36:33+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-16T12:30:15.770268+00:00"
+    },
+    {
+      "id": "a830c3f93ed00eefe8d6",
+      "title": "NoVirusThanks OSArmor",
+      "summary": "Spoiler: Screenshots ... Read more",
+      "url": "https://malwaretips.com/threads/novirusthanks-osarmor.78195/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T11:35:31+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "6f3e00a8afd810386b4a",
+      "title": "Hasleo Backup Suite Professional for free",
+      "summary": "Hasleo Backup Suite Pro is a backup and restore software for Windows, which embeds backup, restore and cloning features. It is designed for Windows users and is compatible with both Windows PCs and Servers, natively supporting X86/X64 and ARM64 to enhance performance wh",
+      "url": "https://malwaretips.com/threads/hasleo-backup-suite-professional-for-free.149389/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T11:29:15+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-16T21:46:07.501053+00:00"
+    },
+    {
+      "id": "67b98590fecc323c5cd6",
+      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+      "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
+      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "source": "The Record",
+      "source_id": "295885ae8782cf81",
+      "type": "News",
+      "date": "2026-12-18T11:26:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "996d82ffc6b3c08ab9a4",
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most we",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-18T11:25:19+00:00",
+      "topics": [
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "656c971fe89b7c91ef19",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-18T11:24:48+00:00",
+      "topics": [
+        "Phishing",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "6c702bdbf28287522d36",
+      "title": "Desktops Show Off!",
+      "summary": "How does your Desktop look today?",
+      "url": "https://malwaretips.com/threads/desktops-show-off.70/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T11:23:21+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-06T23:24:57.527091+00:00"
+    },
+    {
+      "id": "f0df4ba0410b5105755b",
+      "title": "enaph's mobile config",
+      "summary": "My mobile config for 2023.",
+      "url": "https://malwaretips.com/threads/enaphs-mobile-config.111721/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T11:16:38+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "7128712058b7c00f0252",
+      "title": "Internet Crime Complaint Center (IC3) | North Korean TraderTraitor Operated Fictitious Company \"CITA Lab\" to Target Blockchain and Cryptocurrency Company DevOps Employees",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://www.ic3.gov/PSA/2026/PSA261217",
+      "url": "https://infosec.pub/post/56370286",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T11:14:31+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "3ab288ab6b22f48ae6a5",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-18T11:13:35+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "e58fbd52fe02119e0c78",
+      "title": "NemesIIS by the numbers: 26 million exploitation attempts in 7 days",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
+      "url": "https://infosec.pub/post/56370283",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T11:11:31+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "77f6f103dbfab0ddac84",
+      "title": "AI data centers are swallowing the world's memory and storage supply",
+      "summary": "By Luke James 03 Oct 2025 Once-cheap SSDs, DRAM, and HDD prices are climbing fast as AI demand and constrained supply converge to create the tightest market in years. Click to expand...",
+      "url": "https://www.wilderssecurity.com/threads/ai-data-centers-are-swallowing-the-worlds-memory-and-storage-supply.458156/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-18T11:10:08+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "2d6065cb6cd064fc1c2e",
+      "title": "What does your setup look like?",
+      "summary": "Hello friends! Pretty curious today. What does your PC/laptop setup look-like? I'm not asking about your security configuration, but rather what that special relaxing place looks like. Where do you game/relax/work? Here's my setup:",
+      "url": "https://malwaretips.com/threads/what-does-your-setup-look-like.142371/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T11:08:56+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-11T03:32:16.271878+00:00"
+    },
+    {
+      "id": "42514c8070c12bfb6371",
+      "title": "enaph's PC Security Config",
+      "summary": "enaph's PC Security Config · Setup v7 Updated Oct 4, 2026 My current setup Operating system: Windows 11 OS version and support details: 25H2 Real-time protection: Microsoft Windows Defender + CyberLock File and photo backups: OneDrive... Read more",
+      "url": "https://malwaretips.com/threads/enaphs-pc-security-config.143694/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-18T11:07:42+00:00",
+      "topics": [
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "2d5e04dd918357aeb66a",
+      "title": "Meet LOLA: The AI Agent That Ran Storm-3358’s ARTEX-Driven Bank Intrusions",
+      "summary": "submitted by digicat to blueteamsec 3 points | 0 comments https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions",
+      "url": "https://infosec.pub/post/56369478",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T11:06:58+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "6ef3eae78fa818d64382",
+      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+      "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-18T11:04:15+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "2a90a1bb4d1f0b5dc48e",
+      "title": "Recovers traces of Chrome incognito browsing from memory after the incognito window is closed, and after Chrome has fully exited.",
+      "summary": "submitted by digicat to blueteamsec 3 points | 1 comments https://github.com/inversecos/incognito2timeline",
+      "url": "https://infosec.pub/post/56369369",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T11:01:53+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "1b2a1c6a7ea0b7e0d812",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "summary": "Comments",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-12-18T10:58:13+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "b801518191f9e7db2e9f",
+      "title": "Wallix Bastion Remote Code Execution",
+      "summary": "submitted by digicat to blueteamsec 3 points | 0 comments https://www.synacktiv.com/advisories/wallix-bastion-remote-code-execution",
+      "url": "https://infosec.pub/post/56369263",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T10:55:27+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "e8be3d461f2660ba3d40",
+      "title": "Avast forum shuts down, queries etc directed to reddit.",
+      "summary": "https://community.avast.com The Avast official forum was shut down overnight. It is a complete slap in the face to users. Back in the day, it used to be a perfectly functional and well-organized forum where you could always find what you needed. Then they completely rui",
+      "url": "https://www.wilderssecurity.com/threads/avast-forum-shuts-down-queries-etc-directed-to-reddit.461599/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-18T10:31:58+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "865022c9b1cfa090d976",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-18T10:20:40+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "b60922a0fe9d493e0b81",
+      "title": "CAPHound: Entra ID Conditional Access policies in BloodHound",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://www.mnemonic.io/resources/blog/caphound-entra-id-conditional-access-policies-in-bloodhound/",
+      "url": "https://infosec.pub/post/56367617",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T10:10:27+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "eb6acc2119b0535a4c12",
+      "title": "CAPHound: Export Entra ID Conditional Access policies from roadrecon to BloodHound OpenGraph",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://github.com/chryzsh/CAPHound",
+      "url": "https://infosec.pub/post/56367616",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T10:09:59+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "f7eb418a316bb134ff1c",
+      "title": "chicane: Ultra-fast active-defense edge proxy written in Go that diverts autonomous offensive agents off the racing line into canary decoys, pagination detours etc.",
+      "summary": "submitted by digicat to blueteamsec 3 points | 0 comments https://github.com/manifold-security/chicane",
+      "url": "https://infosec.pub/post/56367614",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T10:09:44+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "82be3351bd009bb8db2c",
+      "title": "SonicWall SMA 1000 Series Management API Authentication Bypass Vulnerability",
+      "summary": "submitted by digicat to blueteamsec 2 points | 0 comments https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+      "url": "https://infosec.pub/post/56367609",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T10:08:29+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "ed4dfe873dfffc3e16b5",
+      "title": "Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors",
+      "summary": "submitted by digicat to blueteamsec 6 points | 0 comments https://www.iru.com/blog/randapp-iranian-espionage-campaign",
+      "url": "https://infosec.pub/post/56367606",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-18T10:07:47+00:00",
+      "topics": [
+        "Malware",
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "8b15dfd11a0e8d0385be",
+      "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+      "summary": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
+      "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-18T09:30:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "583ff046541e6cf0e4ee",
+      "title": "Fort Firewall",
+      "summary": "Fort [1] is a simple firewall for Windows 7+. Features: - Filter by network addresses, application groups - Application group speed limits - Stores hourly, daily, monthly and yearly statistics - Graphical display of bandwidth - No alert popups - Based on Windows Filteri",
+      "url": "https://www.wilderssecurity.com/threads/fort-firewall.414325/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-18T09:24:26+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-05T18:02:26.022221+00:00"
+    },
+    {
+      "id": "5f81741c3bea0251079d",
+      "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+      "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+      "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+      "source": "The Record",
+      "source_id": "295885ae8782cf81",
+      "type": "News",
+      "date": "2026-12-18T09:17:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "099892b0aa68e0c12493",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-18T09:16:32+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "9ce7a98010c02935f803",
+      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-18T09:12:30+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "c87ef3d3f0a67ae7fddb",
+      "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+      "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+      "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+      "source": "The Record",
+      "source_id": "295885ae8782cf81",
+      "type": "News",
+      "date": "2026-12-18T09:10:00+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "8421ffae98b32b4607d2",
+      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+      "source": "SecurityWeek",
+      "source_id": "3f95918a26d6e5c6",
+      "type": "News",
+      "date": "2026-12-18T09:06:31+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "1f09d8136db6f0534142",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploi",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-18T08:56:08+00:00",
+      "topics": [
+        "Phishing",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "c7409eba326a4db3a520",
+      "title": "Diceware & passphrase security question about the vocabolary",
+      "summary": "Hi everyone, I'd like to ask you something. I've been reading a bit about creating passphrases and the Diceware word list. While searching online, I came across the original Diceware word list, but I also found other, much larger word lists. My question is: Is the origi",
+      "url": "https://www.wilderssecurity.com/threads/diceware-passphrase-security-question-about-the-vocabolary.461598/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-18T08:53:55+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "75239d175b7e493f5714",
+      "title": "1Password links November security breach to fake job interview",
+      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-18T08:13:51+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "eff06f6439f262d72527",
+      "title": "The Code Is Already Copied Everywhere’: The AI Hacking Tool Causing Havoc Around the World",
+      "summary": "ARTEX, an open source framework that makes it easy for AI agents to hack companies at superspeed, is causing havoc. People using the tool appear to include Chinese hackers breaking into targets for espionage, and financially-motivated hackers too. Earlier this month, th",
+      "url": "https://www.wilderssecurity.com/threads/the-code-is-already-copied-everywhere-the-ai-hacking-tool-causing-havoc-around-the-world.461369/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-18T08:07:48+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "c03c9cbb1ac7cb22b213",
+      "title": "ObfusCache: Fast and Secure LLC Caches via Spatial Windows",
+      "summary": "Abstract. We propose a generic technique, ObfusCache, to de-correlate cache activity from secret-dependent operations in secure randomized last-level caches (LLCs) within configurable spatial windows. We reduce the side-channel-observable spatial granularity to the orde",
+      "url": "https://gruss.cc/files/obfuscache.pdf",
+      "source": "Lobsters — Security",
+      "source_id": "ed24c6bd27df75e3",
+      "type": "Community",
+      "date": "2026-12-18T08:01:08+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
       "id": "700339701500742b0cab",
       "title": "Multron Download Manager – fast modern download manager for Windows, macOS and Linux (videos, torrents, browser extension)",
       "summary": "Hi everyone, We're a small team of two developers, winball501 and iemirakman, and we'd like to share the app we've been building: Multron Download Manager . It's a fast, modern download manager for direct links, videos from 1,800+ sites, cloud-drive files and torrents, ",
@@ -29,6 +975,34 @@
       "first_seen": "2026-12-18T06:38:25.006367+00:00"
     },
     {
+      "id": "f949dd96ea20b668643c",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found n",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-18T06:04:58+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "3eb773de5fc9780ef028",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a l",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "source": "The Hacker News",
+      "source_id": "6ebfe03c7f39a4b5",
+      "type": "News",
+      "date": "2026-12-18T06:00:54+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
       "id": "d5882595642d9c409689",
       "title": "DNS Providers for Home Users – Still Cloudflare/Quad9, or Did NextDNS/Control D Finally Win?",
       "summary": "Hey MalwareTips community, With ISPs logging everything, DoH/DoT now default in Windows 11/Edge/Chrome/Firefox, and encrypted DNS queries jumping 380% this year alone (Cloudflare Radar), the DNS wars are hotter than ever. Your router or PC’s DNS choice is now one of the",
@@ -41,20 +1015,6 @@
         "Malware"
       ],
       "first_seen": "2026-12-11T03:32:16.271878+00:00"
-    },
-    {
-      "id": "3a142cd1c99b70ec0b0b",
-      "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
-      "summary": "What happened ​ On November 19, 2026, 1Password began investigating indications that an attacker gained access to an employee’s corporate GitHub account. The actor used the account to access source code and push malicious code to backend services, which downloaded admin",
-      "url": "https://malwaretips.com/threads/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe.149082/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-18T05:24:39+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-18T00:46:01.864854+00:00"
     },
     {
       "id": "e14d0157c3d3bedc9437",
@@ -103,8 +1063,8 @@
     },
     {
       "id": "07be4e1965f5cfc926a3",
-      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are l",
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabili",
       "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
       "source": "The Hacker News",
       "source_id": "6ebfe03c7f39a4b5",
@@ -487,20 +1447,6 @@
       "first_seen": "2026-12-18T00:46:01.864854+00:00"
     },
     {
-      "id": "3039e831c1d1ce4244d7",
-      "title": "Happy Holidays to all; please take the moment to call or spend time with your love ones or friends you haven't talked to in a while.",
-      "summary": "As you never know when the last time you talked to them might have been the last time. For those who are taking care of loves ones that are in Hospice or similar situation please I beg you, pay attention to the day when your love one suddenly feels perfectly fine and li",
-      "url": "https://malwaretips.com/threads/happy-holidays-to-all-please-take-the-moment-to-call-or-spend-time-with-your-love-ones-or-friends-you-havent-talked-to-in-a-while.149408/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-17T23:00:07+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-17T21:16:14.768234+00:00"
-    },
-    {
       "id": "433bf06ff4abee73a8b3",
       "title": "Sumatra PDF Updates",
       "summary": "v2.5.2 Released: We've released another small update 2.5.2. In this release we reduced the amount of memory used by comic book files and made few improvements to PDF rendering. Click to expand... http://blog.kowalczyk.info/software/sumatrapdf/free-pdf-reader.html 2 page",
@@ -864,20 +1810,6 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-17T21:16:14.768234+00:00"
-    },
-    {
-      "id": "6f3e00a8afd810386b4a",
-      "title": "Hasleo Backup Suite Professional for free",
-      "summary": "Hasleo Backup Suite Pro is a backup and restore software for Windows, which embeds backup, restore and cloning features. It is designed for Windows users and is compatible with both Windows PCs and Servers, natively supporting X86/X64 and ARM64 to enhance performance wh",
-      "url": "https://malwaretips.com/threads/hasleo-backup-suite-professional-for-free.149389/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-17T20:56:56+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-16T21:46:07.501053+00:00"
     },
     {
       "id": "03f6fab0030b8b47e90d",
@@ -1250,20 +2182,6 @@
         "Malware"
       ],
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
-    },
-    {
-      "id": "c1c01ba713a54a3dbbd7",
-      "title": "VMWare Security Advisories, Certifications & Guides",
-      "summary": "VMSA-2013-0006 VMware security updates for vCenter Server VMware Security Advisory Advisory ID: VMSA-2013-0006 Synopsis: VMware security updates for vCenter Server Issue date: 2013-04-25 Updated on: 2013-04-25 (initial advisory) CVE numbers: CVE-2013-3107, CVE-2013-3079",
-      "url": "https://www.wilderssecurity.com/threads/vmware-security-advisories-certifications-guides.346094/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-17T17:32:47+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-17T21:16:14.768234+00:00"
     },
     {
       "id": "7b96472a8c7785406a2a",
@@ -1649,7 +2567,10 @@
       "topics": [
         "General"
       ],
-      "first_seen": "2026-12-09T21:04:34.913817+00:00"
+      "first_seen": "2026-12-09T21:04:34.913817+00:00",
+      "trend_id": "edc2cd1c80c60ee4",
+      "trend_sources": 2,
+      "trend_mentions": 2
     },
     {
       "id": "9b21d3269250d91c14a7",
@@ -4655,20 +5576,6 @@
       "first_seen": "2026-12-16T12:30:15.770268+00:00"
     },
     {
-      "id": "dbcc29fd6cd8e7c42108",
-      "title": "Bandizip - Updates Thread",
-      "summary": "v7.0 Mar 3, 2020 New license system Many new features and modifications Visit Bandizip 7.0 History for details. Download: Latest setup file: V 7.0 - March 03, 2020 Previous version: V 6.26 Portable: 32/64Bit Windows... Click to expand... Read more",
-      "url": "https://malwaretips.com/threads/bandizip-updates-thread.98839/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-16T11:04:51+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-11T13:17:47.672074+00:00"
-    },
-    {
       "id": "c8cb906df48ebe01e438",
       "title": "An acquisition is an attack surface you paid for",
       "summary": "Every merger is a cybersecurity event. Why M&A due diligence needs to look at target networks the way an attacker does. The post An acquisition is an attack surface you paid for appeared first on CyberScoop .",
@@ -4880,34 +5787,6 @@
         "General"
       ],
       "first_seen": "2026-12-05T18:02:26.022221+00:00"
-    },
-    {
-      "id": "583ff046541e6cf0e4ee",
-      "title": "Fort Firewall",
-      "summary": "Fort [1] is a simple firewall for Windows 7+. Features: - Filter by network addresses, application groups - Application group speed limits - Stores hourly, daily, monthly and yearly statistics - Graphical display of bandwidth - No alert popups - Based on Windows Filteri",
-      "url": "https://www.wilderssecurity.com/threads/fort-firewall.414325/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-16T08:35:03+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-05T18:02:26.022221+00:00"
-    },
-    {
-      "id": "033448cc4671b8b69384",
-      "title": "NoVirusThanks OSArmor: An Additional Layer of Defense",
-      "summary": "We've released a new experimental security tool: NoVirusThanks OSArmor View attachment 259524 Monitor and block suspicious processes behaviors to prevent infections by malware, ransomware, and other threats. This security application analyzes parent processes and preven",
-      "url": "https://www.wilderssecurity.com/threads/novirusthanks-osarmor-an-additional-layer-of-defense.398859/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-16T08:34:04+00:00",
-      "topics": [
-        "Malware"
-      ],
-      "first_seen": "2026-12-16T12:30:15.770268+00:00"
     },
     {
       "id": "58628726faca3a9e1b44",
@@ -8022,20 +8901,6 @@
         "Malware"
       ],
       "first_seen": "2026-12-15T05:12:29.735403+00:00"
-    },
-    {
-      "id": "0f30930087094502cfee",
-      "title": "Introducing RxCloud CyberLab",
-      "summary": "RxCloud CyberLab Website RxCloud CyberLab Spoiler: Preview The first 100% free &... Read more",
-      "url": "https://malwaretips.com/threads/introducing-rxcloud-cyberlab.137466/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-14T20:52:56+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
       "id": "6106e9feaa5f82338b24",
@@ -12977,20 +13842,6 @@
       "first_seen": "2026-12-11T20:56:13.318919+00:00"
     },
     {
-      "id": "7e9c6ab3f568a80868af",
-      "title": "AdGuard Browser Extension - Stable Updates Thread",
-      "summary": "We have released significant update of Adguard browser extensions for Chrome, Opera, Firefox and Yandex.Browser. At first sight the list of changes seems not very large: Improved integration with Adguard for... Read more",
-      "url": "https://malwaretips.com/threads/adguard-browser-extension-stable-updates-thread.111171/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-11T13:56:47+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-11T13:17:47.672074+00:00"
-    },
-    {
       "id": "1c7cfe76f7cfa290b66f",
       "title": "3P Matrix - content firewall with completely renewed interface and extra protections (new version 6)",
       "summary": "NOTE: TO USE DOWNLOAD PROTECTION, GET A FREE VIRUSTOTAL API KEY (A REPUTATION CHECK WITH 70+ ANTIVIRUS ENGINES). 3P Matrix gives you control over third-party traffic with a simple five-level slider. Most privacy and security problems come from third-party scripts and fr",
@@ -14209,20 +15060,6 @@
       "source_id": "81b0f7abff977893",
       "type": "News",
       "date": "2026-12-10T19:38:50+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-11T03:32:16.271878+00:00"
-    },
-    {
-      "id": "2d6065cb6cd064fc1c2e",
-      "title": "What does your setup look like?",
-      "summary": "Hello friends! Pretty curious today. What does your PC/laptop setup look-like? I'm not asking about your security configuration, but rather what that special relaxing place looks like. Where do you game/relax/work? Here's my setup:",
-      "url": "https://malwaretips.com/threads/what-does-your-setup-look-like.142371/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-10T19:29:23+00:00",
       "topics": [
         "General"
       ],
@@ -21340,20 +22177,6 @@
       "first_seen": "2026-12-05T18:02:26.022221+00:00"
     },
     {
-      "id": "6c702bdbf28287522d36",
-      "title": "Desktops Show Off!",
-      "summary": "How does your Desktop look today?",
-      "url": "https://malwaretips.com/threads/desktops-show-off.70/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-06T23:02:59+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-06T23:24:57.527091+00:00"
-    },
-    {
       "id": "6f17c9b270e68b1711c3",
       "title": "CVE-2026-145738: composer-patches vulnerable tmpdir handling",
       "summary": "Posted by Michael Orlitzky on Dec 06 Anyone using PHP's composer with the patches plugin[0] should check on this one. Predictable subdirectories of the system temporary directory (e.g. /tmp) are being used unsafely in two ways: 1. As a temporary download location for re",
@@ -23647,34 +24470,6 @@
       "first_seen": "2026-12-04T18:01:02.132588+00:00"
     },
     {
-      "id": "7ffbeca0789f6f6f2891",
-      "title": "Download Sentinel improved functionality new versions",
-      "summary": "Hi, Download sentinel (open source see GitHub - Kees1958/DownloadSentinel: A Chrome extension which warns users when a risky download is initiated ) version 1.4 is available in the chrome webstore. What is new? I t has a new False Positive reduction filter, which can be",
-      "url": "https://malwaretips.com/threads/download-sentinel-improved-functionality-new-versions.142022/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-04T17:01:38+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "7a99e2190e049d1b200e",
-      "title": "Microsoft Defender disk writes",
-      "summary": "While monitoring disk writes to find out if Brave excessively write to SSD as reported occasionally; I have found that MSD has written more than half a gig in approximately 9 hours! Why would MSD require to write all the amount of data?",
-      "url": "https://malwaretips.com/threads/microsoft-defender-disk-writes.149024/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-04T16:52:32+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-03T18:10:28.647642+00:00"
-    },
-    {
       "id": "18467fd4966b4bd62521",
       "title": "Cybersecurity for Web Apps in 2027",
       "summary": "Article URL: https://www.speedshop.co/blog/cybersecurity-and-ai/ Comments URL: https://news.ycombinator.com/item?id=50763306 Points: 2 # Comments: 0",
@@ -23801,20 +24596,6 @@
       "first_seen": "2026-12-04T18:01:02.132588+00:00"
     },
     {
-      "id": "2987cabc4a47df182fe8",
-      "title": "Malwarebytes Updates Thread",
-      "summary": "Malwarebytes is a high performance anti-malware application that thoroughly removes even the most advanced malware and spyware. Malwarebytes version 4.xx brings comprehensive protection against today’s threat landscape so that you can finally replace... Click to expand.",
-      "url": "https://malwaretips.com/threads/malwarebytes-updates-thread.110390/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-04T15:27:34+00:00",
-      "topics": [
-        "Malware"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
       "id": "ec73e4b1f1dc8287739d",
       "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
       "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilitie",
@@ -23885,21 +24666,6 @@
       "first_seen": "2026-12-03T18:10:28.647642+00:00"
     },
     {
-      "id": "59de5f0ccd1ada60200e",
-      "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-      "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. A Chinese-speaking threat actor targeted organizations in 23 countries as part of a two-year-long espionage campaign that relied on pu",
-      "url": "https://malwaretips.com/threads/github-history-exposes-two-years-of-chinese-espionage-orders.149180/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-04T14:49:21+00:00",
-      "topics": [
-        "Malware",
-        "Threat actors"
-      ],
-      "first_seen": "2026-12-04T08:38:48.333467+00:00"
-    },
-    {
       "id": "be450829b56441f2c4f8",
       "title": "AI-wielding crooks help themselves to DoorDash user data",
       "summary": "Delivery giant turns the same technology against intruders, but won't say how many people were affected",
@@ -23912,20 +24678,6 @@
         "General"
       ],
       "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "5cba0e5e622925f13df6",
-      "title": "WhatsApp Warns Hackers Can Hijack iPhones Just by Visiting Malicious Websites",
-      "summary": "WhatsApp has warned that hackers are infecting iPhones running vulnerable versions of iOS. In an advisory, the company said simply visiting a malicious website can be enough to compromise a phone. Visitors don’t need to download an app, install a file, or tap anything e",
-      "url": "https://malwaretips.com/threads/whatsapp-warns-hackers-can-hijack-iphones-just-by-visiting-malicious-websites.149181/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-04T14:36:27+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-04T08:38:48.333467+00:00"
     },
     {
       "id": "40b7b48d81de3855895f",
@@ -24013,20 +24765,6 @@
       "first_seen": "2026-12-04T18:01:02.132588+00:00"
     },
     {
-      "id": "fafd34ab884a770a1484",
-      "title": "Hasleo Disk Clone Free",
-      "summary": "Hasleo Disk Clone is a free and all-in-one disk cloning software for Windows 11/10/8/7/Vista and Windows Server that can help you migrate Windows OS to another disk, clone one disk to another disk or clone one partition to another location quickly and efficiently. Hasle",
-      "url": "https://malwaretips.com/threads/hasleo-disk-clone-free.132572/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-04T14:09:04+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
       "id": "903264abd96286e422d0",
       "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
       "summary": "Password resets alone won't evict crooks who've registered their own devices in victims' Entra ID environments",
@@ -24037,20 +24775,6 @@
       "date": "2026-12-04T14:01:00+00:00",
       "topics": [
         "Phishing"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "a3cde64ecc7e11a6e805",
-      "title": "Ventoy: create bootable USB media that uses ISO images",
-      "summary": "When you want to create a bootable USB device, you may use programs like Rufus for that or tools provided by the developers of operating systems. What these tools do, usually, is to extract an ISO image to the USB device and make the device bootable in the process. Vent",
-      "url": "https://malwaretips.com/threads/ventoy-create-bootable-usb-media-that-uses-iso-images.100132/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-04T14:00:16+00:00",
-      "topics": [
-        "General"
       ],
       "first_seen": "2026-12-04T18:01:02.132588+00:00"
     },
@@ -24095,471 +24819,6 @@
         "General"
       ],
       "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "93850cae724d7696839e",
-      "title": "WHHLight - simplified application control for Windows Home and Pro.",
-      "summary": "WindowsHybridHardening Light (WHHLight) (post updated in March 2026) WHHLight package ver. 2.0.1.0 https://github.com/AndyFul/Hard_Con...dowsHybridHardening/WHHLight_Package_2010.exe Softpedia download: ... Read more",
-      "url": "https://malwaretips.com/threads/whhlight-simplified-application-control-for-windows-home-and-pro.128274/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-04T13:55:51+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "13f60f072c42f66e63e4",
-      "title": "Proton Pass",
-      "summary": "Introducing our new plan: Pass Family Oct 9, 2024 To help you spend more time with your family and less time solving tech issues, we’re introducing the Proton Pass Family plan. This plan gives you a password manager built for family life — perfect for helping your kids ",
-      "url": "https://malwaretips.com/threads/proton-pass.140296/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-04T13:55:34+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "41a6c3dc5dedb4183508",
-      "title": "Re: Sun RPC cross-request information disclosure due to stale buffer read",
-      "summary": "Posted by Casper H.S. Dik - Senior Principal Software Engineer on Dec 04 Turns out there are quite a few issues adding a field to the XDR structure. Apparently. quite a few bits of software where XDR is located as of a structure or on the stack; this is not really an is",
-      "url": "https://seclists.org/oss-sec/2026/q4/1009",
-      "source": "oss-security Mailing List",
-      "source_id": "b03e4581e2a50673",
-      "type": "Community",
-      "date": "2026-12-04T13:30:05+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "ea5eb39be6e8d7b94bf1",
-      "title": "CVE-2026-55109: Apache Ozone: Missing Authorization on some Ozone Recon endpoints",
-      "summary": "Posted by Attila Doroszlai on Dec 04 Severity: important Affected versions: - Apache Ozone (org.apache.ozone:ozone-recon) 2.0.0 before 2.0.1 - Apache Ozone (org.apache.ozone:ozone-recon) 2.1.0 before 2.1.2 Description: Missing Authorization vulnerability in Apache Ozone",
-      "url": "https://seclists.org/oss-sec/2026/q4/1008",
-      "source": "oss-security Mailing List",
-      "source_id": "b03e4581e2a50673",
-      "type": "Community",
-      "date": "2026-12-04T13:27:40+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "543492eef6aa17afacaf",
-      "title": "pyxattr: heap buffer over-read when an extended attribute changes size during a read (GHSA-654c-pch2-4pcx)",
-      "summary": "Posted by Iustin Pop on Dec 04 Hi, I'm the upstream author of pyxattr, a Python C extension for accessing filesystem extended attributes (packaged as python3-pyxattr / python-pyxattr in most distributions). Version 0.8.2, released today, fixes a heap buffer over-read. A",
-      "url": "https://seclists.org/oss-sec/2026/q4/1007",
-      "source": "oss-security Mailing List",
-      "source_id": "b03e4581e2a50673",
-      "type": "Community",
-      "date": "2026-12-04T13:22:51+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "cb1c37b8c81e59974890",
-      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-      "summary": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-      "source": "SecurityWeek",
-      "source_id": "3f95918a26d6e5c6",
-      "type": "News",
-      "date": "2026-12-04T13:18:36+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "c31d0561dff705d9d37b",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "source": "BleepingComputer",
-      "source_id": "9676afaed1a7332b",
-      "type": "News",
-      "date": "2026-12-04T13:05:24+00:00",
-      "topics": [
-        "Phishing",
-        "Vulnerabilities",
-        "Threat actors"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "d5b8f440f7a6c9599a3b",
-      "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
-      "summary": "Russia-speaking SEVA service allegedly laundered billions of dollars worth of criminal transactions",
-      "url": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
-      "source": "The Register — Security",
-      "source_id": "58f714eec78101e0",
-      "type": "News",
-      "date": "2026-12-04T12:29:00+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "15cda974c2c9481f3bbe",
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowClo",
-      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "source": "The Hacker News",
-      "source_id": "6ebfe03c7f39a4b5",
-      "type": "News",
-      "date": "2026-12-04T12:02:04+00:00",
-      "topics": [
-        "Malware",
-        "Threat actors"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "c6c7ed628cff918629e2",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identit",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Cybersecurity Advisories",
-      "source_id": "beab471c53b4ce40",
-      "type": "Advisory",
-      "date": "2026-12-04T12:00:00+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-05T00:59:47.449774+00:00"
-    },
-    {
-      "id": "94398a12aee85b081f02",
-      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-      "summary": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-      "source": "SecurityWeek",
-      "source_id": "3f95918a26d6e5c6",
-      "type": "News",
-      "date": "2026-12-04T11:50:11+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "d911e1212b174288ca9e",
-      "title": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm",
-      "summary": "Free ebook library says it fixed the damage in three days, but is still waiting for its university host to give it the all-clear",
-      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
-      "source": "The Register — Security",
-      "source_id": "58f714eec78101e0",
-      "type": "News",
-      "date": "2026-12-04T11:44:00+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "08fb91fa98eb86fcaf47",
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts ",
-      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "source": "The Hacker News",
-      "source_id": "6ebfe03c7f39a4b5",
-      "type": "News",
-      "date": "2026-12-04T11:36:14+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "dfe1cba008c48117f948",
-      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-      "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-      "source": "SecurityWeek",
-      "source_id": "3f95918a26d6e5c6",
-      "type": "News",
-      "date": "2026-12-04T11:34:01+00:00",
-      "topics": [
-        "Phishing"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "ea67ebedbdf909685833",
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow i",
-      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "source": "The Hacker News",
-      "source_id": "6ebfe03c7f39a4b5",
-      "type": "News",
-      "date": "2026-12-04T11:01:47+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "6442fb6ae121a5893ee9",
-      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-      "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-      "source": "SecurityWeek",
-      "source_id": "3f95918a26d6e5c6",
-      "type": "News",
-      "date": "2026-12-04T10:51:24+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "e72d749f9623732d3e5a",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "source": "BleepingComputer",
-      "source_id": "9676afaed1a7332b",
-      "type": "News",
-      "date": "2026-12-04T10:50:25+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "fefd54911d514fc61a93",
-      "title": "UK Advances Targeted Ransomware Payment Ban",
-      "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-      "source": "SecurityWeek",
-      "source_id": "3f95918a26d6e5c6",
-      "type": "News",
-      "date": "2026-12-04T10:42:06+00:00",
-      "topics": [
-        "Malware"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "563ac37374f45919e30e",
-      "title": "U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow",
-      "summary": "Article URL: https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html Comments URL: https://news.ycombinator.com/item?id=50758970 Points: 3 # Comments: 0",
-      "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
-      "source": "Hacker News — Cybersecurity",
-      "source_id": "d39cd672fa0c156e",
-      "type": "Community",
-      "date": "2026-12-04T10:28:05+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "0ad8154f56dd18a4b990",
-      "title": "Re: rr..ntt.net / bgpq4 returning null data?",
-      "summary": "Posted by Job Snijders via NANOG on Dec 04 Not just the server side, but the tooling itself also is taken for granted: there are no organisations that financially support the maintenance of bgpq4. Kind regards, Job",
-      "url": "https://seclists.org/nanog/2026/Dec/32",
-      "source": "NANOG — Network Operations",
-      "source_id": "806000d03d7d1410",
-      "type": "Community",
-      "date": "2026-12-04T09:51:59+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "136895df31cd51fa84bb",
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "source": "BleepingComputer",
-      "source_id": "9676afaed1a7332b",
-      "type": "News",
-      "date": "2026-12-04T09:44:22+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "a134018b18344bc8e791",
-      "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-      "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-      "source": "SecurityWeek",
-      "source_id": "3f95918a26d6e5c6",
-      "type": "News",
-      "date": "2026-12-04T08:54:17+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "d9dde6b651725d2f7977",
-      "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
-      "summary": "'This is a strategic call to arms. It is not a tactical emergency'",
-      "url": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463",
-      "source": "The Register — Security",
-      "source_id": "58f714eec78101e0",
-      "type": "News",
-      "date": "2026-12-04T08:45:00+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T18:01:02.132588+00:00"
-    },
-    {
-      "id": "a7804b8bddb323a16718",
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "source": "BleepingComputer",
-      "source_id": "9676afaed1a7332b",
-      "type": "News",
-      "date": "2026-12-04T08:38:40+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T08:38:48.333467+00:00"
-    },
-    {
-      "id": "87c381b88c5b29628a27",
-      "title": "Re: RETN (AS9002)",
-      "summary": "Posted by Bill Woodcock via NANOG on Dec 04 That said, just to be clear, if I were selling datacenter space or transit to RETN in the US, or as a US company directly, I'd be preparing to void their contract by the end of the year, in case their requests for delay and ap",
-      "url": "https://seclists.org/nanog/2026/Dec/31",
-      "source": "NANOG — Network Operations",
-      "source_id": "806000d03d7d1410",
-      "type": "Community",
-      "date": "2026-12-04T08:14:36+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T08:38:48.333467+00:00"
-    },
-    {
-      "id": "41cc5a65f1a2b457854d",
-      "title": "Re: RETN (AS9002)",
-      "summary": "Posted by Bill Woodcock via NANOG on Dec 04 Note that Remco says that the only other company to receive this treatment was Kaspersky, in 2024, while actually RETN and PCCW were both affected, they just responded differently: https://docs.fcc.gov/public/attachments/DA-26",
-      "url": "https://seclists.org/nanog/2026/Dec/30",
-      "source": "NANOG — Network Operations",
-      "source_id": "806000d03d7d1410",
-      "type": "Community",
-      "date": "2026-12-04T08:10:28+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T08:38:48.333467+00:00"
-    },
-    {
-      "id": "baa9d9261c94cd389124",
-      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-      "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "source_id": "3f95918a26d6e5c6",
-      "type": "News",
-      "date": "2026-12-04T08:02:45+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-04T08:38:48.333467+00:00"
-    },
-    {
-      "id": "3c885ed6b73e06d5c72a",
-      "title": "Re: RETN (AS9002)",
-      "summary": "Posted by Gael Hernandez via NANOG on Dec 03 More analysis on this topic by Remco van Mook, former member of RIPE NCC's Executive Board. https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes/",
-      "url": "https://seclists.org/nanog/2026/Dec/29",
-      "source": "NANOG — Network Operations",
-      "source_id": "806000d03d7d1410",
-      "type": "Community",
-      "date": "2026-12-04T07:46:31+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T08:38:48.333467+00:00"
-    },
-    {
-      "id": "f21fc1ddab7cf61af43b",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "9676afaed1a7332b",
-      "type": "News",
-      "date": "2026-12-04T07:37:14+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-04T08:38:48.333467+00:00"
-    },
-    {
-      "id": "5de63c24cc7e1ba31dfd",
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities ",
-      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "source": "The Hacker News",
-      "source_id": "6ebfe03c7f39a4b5",
-      "type": "News",
-      "date": "2026-12-04T07:26:58+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-04T08:38:48.333467+00:00"
-    },
-    {
-      "id": "d2148f5997c226154c7c",
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyb",
-      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "source": "The Hacker News",
-      "source_id": "6ebfe03c7f39a4b5",
-      "type": "News",
-      "date": "2026-12-04T07:08:57+00:00",
-      "topics": [
-        "Malware"
-      ],
-      "first_seen": "2026-12-04T08:38:48.333467+00:00"
-    },
-    {
-      "id": "72eaa48e78ba2e6b62e1",
-      "title": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
-      "summary": "Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
-      "source": "The Register — Security",
-      "source_id": "58f714eec78101e0",
-      "type": "News",
-      "date": "2026-12-04T07:03:00+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T08:38:48.333467+00:00"
-    },
-    {
-      "id": "1040cc50f0c83824e603",
-      "title": "Where in the World????",
-      "summary": "Just thought that this might bring a few of the Wilders members to venture a tentative Post on this wonderful Site. I live in the beautiful County of Lincolnshire in Good Old England. Where in the World are you all at? Come on, don't be shy, you must all live somewhere ",
-      "url": "https://www.wilderssecurity.com/threads/where-in-the-world.13613/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-04T06:45:47+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T08:38:48.333467+00:00"
     }
   ],
   "trending": [
@@ -24762,6 +25021,17 @@
         "Wilders Security Forums"
       ],
       "latest": "2026-12-18T05:18:45+00:00"
+    },
+    {
+      "id": "edc2cd1c80c60ee4",
+      "title": "Floorp Browser from Japan",
+      "mentions": 2,
+      "source_count": 2,
+      "sources": [
+        "MalwareTips Forums",
+        "Wilders Security Forums"
+      ],
+      "latest": "2026-12-18T12:17:27+00:00"
     }
   ],
   "trend_window_hours": 96,
@@ -24774,16 +25044,16 @@
       "url": "https://www.bleepingcomputer.com/feed/",
       "status": "ok",
       "health": "healthy",
-      "count": 132,
-      "latest_article": "2026-12-17T20:19:23+00:00",
+      "count": 131,
+      "latest_article": "2026-12-18T11:24:48+00:00",
       "entries_seen": 15,
       "rejected_entries": 0,
       "fetched_items": 15,
       "accepted_items": 15,
-      "new_items": 0,
+      "new_items": 4,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -24802,8 +25072,8 @@
       "accepted_items": 3,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -24814,16 +25084,16 @@
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "status": "ok",
       "health": "healthy",
-      "count": 118,
-      "latest_article": "2026-12-18T05:21:43+00:00",
+      "count": 120,
+      "latest_article": "2026-12-18T12:02:23+00:00",
       "entries_seen": 35,
       "rejected_entries": 0,
       "fetched_items": 35,
       "accepted_items": 35,
-      "new_items": 3,
+      "new_items": 7,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -24842,8 +25112,8 @@
       "accepted_items": 18,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -24862,8 +25132,8 @@
       "accepted_items": 10,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -24874,16 +25144,16 @@
       "url": "https://lobste.rs/t/security.rss",
       "status": "ok",
       "health": "healthy",
-      "count": 42,
-      "latest_article": "2026-12-17T22:02:08+00:00",
+      "count": 44,
+      "latest_article": "2026-12-18T10:58:13+00:00",
       "entries_seen": 25,
       "rejected_entries": 0,
       "fetched_items": 25,
       "accepted_items": 25,
-      "new_items": 0,
+      "new_items": 2,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -24894,16 +25164,16 @@
       "url": "https://malwaretips.com/forums/-/index.rss",
       "status": "ok",
       "health": "healthy",
-      "count": 247,
-      "latest_article": "2026-12-18T06:33:21+00:00",
+      "count": 250,
+      "latest_article": "2026-12-18T13:50:02+00:00",
       "entries_seen": 20,
       "rejected_entries": 0,
       "fetched_items": 20,
       "accepted_items": 20,
-      "new_items": 0,
+      "new_items": 12,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -24914,16 +25184,16 @@
       "url": "https://www.wilderssecurity.com/forums/-/index.rss",
       "status": "ok",
       "health": "healthy",
-      "count": 230,
-      "latest_article": "2026-12-18T05:18:45+00:00",
+      "count": 233,
+      "latest_article": "2026-12-18T11:39:56+00:00",
       "entries_seen": 25,
       "rejected_entries": 0,
       "fetched_items": 25,
       "accepted_items": 25,
-      "new_items": 2,
+      "new_items": 4,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -24934,7 +25204,7 @@
       "url": "https://hnrss.org/newest?q=cybersecurity",
       "status": "ok",
       "health": "healthy",
-      "count": 23,
+      "count": 22,
       "latest_article": "2026-12-17T07:27:59+00:00",
       "entries_seen": 20,
       "rejected_entries": 0,
@@ -24942,8 +25212,8 @@
       "accepted_items": 20,
       "new_items": 0,
       "duplicate_items": 2,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -24962,8 +25232,8 @@
       "accepted_items": 0,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -24974,16 +25244,16 @@
       "url": "https://infosec.pub/feeds/c/blueteamsec.xml?sort=New",
       "status": "ok",
       "health": "healthy",
-      "count": 189,
-      "latest_article": "2026-12-17T19:58:40+00:00",
+      "count": 207,
+      "latest_article": "2026-12-18T12:12:03+00:00",
       "entries_seen": 20,
       "rejected_entries": 0,
       "fetched_items": 20,
       "accepted_items": 19,
-      "new_items": 0,
+      "new_items": 18,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25002,8 +25272,8 @@
       "accepted_items": 20,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25022,8 +25292,8 @@
       "accepted_items": 3,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25042,8 +25312,8 @@
       "accepted_items": 11,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25062,8 +25332,8 @@
       "accepted_items": 2,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25082,8 +25352,8 @@
       "accepted_items": 1,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25094,7 +25364,7 @@
       "url": "https://seclists.org/rss/oss-sec.rss",
       "status": "ok",
       "health": "healthy",
-      "count": 162,
+      "count": 159,
       "latest_article": "2026-12-18T00:12:52+00:00",
       "entries_seen": 15,
       "rejected_entries": 0,
@@ -25102,8 +25372,8 @@
       "accepted_items": 15,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25122,8 +25392,8 @@
       "accepted_items": 15,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25134,7 +25404,7 @@
       "url": "https://seclists.org/rss/nanog.rss",
       "status": "ok",
       "health": "healthy",
-      "count": 40,
+      "count": 36,
       "latest_article": "2026-12-18T00:42:03+00:00",
       "entries_seen": 15,
       "rejected_entries": 0,
@@ -25142,8 +25412,8 @@
       "accepted_items": 15,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25154,16 +25424,16 @@
       "url": "https://therecord.media/feed",
       "status": "ok",
       "health": "healthy",
-      "count": 61,
-      "latest_article": "2026-12-17T19:33:00+00:00",
+      "count": 64,
+      "latest_article": "2026-12-18T11:26:00+00:00",
       "entries_seen": 5,
       "rejected_entries": 0,
       "fetched_items": 5,
       "accepted_items": 5,
-      "new_items": 0,
+      "new_items": 3,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25182,8 +25452,8 @@
       "accepted_items": 35,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25194,16 +25464,16 @@
       "url": "https://www.securityweek.com/feed/",
       "status": "ok",
       "health": "healthy",
-      "count": 93,
-      "latest_article": "2026-12-17T18:35:51+00:00",
+      "count": 92,
+      "latest_article": "2026-12-18T12:53:57+00:00",
       "entries_seen": 10,
       "rejected_entries": 0,
       "fetched_items": 10,
       "accepted_items": 10,
-      "new_items": 0,
+      "new_items": 6,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25214,16 +25484,16 @@
       "url": "https://www.theregister.com/security/headlines.atom",
       "status": "ok",
       "health": "healthy",
-      "count": 81,
-      "latest_article": "2026-12-18T06:11:16+00:00",
+      "count": 79,
+      "latest_article": "2026-12-18T11:45:00+00:00",
       "entries_seen": 35,
       "rejected_entries": 0,
       "fetched_items": 35,
       "accepted_items": 35,
       "new_items": 2,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25242,8 +25512,8 @@
       "accepted_items": 10,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25254,16 +25524,16 @@
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "status": "error",
       "health": "error",
-      "count": 24,
+      "count": 23,
       "error": "Feed too large",
       "fetched_items": 0,
       "accepted_items": 0,
       "rejected_entries": 0,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
       "last_success": "2026-12-15T05:12:29.735403+00:00",
-      "consecutive_failures": 9,
+      "consecutive_failures": 10,
       "fetch_method": "rss",
       "latest_article": "2026-12-14T12:00:00+00:00"
     },
@@ -25282,8 +25552,8 @@
       "accepted_items": 3,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25293,7 +25563,7 @@
       "type": "Advisory",
       "url": "https://filestore.fortinet.com/fortiguard/rss/outbreakalert.xml",
       "status": "ok",
-      "health": "healthy",
+      "health": "quiet",
       "count": 2,
       "latest_article": "2026-12-15T07:00:00+00:00",
       "entries_seen": 20,
@@ -25302,8 +25572,8 @@
       "accepted_items": 2,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25322,8 +25592,8 @@
       "accepted_items": 0,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25342,8 +25612,8 @@
       "accepted_items": 1,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25362,8 +25632,8 @@
       "accepted_items": 6,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25382,8 +25652,8 @@
       "accepted_items": 6,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25402,8 +25672,8 @@
       "accepted_items": 1,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25420,10 +25690,10 @@
       "rejected_entries": 0,
       "fetched_items": 10,
       "accepted_items": 10,
-      "new_items": 2,
+      "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25440,15 +25710,15 @@
       "rejected_entries": 0,
       "fetched_items": 35,
       "accepted_items": 19,
-      "new_items": 2,
+      "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-18T06:38:25.006367+00:00",
-      "last_success": "2026-12-18T06:38:25.006367+00:00",
+      "last_checked": "2026-12-18T13:54:57.375792+00:00",
+      "last_success": "2026-12-18T13:54:57.375792+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     }
   ],
-  "checked": "2026-12-18T06:38:25.006367+00:00",
+  "checked": "2026-12-18T13:54:57.375792+00:00",
   "refreshing": false,
   "retention_days": 14,
   "max_articles_per_source": 250
