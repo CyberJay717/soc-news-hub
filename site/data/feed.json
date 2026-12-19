@@ -1,18 +1,88 @@
 {
   "items": [
     {
-      "id": "c3203afaed5fc63b11f1",
-      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "summary": "Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include",
-      "url": "https://www.wilderssecurity.com/threads/a-new-era-of-meaner-stealthier-payment-card-skimming-attacks-is-dawning.461608/",
+      "id": "e98457412281b5ebdfe9",
+      "title": "LibreOffice 26.8 set a new first-week download record",
+      "summary": "LibreOffice 26.8 was download more than 1 million times in its first week of release, which The Document Foundation say is the highest first-week figure of any release of the free office suite. Released on 26 August, LibreOffice 26.8 saw 1,031,162 downloads from the off",
+      "url": "https://malwaretips.com/threads/libreoffice-26-8-set-a-new-first-week-download-record.143068/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-19T18:17:41+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-09T21:04:34.913817+00:00"
+    },
+    {
+      "id": "41df5026c11933e90918",
+      "title": "Re: Fw: Routing issue — AT&T Dallas handoff to Tata (AS6453), destination 164.100.129.11 unreachable",
+      "summary": "Posted by Anurag Bhatia via NANOG on Dec 19 Hi Rob Connecting you with a friend from NIC who can help with troubleshooting on this issue off list. Thanks.",
+      "url": "https://seclists.org/nanog/2026/Dec/72",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-19T17:50:06+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-19T18:28:48.531558+00:00"
+    },
+    {
+      "id": "88b5ea39ccbd94836111",
+      "title": "30 years ago, Windows fit in your pocket with 2MB of RAM and could last weeks on two AA batteries",
+      "summary": "Did you know that in 1996, you could actually buy a Windows CE handheld device with just 2 MB of RAM and use Pocket Word and other applications on it? Then you could head to your job and work on your Windows 95 PC, which needed 8 MB of RAM to run Microsoft’s companion s",
+      "url": "https://www.wilderssecurity.com/threads/30-years-ago-windows-fit-in-your-pocket-with-2mb-of-ram-and-could-last-weeks-on-two-aa-batteries.461607/",
       "source": "Wilders Security Forums",
       "source_id": "1252a140e25bc567",
       "type": "Community",
-      "date": "2026-12-19T14:04:02+00:00",
+      "date": "2026-12-19T17:41:26+00:00",
       "topics": [
         "General"
       ],
       "first_seen": "2026-12-19T07:58:52.379552+00:00"
+    },
+    {
+      "id": "5a0290f46434210ed7c7",
+      "title": "2026-12-17 (Thursday): Exposed MSSQL Server Abused With DBCC WRITEPAGE and Custom Extended Stored Procedure Loader",
+      "summary": "submitted by digicat to blueteamsec 3 points | 0 comments https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-attack-on-exposed-MSSQL-server.txt",
+      "url": "https://infosec.pub/post/56429171",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-19T17:40:40+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-19T18:28:48.531558+00:00"
+    },
+    {
+      "id": "701b79f976d5c265b45f",
+      "title": "sirius: a Python infostealer hidden inside UPXisFIRE's \"YOUR VERY FIRST CRACKME\" · 0xblack",
+      "summary": "submitted by digicat to blueteamsec 3 points | 0 comments https://0xblack.dev/research/sirius-crackme-infostealer/",
+      "url": "https://infosec.pub/post/56429167",
+      "source": "Lemmy — BlueTeamSec",
+      "source_id": "d83196bcb02953bb",
+      "type": "Community",
+      "date": "2026-12-19T17:39:01+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-19T18:28:48.531558+00:00"
+    },
+    {
+      "id": "2d3b3eed46ad240f6a25",
+      "title": "AI-enabled hacks leave cybersecurity firms 'maxed out'",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out Comments URL: https://news.ycombinator.com/item?id=50967690 Points: 1 # Comments: 0",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-12-19T17:34:30+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-19T18:28:48.531558+00:00"
     },
     {
       "id": "3f5ada20627d362419c2",
@@ -22,11 +92,214 @@
       "source": "MalwareTips Forums",
       "source_id": "af7031f1a3e789be",
       "type": "Community",
-      "date": "2026-12-19T13:47:22+00:00",
+      "date": "2026-12-19T17:09:26+00:00",
       "topics": [
         "Malware"
       ],
       "first_seen": "2026-12-19T14:13:42.586890+00:00"
+    },
+    {
+      "id": "94f3d2ab352aeca9f823",
+      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "summary": "His Majesty’s Revenue and Customs (HMRC) — the British tax agency — knew about a nearly six-year-old flaw in one of its servers and decided not to fix it. Five months later, hackers exploited the flaw to steal the names and addresses of 8.5 million people who still have",
+      "url": "https://malwaretips.com/threads/british-tax-agency-was-hacked-and-never-told-8-5-million-people-their-data-was-stolen.149431/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-19T16:45:24+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-19T14:13:42.586890+00:00",
+      "trend_id": "3451b5dfa6bbb694",
+      "trend_sources": 2,
+      "trend_mentions": 2
+    },
+    {
+      "id": "adcb32feabb3d0388dce",
+      "title": "How does email tracking work? What senders see when you open",
+      "summary": "You open an email and click nothing. The sender already knows you read it — when, and on what device. This is not a hack. It is standard email marketing, used by most major platforms and brands. It works because your email client often loads remote images automatically,",
+      "url": "https://malwaretips.com/threads/how-does-email-tracking-work-what-senders-see-when-you-open.149426/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-19T16:26:21+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-19T07:58:52.379552+00:00"
+    },
+    {
+      "id": "d91c55ced6fd1d6ee152",
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. Microsoft acknowledged the bug on Friday, after widespread user reports of failures to install the KB5135566 Windows 11 cu",
+      "url": "https://malwaretips.com/threads/microsoft-users-may-need-to-reinstall-windows-to-fix-update-failures.149427/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-19T16:26:13+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-19T07:58:52.379552+00:00",
+      "trend_id": "094b45cc370ca436",
+      "trend_sources": 2,
+      "trend_mentions": 2
+    },
+    {
+      "id": "5d124cd59b0c880b1f63",
+      "title": "Avast official forum was shut down",
+      "summary": "",
+      "url": "https://malwaretips.com/threads/avast-official-forum-was-shut-down.149413/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-19T16:12:14+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-18T13:54:57.375792+00:00"
+    },
+    {
+      "id": "5815a77836f6a564f7af",
+      "title": "NanaZip 3.0 is out with a Windows 11-like UI, Mica, no 32-bit support, and more",
+      "summary": "Windows 11 already has pretty decent support for compressed files (more improvements are coming with version 24H2). However, it still cannot beat dedicated apps like 7-Zip or NanaZip, which offer better performance and more features. Speaking of features, NanaZip has ju",
+      "url": "https://www.wilderssecurity.com/threads/nanazip-3-0-is-out-with-a-windows-11-like-ui-mica-no-32-bit-support-and-more.454199/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-19T15:31:44+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-19T18:28:48.531558+00:00"
+    },
+    {
+      "id": "c4467906a38b1a2d5032",
+      "title": "Display Driver Uninstaller (DDU) - Uninstall your display or audio drivers without a hitch",
+      "summary": "Q: What is DDU? A: Display Driver Uninstaller (DDU) is a driver removal tool that can help you completely remove AMD (ATI), NVIDIA and Intel graphics drivers, Realtek audio driver from your system, without leaving leftovers behind (such as registry keys, folders, files,",
+      "url": "https://www.wilderssecurity.com/threads/display-driver-uninstaller-ddu-uninstall-your-display-or-audio-drivers-without-a-hitch.446457/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-19T15:27:35+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-19T18:28:48.531558+00:00"
+    },
+    {
+      "id": "347e805f91895546e8c3",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other pro",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-19T15:26:32+00:00",
+      "topics": [
+        "Malware",
+        "Threat actors"
+      ],
+      "first_seen": "2026-12-19T18:28:48.531558+00:00"
+    },
+    {
+      "id": "bc14fc1cca13fece7534",
+      "title": "5 scams to watch for on Super Saturday — and how AI is making them harder to spot",
+      "summary": "Scammers are targeting shoppers on the last Saturday before Christmas with fake stores and AI-powered scams​ Last-minute shoppers are prime targets: Scammers exploit the urgency of holiday shopping with steep discounts and promises of fast delivery. AI is making scams m",
+      "url": "https://malwaretips.com/threads/5-scams-to-watch-for-on-super-saturday-%E2%80%94-and-how-ai-is-making-them-harder-to-spot.149425/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-19T15:23:33+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-19T07:58:52.379552+00:00"
+    },
+    {
+      "id": "d6d79588ba95d757260a",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "summary": "Article URL: https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/ Comments URL: https://news.ycombinator.com/item?id=50965819 Points: 3 # Comments: 0",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-12-19T15:18:53+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-19T18:28:48.531558+00:00"
+    },
+    {
+      "id": "04eafb07d06a16e564f3",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer",
+      "source_id": "9676afaed1a7332b",
+      "type": "News",
+      "date": "2026-12-19T15:17:34+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-19T18:28:48.531558+00:00"
+    },
+    {
+      "id": "678f425f27efcb16a07a",
+      "title": "USB Flash Drive Multiboot",
+      "summary": "What is your favorite software for making multiboot USB Flash Drives? I have heard of SARDU, YUMI, XBoot, Grub4DOS, etc. What are the PRO's and CON's of each? Easiest to use? Most Flexible? Thanks in Advance.",
+      "url": "https://www.wilderssecurity.com/threads/usb-flash-drive-multiboot.318287/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-19T15:13:27+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-05T18:02:26.022221+00:00"
+    },
+    {
+      "id": "e704fd5218751f2ccf0f",
+      "title": "Screen Capture Utilities",
+      "summary": "Sometimes you want to post a screenshot of your settings in a program. It is some time ago that we had a general thread about those utilities and what you prefer to use. I found this old thread from 2007 (maybe there are more recent ones) https://www.wilderssecurity.com",
+      "url": "https://www.wilderssecurity.com/threads/screen-capture-utilities.385227/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-19T15:10:59+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-19T18:28:48.531558+00:00"
+    },
+    {
+      "id": "b10a612f3057998885a6",
+      "title": "CyberLock 9.0",
+      "summary": "Hey Guys! We have all new versions of most of our software! A while back I tested Sirius without WhitelistCloud and the old VoodooAi and it performed significantly better, so I planned on completely removing WhitelistCloud and VoodooAi, but I knew it was going to take a",
+      "url": "https://malwaretips.com/threads/cyberlock-9-0.139828/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-19T14:58:46+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+    },
+    {
+      "id": "c3203afaed5fc63b11f1",
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "summary": "Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include",
+      "url": "https://www.wilderssecurity.com/threads/a-new-era-of-meaner-stealthier-payment-card-skimming-attacks-is-dawning.461608/",
+      "source": "Wilders Security Forums",
+      "source_id": "1252a140e25bc567",
+      "type": "Community",
+      "date": "2026-12-19T14:24:20+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-19T07:58:52.379552+00:00"
     },
     {
       "id": "700339701500742b0cab",
@@ -83,20 +356,6 @@
         "General"
       ],
       "first_seen": "2026-12-19T14:13:42.586890+00:00"
-    },
-    {
-      "id": "5d124cd59b0c880b1f63",
-      "title": "Avast official forum was shut down",
-      "summary": "",
-      "url": "https://malwaretips.com/threads/avast-official-forum-was-shut-down.149413/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-19T12:39:10+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-18T13:54:57.375792+00:00"
     },
     {
       "id": "c6b6473f33a20add8588",
@@ -229,23 +488,6 @@
       "first_seen": "2026-12-19T14:13:42.586890+00:00"
     },
     {
-      "id": "94f3d2ab352aeca9f823",
-      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-      "summary": "His Majesty’s Revenue and Customs (HMRC) — the British tax agency — knew about a nearly six-year-old flaw in one of its servers and decided not to fix it. Five months later, hackers exploited the flaw to steal the names and addresses of 8.5 million people who still have",
-      "url": "https://malwaretips.com/threads/british-tax-agency-was-hacked-and-never-told-8-5-million-people-their-data-was-stolen.149431/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-19T12:09:28+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-19T14:13:42.586890+00:00",
-      "trend_id": "3451b5dfa6bbb694",
-      "trend_sources": 2,
-      "trend_mentions": 2
-    },
-    {
       "id": "e01eafcc7d68cc983c17",
       "title": "Ashampoo UnInstaller 16 for free",
       "summary": "Ashampoo UnInstaller 16 removes software completely and lets you install, test, and uninstall programs without risk or leftovers. With up to five uninstall stages, it removes software far more thoroughly than Windows alone. Even complex setups are fully logged and can b",
@@ -276,7 +518,7 @@
     {
       "id": "541b12171c39d3128e90",
       "title": "Fake CAPTCHA Scam: This \"Cloudflare\" Check Steals Your Passwords",
-      "summary": "submitted by geekmonkey to cybersecurity -1 points | 0 comments https://www.youtube.com/watch?v=X7B7WMfg3LA",
+      "summary": "submitted by geekmonkey to cybersecurity 1 points | 0 comments https://www.youtube.com/watch?v=X7B7WMfg3LA",
       "url": "https://infosec.pub/post/56417299",
       "source": "Lemmy — Cybersecurity",
       "source_id": "da556f569d38aaff",
@@ -347,35 +589,18 @@
       "first_seen": "2026-12-19T14:13:42.586890+00:00"
     },
     {
-      "id": "d91c55ced6fd1d6ee152",
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. Microsoft acknowledged the bug on Friday, after widespread user reports of failures to install the KB5135566 Windows 11 cu",
-      "url": "https://malwaretips.com/threads/microsoft-users-may-need-to-reinstall-windows-to-fix-update-failures.149427/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-19T10:15:17+00:00",
+      "id": "c21fc118bbc78bf92188",
+      "title": "Never-before-seen cyberweapon used in US water system attacks",
+      "summary": "Turntag is the tenth known strain of ICS malware",
+      "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+      "source": "The Register — Security",
+      "source_id": "58f714eec78101e0",
+      "type": "News",
+      "date": "2026-12-19T10:39:00+00:00",
       "topics": [
-        "General"
+        "Malware"
       ],
-      "first_seen": "2026-12-19T07:58:52.379552+00:00",
-      "trend_id": "094b45cc370ca436",
-      "trend_sources": 2,
-      "trend_mentions": 2
-    },
-    {
-      "id": "b10a612f3057998885a6",
-      "title": "CyberLock 9.0",
-      "summary": "Hey Guys! We have all new versions of most of our software! A while back I tested Sirius without WhitelistCloud and the old VoodooAi and it performed significantly better, so I planned on completely removing WhitelistCloud and VoodooAi, but I knew it was going to take a",
-      "url": "https://malwaretips.com/threads/cyberlock-9-0.139828/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-19T09:29:45+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-03T18:10:28.647642+00:00"
+      "first_seen": "2026-12-19T18:28:48.531558+00:00"
     },
     {
       "id": "976e066943355aaef710",
@@ -578,48 +803,6 @@
       "trend_id": "33d1db52506a4cfa",
       "trend_sources": 2,
       "trend_mentions": 2
-    },
-    {
-      "id": "88b5ea39ccbd94836111",
-      "title": "30 years ago, Windows fit in your pocket with 2MB of RAM and could last weeks on two AA batteries",
-      "summary": "Did you know that in 1996, you could actually buy a Windows CE handheld device with just 2 MB of RAM and use Pocket Word and other applications on it? Then you could head to your job and work on your Windows 95 PC, which needed 8 MB of RAM to run Microsoft’s companion s",
-      "url": "https://www.wilderssecurity.com/threads/30-years-ago-windows-fit-in-your-pocket-with-2mb-of-ram-and-could-last-weeks-on-two-aa-batteries.461607/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-19T05:18:20+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-19T07:58:52.379552+00:00"
-    },
-    {
-      "id": "adcb32feabb3d0388dce",
-      "title": "How does email tracking work? What senders see when you open",
-      "summary": "You open an email and click nothing. The sender already knows you read it — when, and on what device. This is not a hack. It is standard email marketing, used by most major platforms and brands. It works because your email client often loads remote images automatically,",
-      "url": "https://malwaretips.com/threads/how-does-email-tracking-work-what-senders-see-when-you-open.149426/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-19T04:35:20+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-19T07:58:52.379552+00:00"
-    },
-    {
-      "id": "bc14fc1cca13fece7534",
-      "title": "5 scams to watch for on Super Saturday — and how AI is making them harder to spot",
-      "summary": "Scammers are targeting shoppers on the last Saturday before Christmas with fake stores and AI-powered scams​ Last-minute shoppers are prime targets: Scammers exploit the urgency of holiday shopping with steep discounts and promises of fast delivery. AI is making scams m",
-      "url": "https://malwaretips.com/threads/5-scams-to-watch-for-on-super-saturday-%E2%80%94-and-how-ai-is-making-them-harder-to-spot.149425/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-19T04:34:19+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-19T07:58:52.379552+00:00"
     },
     {
       "id": "9bfef95d1f9de83372ad",
@@ -3177,20 +3360,6 @@
         "General"
       ],
       "first_seen": "2026-12-04T08:38:48.333467+00:00"
-    },
-    {
-      "id": "678f425f27efcb16a07a",
-      "title": "USB Flash Drive Multiboot",
-      "summary": "What is your favorite software for making multiboot USB Flash Drives? I have heard of SARDU, YUMI, XBoot, Grub4DOS, etc. What are the PRO's and CON's of each? Easiest to use? Most Flexible? Thanks in Advance.",
-      "url": "https://www.wilderssecurity.com/threads/usb-flash-drive-multiboot.318287/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-17T22:36:55+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-05T18:02:26.022221+00:00"
     },
     {
       "id": "efd3160b4b1481467242",
@@ -6949,10 +7118,7 @@
       "topics": [
         "Vulnerabilities"
       ],
-      "first_seen": "2026-12-16T21:46:07.501053+00:00",
-      "trend_id": "f959a81c068693fc",
-      "trend_sources": 2,
-      "trend_mentions": 2
+      "first_seen": "2026-12-16T21:46:07.501053+00:00"
     },
     {
       "id": "7af0c07705c3f6d23380",
@@ -8323,10 +8489,7 @@
       "topics": [
         "Malware"
       ],
-      "first_seen": "2026-12-16T01:14:22.836242+00:00",
-      "trend_id": "16d5f4beaa5a63ff",
-      "trend_sources": 2,
-      "trend_mentions": 2
+      "first_seen": "2026-12-16T01:14:22.836242+00:00"
     },
     {
       "id": "449c3db5a5e35675ffc9",
@@ -8634,10 +8797,7 @@
       "topics": [
         "Malware"
       ],
-      "first_seen": "2026-12-16T01:14:22.836242+00:00",
-      "trend_id": "954c20b0bdbf9d7c",
-      "trend_sources": 2,
-      "trend_mentions": 2
+      "first_seen": "2026-12-16T01:14:22.836242+00:00"
     },
     {
       "id": "d19836b2adc865917dc2",
@@ -9163,10 +9323,7 @@
         "Malware",
         "Vulnerabilities"
       ],
-      "first_seen": "2026-12-16T01:14:22.836242+00:00",
-      "trend_id": "16d5f4beaa5a63ff",
-      "trend_sources": 2,
-      "trend_mentions": 2
+      "first_seen": "2026-12-16T01:14:22.836242+00:00"
     },
     {
       "id": "23377b83142c9af2ada7",
@@ -9393,10 +9550,7 @@
         "Vulnerabilities",
         "Threat actors"
       ],
-      "first_seen": "2026-12-16T01:14:22.836242+00:00",
-      "trend_id": "f959a81c068693fc",
-      "trend_sources": 2,
-      "trend_mentions": 2
+      "first_seen": "2026-12-16T01:14:22.836242+00:00"
     },
     {
       "id": "594323af456c9bdb31b6",
@@ -9438,10 +9592,7 @@
       "topics": [
         "General"
       ],
-      "first_seen": "2026-12-16T01:14:22.836242+00:00",
-      "trend_id": "87eadf4201496634",
-      "trend_sources": 2,
-      "trend_mentions": 2
+      "first_seen": "2026-12-16T01:14:22.836242+00:00"
     },
     {
       "id": "5e1cc9e4c78e2811c0ce",
@@ -9511,10 +9662,7 @@
       "topics": [
         "Malware"
       ],
-      "first_seen": "2026-12-16T01:14:22.836242+00:00",
-      "trend_id": "954c20b0bdbf9d7c",
-      "trend_sources": 2,
-      "trend_mentions": 2
+      "first_seen": "2026-12-16T01:14:22.836242+00:00"
     },
     {
       "id": "b5018970cb9ff126b516",
@@ -9612,10 +9760,7 @@
       "topics": [
         "General"
       ],
-      "first_seen": "2026-12-16T01:14:22.836242+00:00",
-      "trend_id": "87eadf4201496634",
-      "trend_sources": 2,
-      "trend_mentions": 2
+      "first_seen": "2026-12-16T01:14:22.836242+00:00"
     },
     {
       "id": "855764e184335beec7f8",
@@ -18659,20 +18804,6 @@
       "first_seen": "2026-12-09T21:04:34.913817+00:00"
     },
     {
-      "id": "e98457412281b5ebdfe9",
-      "title": "LibreOffice 26.8 set a new first-week download record",
-      "summary": "LibreOffice 26.8 was download more than 1 million times in its first week of release, which The Document Foundation say is the highest first-week figure of any release of the free office suite. Released on 26 August, LibreOffice 26.8 saw 1,031,162 downloads from the off",
-      "url": "https://malwaretips.com/threads/libreoffice-26-8-set-a-new-first-week-download-record.143068/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-09T18:54:18+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-09T21:04:34.913817+00:00"
-    },
-    {
       "id": "7517bb16ac67d3448143",
       "title": "Zorin OS 18 Has Arrived",
       "summary": "A huge leap forward. Packed with improvements to make your computer more powerful, easy, and enjoyable to use. Click to expand... With Zorin OS, your next computer can be the one you already own. It’s designed to be the perfect Windows replacement for everyday users, pr",
@@ -19583,6 +19714,20 @@
         "Vulnerabilities"
       ],
       "first_seen": "2026-12-09T21:04:34.913817+00:00"
+    },
+    {
+      "id": "f23f730fdf7ea0a6d01c",
+      "title": "Ask HN: Cybersecurity solution: make everything open source and public",
+      "summary": "I mean, seriously, EVERYTHING. What if everything were public and open source? What if every data were accessible? You can not steal data that is aleady public. You cannot threaten someone by exposing personal details. For example in Sweden a surprisingly large amount o",
+      "url": "https://news.ycombinator.com/item?id=50819910",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-12-09T08:05:22+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
     },
     {
       "id": "6b1c522df924d2c4badb",
@@ -23018,20 +23163,6 @@
       "first_seen": "2026-12-07T21:58:46.289819+00:00"
     },
     {
-      "id": "255a25a00f3b93a87ac3",
-      "title": "Tell HN: Codex is classifying even out of memory bughunts as cybersecurity",
-      "summary": "Hi HN. Last week I had four chats interrupted by Codex, flagging as: > This content can’t be shown We take extra care with some cybersecurity requests. Try Daybreak in Codex for authorized security work. None were cybersecurity related. The closest was fixing a bug insi",
-      "url": "https://news.ycombinator.com/item?id=50794492",
-      "source": "Hacker News — Cybersecurity",
-      "source_id": "d39cd672fa0c156e",
-      "type": "Community",
-      "date": "2026-12-07T12:35:30+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-03T18:51:25.284896+00:00"
-    },
-    {
       "id": "cdb9fbfaefdc99e5d155",
       "title": "TeamViewer urges customers to patch max severity RCE chain",
       "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
@@ -24481,190 +24612,6 @@
         "General"
       ],
       "first_seen": "2026-12-06T00:08:32.454123+00:00"
-    },
-    {
-      "id": "51893900fc9b1db3349f",
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the int",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "source": "The Hacker News",
-      "source_id": "6ebfe03c7f39a4b5",
-      "type": "News",
-      "date": "2026-12-05T18:12:30+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-06T00:08:32.454123+00:00"
-    },
-    {
-      "id": "b920c56c1ea0215e8411",
-      "title": "APIVoid Browser Protection",
-      "summary": "We've released APIVoid Browser Protection, a browser extension for Chrome and Firefox designed to improve your browsing safety: APIVoid Browser Protection for Chrome and Firefox | APIVoid APIVoid Browser Protection helps you stay safe online by blocking phishing website",
-      "url": "https://malwaretips.com/threads/apivoid-browser-protection.141114/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-05T18:02:38+00:00",
-      "topics": [
-        "Phishing"
-      ],
-      "first_seen": "2026-12-04T08:38:48.333467+00:00"
-    },
-    {
-      "id": "c12500a403aac2dc11fa",
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at ",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "source": "The Hacker News",
-      "source_id": "6ebfe03c7f39a4b5",
-      "type": "News",
-      "date": "2026-12-05T17:28:53+00:00",
-      "topics": [
-        "Threat actors"
-      ],
-      "first_seen": "2026-12-06T00:08:32.454123+00:00"
-    },
-    {
-      "id": "9b3ca2e2dd8972f3125a",
-      "title": "Apple launches Digital ID in Apple Wallet to save a copy of your Passport or Driver's License",
-      "summary": "(U.S. Only) Apple has introduced a new option called Digital ID in Apple Wallet. This will allow users in the U.S. to store and present their digital Passport or Driver's License using their iPhone or Apple Watch. Click to expand... https://www.ghacks.net/2025/11/13/app",
-      "url": "https://www.wilderssecurity.com/threads/apple-launches-digital-id-in-apple-wallet-to-save-a-copy-of-your-passport-or-drivers-license.458475/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-05T17:02:44+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-05T18:02:26.022221+00:00"
-    },
-    {
-      "id": "8ed883475d6e4849442e",
-      "title": "Hardware reporting tool CPU-Z / GPU-Z",
-      "summary": "CPU-Z is a freeware that gathers information on some of the main devices of your system : Processor name and number, codename, process, package, cache levels. Mainboard and chipset. Memory type, size, timings, and module specifications (SPD). Real time measurement of ea",
-      "url": "https://www.wilderssecurity.com/threads/hardware-reporting-tool-cpu-z-gpu-z.444427/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-05T17:02:07+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-05T18:02:26.022221+00:00"
-    },
-    {
-      "id": "9c9f8674d739b7fe03ee",
-      "title": "Update your sites using React, pretty serious one here",
-      "summary": "submitted by Tiger to cybersecurity 11 points | 0 comments https://cyber.report/api/s/kev-cve-2025-55182 Attackers are scanning for Next.js servers within minutes of new TLS certificates appearing and breaking in through an unauthenticated React Server Components flaw. ",
-      "url": "https://infosec.pub/post/55784809",
-      "source": "Lemmy — Cybersecurity",
-      "source_id": "da556f569d38aaff",
-      "type": "Community",
-      "date": "2026-12-05T16:36:56+00:00",
-      "topics": [
-        "Phishing",
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-05T18:02:26.022221+00:00"
-    },
-    {
-      "id": "c6f8f494da30e35f76ad",
-      "title": "G.Skill software download site hacked, distributes backdoor malware",
-      "summary": "The website of computer hardware company G.Skill was recently compromised, with threat actors poisoning software download links to distribute malware on Windows PCs. Click to expand... According to a Reddit thread, a user by the name of u/Riftyriftyrift found that softw",
-      "url": "https://www.wilderssecurity.com/threads/g-skill-software-download-site-hacked-distributes-backdoor-malware.461469/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-05T15:54:45+00:00",
-      "topics": [
-        "Malware",
-        "Threat actors"
-      ],
-      "first_seen": "2026-12-05T09:07:35.234321+00:00"
-    },
-    {
-      "id": "2c5a0f18fda342b73ef7",
-      "title": "Bitdefender wins its second Platinum award for scam protection from Artifact Security",
-      "summary": "Bitdefender has earned its second Platinum award from independent testing lab Artifact Security, scoring 98% overall in its H2 2026 scam and phishing evaluation. The lab tested Bitdefender Premium Security and Scamio Pro against threats ranging from QR-code phishing ema",
-      "url": "https://malwaretips.com/threads/bitdefender-wins-its-second-platinum-award-for-scam-protection-from-artifact-security.149203/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-05T15:34:15+00:00",
-      "topics": [
-        "Phishing"
-      ],
-      "first_seen": "2026-12-05T18:02:26.022221+00:00"
-    },
-    {
-      "id": "b3892b471470884bbacc",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "source": "BleepingComputer",
-      "source_id": "9676afaed1a7332b",
-      "type": "News",
-      "date": "2026-12-05T15:05:15+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-05T18:02:26.022221+00:00"
-    },
-    {
-      "id": "5d84069ed3cdc2fe3182",
-      "title": "President Trump to break ground on Apple supplier TSMC’s $265 billion Arizona chip expansion",
-      "summary": "MacDailyNews Friday, December 4, 2026 President Trump is set to break ground Friday on the fifth phase of Taiwan Semiconductor Manufacturing Co.’s (TSMC) massive Phoenix, Arizona campus, part of a $265 billion investment in America that has become a central test of effo",
-      "url": "https://www.wilderssecurity.com/threads/president-trump-to-break-ground-on-apple-supplier-tsmcs-265-billion-arizona-chip-expansion.461472/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-05T15:03:27+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-05T18:02:26.022221+00:00"
-    },
-    {
-      "id": "f558a28ec8e205ae9cd1",
-      "title": "Apple’s M7 chip could arrive on an accelerated six-month schedule after M6 debut",
-      "summary": "MacDailyNews Friday, December 4, 2026 Apple only introduced its first M6-powered Macs this fall, including the redesigned MacBook Pro and updated Mac mini, yet supply chain reporting indicates Cupertino is already preparing to usher in the next-generation M7 processor o",
-      "url": "https://www.wilderssecurity.com/threads/apples-m7-chip-could-arrive-on-an-accelerated-six-month-schedule-after-m6-debut.461471/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-05T14:49:06+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-05T18:02:26.022221+00:00"
-    },
-    {
-      "id": "5318bc4fe64c97c5b460",
-      "title": "uBlock Origin update thread and discussion",
-      "summary": "Full changelog can be found here: Release 1.31.0 · gorhill/uBlock Commits to master since this release Commits since last release To install the stable build: Firefox: Click uBlock0_1.31.0.firefox.signed.xpi uBO works best on Firefox. Chromium: Install from t... github.",
-      "url": "https://malwaretips.com/threads/ublock-origin-update-thread-and-discussion.105202/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-05T14:48:55+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-04T08:38:48.333467+00:00"
-    },
-    {
-      "id": "56a8cf7098191e614d8c",
-      "title": "Peazip archiving software",
-      "summary": "I am using Peazip since a few days. http://peazip.org/ It's really a great tool. UI is much better than 7Zip. Also Peazip has much more features. 1. Creating very easily scripts to automate archiving creation, works great with windows task scheduler. 2. Can be used also",
-      "url": "https://www.wilderssecurity.com/threads/peazip-archiving-software.371015/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-05T14:46:36+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-05T18:02:26.022221+00:00"
     }
   ],
   "trending": [
@@ -24680,39 +24627,6 @@
         "oss-security Mailing List"
       ],
       "latest": "2026-12-17T20:45:10+00:00"
-    },
-    {
-      "id": "87eadf4201496634",
-      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "mentions": 2,
-      "source_count": 2,
-      "sources": [
-        "The Hacker News",
-        "Wilders Security Forums"
-      ],
-      "latest": "2026-12-15T15:18:19+00:00"
-    },
-    {
-      "id": "954c20b0bdbf9d7c",
-      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "mentions": 2,
-      "source_count": 2,
-      "sources": [
-        "Lemmy — BlueTeamSec",
-        "Unit 42"
-      ],
-      "latest": "2026-12-15T20:26:27+00:00"
-    },
-    {
-      "id": "16d5f4beaa5a63ff",
-      "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
-      "mentions": 2,
-      "source_count": 2,
-      "sources": [
-        "The Register — Security",
-        "Wilders Security Forums"
-      ],
-      "latest": "2026-12-15T21:22:46+00:00"
     },
     {
       "id": "ee7aa81fc7d964a9",
@@ -24735,17 +24649,6 @@
         "Wilders Security Forums"
       ],
       "latest": "2026-12-16T05:37:17+00:00"
-    },
-    {
-      "id": "f959a81c068693fc",
-      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-      "mentions": 2,
-      "source_count": 2,
-      "sources": [
-        "BleepingComputer",
-        "SecurityWeek"
-      ],
-      "latest": "2026-12-16T12:30:20+00:00"
     },
     {
       "id": "93545328eaaa68fb",
@@ -24889,6 +24792,50 @@
         "Wilders Security Forums"
       ],
       "latest": "2026-12-19T05:23:32+00:00"
+    },
+    {
+      "id": "f513940518102eb2",
+      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "mentions": 2,
+      "source_count": 2,
+      "sources": [
+        "Lemmy — BlueTeamSec",
+        "Lobsters — Security"
+      ],
+      "latest": "2026-12-19T11:09:47+00:00"
+    },
+    {
+      "id": "3474dbbd4d4dc6a6",
+      "title": "Vivaldi Desktop Releases",
+      "mentions": 2,
+      "source_count": 2,
+      "sources": [
+        "MalwareTips Forums",
+        "Wilders Security Forums"
+      ],
+      "latest": "2026-12-19T12:19:29+00:00"
+    },
+    {
+      "id": "094b45cc370ca436",
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "mentions": 2,
+      "source_count": 2,
+      "sources": [
+        "BleepingComputer",
+        "MalwareTips Forums"
+      ],
+      "latest": "2026-12-19T16:26:13+00:00"
+    },
+    {
+      "id": "3451b5dfa6bbb694",
+      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "mentions": 2,
+      "source_count": 2,
+      "sources": [
+        "MalwareTips Forums",
+        "The Record"
+      ],
+      "latest": "2026-12-19T16:45:24+00:00"
     }
   ],
   "trend_window_hours": 96,
@@ -24901,16 +24848,16 @@
       "url": "https://www.bleepingcomputer.com/feed/",
       "status": "ok",
       "health": "healthy",
-      "count": 130,
-      "latest_article": "2026-12-18T22:41:27+00:00",
+      "count": 131,
+      "latest_article": "2026-12-19T15:26:32+00:00",
       "entries_seen": 15,
       "rejected_entries": 0,
       "fetched_items": 15,
       "accepted_items": 15,
-      "new_items": 0,
+      "new_items": 2,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -24929,8 +24876,8 @@
       "accepted_items": 3,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -24941,16 +24888,16 @@
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "status": "ok",
       "health": "healthy",
-      "count": 119,
+      "count": 117,
       "latest_article": "2026-12-19T07:23:54+00:00",
       "entries_seen": 35,
       "rejected_entries": 0,
       "fetched_items": 35,
       "accepted_items": 35,
-      "new_items": 1,
+      "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -24969,8 +24916,8 @@
       "accepted_items": 19,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -24989,8 +24936,8 @@
       "accepted_items": 10,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25007,10 +24954,10 @@
       "rejected_entries": 0,
       "fetched_items": 25,
       "accepted_items": 25,
-      "new_items": 2,
+      "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25021,16 +24968,16 @@
       "url": "https://malwaretips.com/forums/-/index.rss",
       "status": "ok",
       "health": "healthy",
-      "count": 249,
-      "latest_article": "2026-12-19T13:47:22+00:00",
+      "count": 246,
+      "latest_article": "2026-12-19T18:17:41+00:00",
       "entries_seen": 20,
       "rejected_entries": 0,
       "fetched_items": 20,
       "accepted_items": 20,
-      "new_items": 10,
+      "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25041,16 +24988,16 @@
       "url": "https://www.wilderssecurity.com/forums/-/index.rss",
       "status": "ok",
       "health": "healthy",
-      "count": 230,
-      "latest_article": "2026-12-19T14:04:02+00:00",
+      "count": 227,
+      "latest_article": "2026-12-19T17:41:26+00:00",
       "entries_seen": 25,
       "rejected_entries": 0,
       "fetched_items": 25,
       "accepted_items": 25,
-      "new_items": 1,
+      "new_items": 3,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25061,16 +25008,16 @@
       "url": "https://hnrss.org/newest?q=cybersecurity",
       "status": "ok",
       "health": "healthy",
-      "count": 19,
-      "latest_article": "2026-12-19T13:23:25+00:00",
+      "count": 21,
+      "latest_article": "2026-12-19T17:34:30+00:00",
       "entries_seen": 20,
       "rejected_entries": 0,
       "fetched_items": 20,
       "accepted_items": 20,
-      "new_items": 1,
-      "duplicate_items": 2,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "new_items": 2,
+      "duplicate_items": 1,
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25089,8 +25036,8 @@
       "accepted_items": 0,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25101,16 +25048,16 @@
       "url": "https://infosec.pub/feeds/c/blueteamsec.xml?sort=New",
       "status": "ok",
       "health": "healthy",
-      "count": 212,
-      "latest_article": "2026-12-19T08:38:13+00:00",
+      "count": 214,
+      "latest_article": "2026-12-19T17:40:40+00:00",
       "entries_seen": 20,
       "rejected_entries": 0,
       "fetched_items": 20,
       "accepted_items": 19,
       "new_items": 2,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25121,16 +25068,16 @@
       "url": "https://infosec.pub/feeds/c/cybersecurity.xml?sort=New",
       "status": "ok",
       "health": "healthy",
-      "count": 58,
+      "count": 57,
       "latest_article": "2026-12-19T11:25:20+00:00",
       "entries_seen": 20,
       "rejected_entries": 0,
       "fetched_items": 20,
       "accepted_items": 20,
-      "new_items": 1,
+      "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25149,8 +25096,8 @@
       "accepted_items": 3,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25169,8 +25116,8 @@
       "accepted_items": 12,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25189,8 +25136,8 @@
       "accepted_items": 1,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25209,8 +25156,8 @@
       "accepted_items": 1,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25229,8 +25176,8 @@
       "accepted_items": 15,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25249,8 +25196,8 @@
       "accepted_items": 15,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25261,16 +25208,16 @@
       "url": "https://seclists.org/rss/nanog.rss",
       "status": "ok",
       "health": "healthy",
-      "count": 35,
-      "latest_article": "2026-12-18T18:05:06+00:00",
+      "count": 36,
+      "latest_article": "2026-12-19T17:50:06+00:00",
       "entries_seen": 15,
       "rejected_entries": 0,
       "fetched_items": 15,
       "accepted_items": 15,
-      "new_items": 0,
+      "new_items": 1,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25289,8 +25236,8 @@
       "accepted_items": 5,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25309,8 +25256,8 @@
       "accepted_items": 35,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25327,10 +25274,10 @@
       "rejected_entries": 0,
       "fetched_items": 10,
       "accepted_items": 10,
-      "new_items": 2,
+      "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25339,20 +25286,20 @@
       "name": "The Register — Security",
       "type": "News",
       "url": "https://www.theregister.com/security/headlines.atom",
-      "status": "error",
-      "health": "error",
-      "count": 77,
-      "error": "HTTP 403: Forbidden",
-      "fetched_items": 0,
-      "accepted_items": 0,
+      "status": "ok",
+      "health": "healthy",
+      "count": 78,
+      "latest_article": "2026-12-19T10:39:00+00:00",
+      "entries_seen": 35,
       "rejected_entries": 0,
-      "new_items": 0,
+      "fetched_items": 35,
+      "accepted_items": 35,
+      "new_items": 1,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T07:58:52.379552+00:00",
-      "consecutive_failures": 1,
-      "fetch_method": "rss",
-      "latest_article": "2026-12-18T18:06:04+00:00"
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
+      "consecutive_failures": 0,
+      "fetch_method": "rss"
     },
     {
       "id": "678ed095150af8f8",
@@ -25369,8 +25316,8 @@
       "accepted_items": 10,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25388,9 +25335,9 @@
       "rejected_entries": 0,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
       "last_success": "2026-12-15T05:12:29.735403+00:00",
-      "consecutive_failures": 15,
+      "consecutive_failures": 16,
       "fetch_method": "rss",
       "latest_article": "2026-12-14T12:00:00+00:00"
     },
@@ -25409,8 +25356,8 @@
       "accepted_items": 3,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25429,8 +25376,8 @@
       "accepted_items": 2,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25449,8 +25396,8 @@
       "accepted_items": 0,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25469,8 +25416,8 @@
       "accepted_items": 1,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25489,8 +25436,8 @@
       "accepted_items": 6,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25509,8 +25456,8 @@
       "accepted_items": 7,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25529,8 +25476,8 @@
       "accepted_items": 1,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25549,8 +25496,8 @@
       "accepted_items": 10,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -25569,13 +25516,13 @@
       "accepted_items": 18,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-19T14:13:42.586890+00:00",
-      "last_success": "2026-12-19T14:13:42.586890+00:00",
+      "last_checked": "2026-12-19T18:28:48.531558+00:00",
+      "last_success": "2026-12-19T18:28:48.531558+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     }
   ],
-  "checked": "2026-12-19T14:13:42.586890+00:00",
+  "checked": "2026-12-19T18:28:48.531558+00:00",
   "refreshing": false,
   "retention_days": 14,
   "max_articles_per_source": 250
