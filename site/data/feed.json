@@ -15,6 +15,161 @@
       "first_seen": "2026-12-23T17:20:49.906807+00:00"
     },
     {
+      "id": "305c477ec6ce3250f4ad",
+      "title": "Re: Soliciting opinions: Is there any value in keeping an RADB membership if one has ARIN ROA set up",
+      "summary": "Posted by Tom Samplonius via NANOG on Dec 27 Jon, You said, “no”, but the text after the “no” agrees with the OP. But I also agree with the OP: RADB as a non-authoritative IRR, serves no purpose these days. Use a RIR IRR, as least they limit objects to allocated/assigne",
+      "url": "https://seclists.org/nanog/2026/Dec/92",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-28T00:32:28+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-28T01:08:08.436166+00:00"
+    },
+    {
+      "id": "35063a67815a4d899745",
+      "title": "Daily Briefing — 28 December 2026",
+      "summary": "submitted by Tiger to cybersecurity 0 points | 0 comments https://cyber.report/daily/28-dec-2026 Three unauthenticated flaws top today’s briefing: command injection in Tenda RX3 routers with public exploits, code execution in XWiki Platform already exploited in the wild",
+      "url": "https://infosec.pub/post/56787209",
+      "source": "Lemmy — Cybersecurity",
+      "source_id": "da556f569d38aaff",
+      "type": "Community",
+      "date": "2026-12-28T00:12:03+00:00",
+      "topics": [
+        "Phishing",
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-28T01:08:08.436166+00:00"
+    },
+    {
+      "id": "11784952d023d70623b3",
+      "title": "[vim-security] security advisories for Vim",
+      "summary": "Posted by Christian Brabandt on Dec 27 Hi, The following vulnerabilities have been fixed in Vim patches 9.2.1606 - 9.2.1611. All of those are of MEDIUM severity, except 9.2.1608 which is HIGH. 9.2.1606: CVE-2026-160590 [MEDIUM] code injection when opening a Ruby file ht",
+      "url": "https://seclists.org/oss-sec/2026/q4/1354",
+      "source": "oss-security Mailing List",
+      "source_id": "b03e4581e2a50673",
+      "type": "Community",
+      "date": "2026-12-28T00:00:18+00:00",
+      "topics": [
+        "Vulnerabilities"
+      ],
+      "first_seen": "2026-12-28T01:08:08.436166+00:00"
+    },
+    {
+      "id": "fb5425cf394e8836ad8e",
+      "title": "AI learning curve",
+      "summary": "@Bot what is the learning curve for AI engines? With the Gemini free version, including Thinking mode, I've had to correct it 2 to 3 times that F-Secure no longer has DeepGuard, but uses Avira's SDK and is now called Behavior Detection. Even when I asked it to save that",
+      "url": "https://malwaretips.com/threads/ai-learning-curve.139217/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-27T23:47:35+00:00",
+      "topics": [
+        "SOC operations"
+      ],
+      "first_seen": "2026-12-28T01:08:08.436166+00:00"
+    },
+    {
+      "id": "93850cae724d7696839e",
+      "title": "WHHLight - simplified application control for Windows Home and Pro.",
+      "summary": "WindowsHybridHardening Light (WHHLight) (post updated in March 2026) WHHLight package ver. 2.0.1.0 https://github.com/AndyFul/Hard_Con...dowsHybridHardening/WHHLight_Package_2010.exe Softpedia download: ... Read more",
+      "url": "https://malwaretips.com/threads/whhlight-simplified-application-control-for-windows-home-and-pro.128274/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-27T23:27:12+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-27T20:41:52.317373+00:00"
+    },
+    {
+      "id": "5b4203c2c481f06e88b7",
+      "title": "25h2 update never ends",
+      "summary": "hi more than an hour ago i decided to update to 25h2 pc says to not restart during updates what can i do? @Bot",
+      "url": "https://malwaretips.com/threads/25h2-update-never-ends.149578/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-27T23:22:10+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-27T16:13:03.859911+00:00"
+    },
+    {
+      "id": "49553460c60ef8db7917",
+      "title": "Re: Soliciting opinions: Is there any value in keeping an RADB membership if one has ARIN ROA set up",
+      "summary": "Posted by Jon Lewis via NANOG on Dec 27 IMO, no. Especially with some networks deprecating \"new\" objects in non-authoratative registries, what's the point in continuing to maintain routing objects in RADB (or altdb) if you effectively can't create new objects there? In ",
+      "url": "https://seclists.org/nanog/2026/Dec/91",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-27T22:37:39+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-28T01:08:08.436166+00:00"
+    },
+    {
+      "id": "bfe3298e8c254a9954bb",
+      "title": "Re: Soliciting opinions: Is there any value in keeping an RADB membership if one has ARIN ROA set up",
+      "summary": "Posted by Robert Lloyd via NANOG on Dec 27 Hi, From my understanding, RADb is mainly used to create route objects (IRR) based on customer LOAs. Personally, I don't consider this very secure since RADb doesn't strictly verify LOAs. In the past, I submitted an LOA to RADb",
+      "url": "https://seclists.org/nanog/2026/Dec/90",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-27T22:32:08+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-28T01:08:08.436166+00:00"
+    },
+    {
+      "id": "0ce2e026c63a21daded0",
+      "title": "Soliciting opinions: Is there any value in keeping an RADB membership if one has ARIN ROA set up",
+      "summary": "Posted by John Palmer via NANOG on Dec 27 Just wondering what folks here think about dropping an RADB subscription as it doesn't appear to provide any additional utility when one has ARIN ROA/RPKI set up.",
+      "url": "https://seclists.org/nanog/2026/Dec/89",
+      "source": "NANOG — Network Operations",
+      "source_id": "806000d03d7d1410",
+      "type": "Community",
+      "date": "2026-12-27T22:22:17+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-28T01:08:08.436166+00:00"
+    },
+    {
+      "id": "30f110626ecca8bf31a1",
+      "title": "Shadowra Battle AV 2026 – You choose the contenders !",
+      "summary": "Hey Big news ! The MalwareTips community gets to decide! Welcome to the Shadowra Battle AV 2026 , a special antivirus competition where YOU choose the products that will compete to prove which antivirus solutions truly deserve your trust. This time, the community will h",
+      "url": "https://malwaretips.com/threads/shadowra-battle-av-2026-%E2%80%93-you-choose-the-contenders.149243/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-27T22:11:38+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-08T20:29:08.855574+00:00"
+    },
+    {
+      "id": "abb2ec6662e162063fa3",
+      "title": "SecureAPlus is now known as CatchPulse (new product)",
+      "summary": "Introducing a new & improved malware protection software for home PC SecureAge Technology’s malware protection software, SecureAPlus has been upgraded with a brand-new interface and is now known as CatchPulse. www.secureage.com SecureAPlus is now known as CatchPulse​ Ca",
+      "url": "https://malwaretips.com/threads/secureaplus-is-now-known-as-catchpulse-new-product.113131/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-27T22:07:51+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-28T01:08:08.436166+00:00"
+    },
+    {
       "id": "fc54a028241b495e8a94",
       "title": "iDefender (new HIPS for Windows)",
       "summary": "I'm quite surprised that someone decided to develop a new behavior blocker/HIPS, and I haven't tried it yet. So I can't say anything about how effective and how trustworthy it is. It's best to first install it on a virtual machine of course. https://idefender.net",
@@ -22,11 +177,39 @@
       "source": "Wilders Security Forums",
       "source_id": "1252a140e25bc567",
       "type": "Community",
-      "date": "2026-12-27T20:39:39+00:00",
+      "date": "2026-12-27T22:03:30+00:00",
       "topics": [
         "General"
       ],
       "first_seen": "2026-12-22T08:56:46.264139+00:00"
+    },
+    {
+      "id": "4bbc20832dc54f4893b2",
+      "title": "TotalAV Free Antivirus 2027",
+      "summary": "Free Windows Download Today! Remove Viruses & Malware for Free Award-Winning Antivirus Built-In Internet Security Protect Your Privacy Online Free Antivirus 2027 – Download Free Antivirus Software & Internet Security Download TotalAV free antivirus software 2027. Stay 1",
+      "url": "https://malwaretips.com/threads/totalav-free-antivirus-2027.149436/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-27T21:49:04+00:00",
+      "topics": [
+        "Malware"
+      ],
+      "first_seen": "2026-12-19T14:13:42.586890+00:00"
+    },
+    {
+      "id": "d7496510e00c41224b3f",
+      "title": "Shadowra Battle AV 2026 - 5 Paid Antivirus vs 5 Free Antivirus",
+      "summary": "Welcome to the final results of Shadowra Battle AV 2026 !​ After several days of testing, the competition has come to an end. Ten antivirus products were evaluated across two separate categories: Paid Antivirus and Free Antivirus. The objective was to compare their prot",
+      "url": "https://malwaretips.com/threads/shadowra-battle-av-2026-5-paid-antivirus-vs-5-free-antivirus.149565/",
+      "source": "MalwareTips Forums",
+      "source_id": "af7031f1a3e789be",
+      "type": "Community",
+      "date": "2026-12-27T21:14:35+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-26T18:06:38.730120+00:00"
     },
     {
       "id": "d13c90e63bf3957029d8",
@@ -43,20 +226,6 @@
       "first_seen": "2026-12-27T20:41:52.317373+00:00"
     },
     {
-      "id": "d7496510e00c41224b3f",
-      "title": "Shadowra Battle AV 2026 - 5 Paid Antivirus vs 5 Free Antivirus",
-      "summary": "Welcome to the final results of Shadowra Battle AV 2026 !​ After several days of testing, the competition has come to an end. Ten antivirus products were evaluated across two separate categories: Paid Antivirus and Free Antivirus. The objective was to compare their prot",
-      "url": "https://malwaretips.com/threads/shadowra-battle-av-2026-5-paid-antivirus-vs-5-free-antivirus.149565/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-27T20:24:15+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-26T18:06:38.730120+00:00"
-    },
-    {
       "id": "0be3e79a19ad31e07b6a",
       "title": "Hackers Combine Agentic AI Frameworks With Traditional Hacking Tools to Automate Cyberattacks",
       "summary": "Threat actors are using agentic AI to accelerate cyberattacks without replacing the scanners, tunneling utilities, and remote-access tooling that defenders already track. ExtraHop Threat Labs found recognizable offensive tools on 237 of 756 servers associated with agent",
@@ -67,20 +236,6 @@
       "date": "2026-12-27T20:20:28+00:00",
       "topics": [
         "Threat actors"
-      ],
-      "first_seen": "2026-12-27T20:41:52.317373+00:00"
-    },
-    {
-      "id": "93850cae724d7696839e",
-      "title": "WHHLight - simplified application control for Windows Home and Pro.",
-      "summary": "WindowsHybridHardening Light (WHHLight) (post updated in March 2026) WHHLight package ver. 2.0.1.0 https://github.com/AndyFul/Hard_Con...dowsHybridHardening/WHHLight_Package_2010.exe Softpedia download: ... Read more",
-      "url": "https://malwaretips.com/threads/whhlight-simplified-application-control-for-windows-home-and-pro.128274/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-27T20:15:08+00:00",
-      "topics": [
-        "General"
       ],
       "first_seen": "2026-12-27T20:41:52.317373+00:00"
     },
@@ -143,7 +298,7 @@
     {
       "id": "eef9ae687ef5738af2b8",
       "title": "Finally Ran ARTEX. The Same Model Found More Without It – Nick Leghorn's Personal Blog",
-      "summary": "submitted by digicat to blueteamsec 3 points | 0 comments https://blog.nickleghorn.com/2026/12/25/i-finally-ran-artex-the-same-model-found-more-without-it/",
+      "summary": "submitted by digicat to blueteamsec 4 points | 0 comments https://blog.nickleghorn.com/2026/12/25/i-finally-ran-artex-the-same-model-found-more-without-it/",
       "url": "https://infosec.pub/post/56777569",
       "source": "Lemmy — BlueTeamSec",
       "source_id": "d83196bcb02953bb",
@@ -223,20 +378,6 @@
         "General"
       ],
       "first_seen": "2026-12-27T20:41:52.317373+00:00"
-    },
-    {
-      "id": "5b4203c2c481f06e88b7",
-      "title": "25h2 update never ends",
-      "summary": "hi more than an hour ago i decided to update to 25h2 pc says to not restart during updates what can i do? @Bot",
-      "url": "https://malwaretips.com/threads/25h2-update-never-ends.149578/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-27T17:04:15+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-27T16:13:03.859911+00:00"
     },
     {
       "id": "b10a612f3057998885a6",
@@ -355,7 +496,7 @@
     {
       "id": "89a6f3a4c8aed0d33ed8",
       "title": "Booking.com ID verification breach: passport, ID card and selfie data may have been accessed",
-      "summary": "submitted by OSINTPro to cybersecurity 8 points | 0 comments Booking.com is emailing some users about a breach at an outside company it uses for ID checks. The first reports came from Germany, and later coverage also mentioned notices in France. Booking.com says its own",
+      "summary": "submitted by OSINTPro to cybersecurity 11 points | 0 comments Booking.com is emailing some users about a breach at an outside company it uses for ID checks. The first reports came from Germany, and later coverage also mentioned notices in France. Booking.com says its ow",
       "url": "https://infosec.pub/post/56771623",
       "source": "Lemmy — Cybersecurity",
       "source_id": "da556f569d38aaff",
@@ -1321,20 +1462,6 @@
       "trend_id": "6ddbe81f40353669",
       "trend_sources": 2,
       "trend_mentions": 2
-    },
-    {
-      "id": "30f110626ecca8bf31a1",
-      "title": "Shadowra Battle AV 2026 – You choose the contenders !",
-      "summary": "Hey Big news ! The MalwareTips community gets to decide! Welcome to the Shadowra Battle AV 2026 , a special antivirus competition where YOU choose the products that will compete to prove which antivirus solutions truly deserve your trust. This time, the community will h",
-      "url": "https://malwaretips.com/threads/shadowra-battle-av-2026-%E2%80%93-you-choose-the-contenders.149243/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-26T16:52:42+00:00",
-      "topics": [
-        "Malware"
-      ],
-      "first_seen": "2026-12-08T20:29:08.855574+00:00"
     },
     {
       "id": "66975f5b429a1bdb3f01",
@@ -4811,10 +4938,7 @@
       "topics": [
         "General"
       ],
-      "first_seen": "2026-12-23T22:58:54.494649+00:00",
-      "trend_id": "65b1a85c4c1f0462",
-      "trend_sources": 2,
-      "trend_mentions": 2
+      "first_seen": "2026-12-23T22:58:54.494649+00:00"
     },
     {
       "id": "8e8c1107ee4b1ee8da2f",
@@ -4828,10 +4952,7 @@
       "topics": [
         "Malware"
       ],
-      "first_seen": "2026-12-23T22:58:54.494649+00:00",
-      "trend_id": "65b1a85c4c1f0462",
-      "trend_sources": 2,
-      "trend_mentions": 2
+      "first_seen": "2026-12-23T22:58:54.494649+00:00"
     },
     {
       "id": "724be4df20d668ebefe8",
@@ -9887,20 +10008,6 @@
       "first_seen": "2026-12-21T18:59:40.709864+00:00"
     },
     {
-      "id": "d3e05385f603adb542db",
-      "title": "How does the Codex/Claude cybersecurity risk flagging work?",
-      "summary": "I was working on Flatbufferes/Protobuf implementation in Rattle Lang using Codex. There is absolutely nothing related to cybersecurity/reverse engineering. However, Codex still flagged my session as \"possible cybersecurity risk\". Does OpenAI provide some kind of explana",
-      "url": "https://news.ycombinator.com/item?id=50994363",
-      "source": "Hacker News — Cybersecurity",
-      "source_id": "d39cd672fa0c156e",
-      "type": "Community",
-      "date": "2026-12-21T18:13:31+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-03T18:51:25.284896+00:00"
-    },
-    {
       "id": "c54c3a77c030c7d02eac",
       "title": "What is Your Favorite Search Engine?",
       "summary": "I didn't find something relevant on MT about search engines, so I thought about creating this poll to ask about member's favorite search engine.",
@@ -11939,6 +12046,20 @@
       "first_seen": "2026-12-19T22:12:37.688756+00:00"
     },
     {
+      "id": "0d14f735bdc81009188b",
+      "title": "Rolex SA confirms data breach including personal information",
+      "summary": "Hacker News discussion · 1 comments · linked site: www.letemps.ch",
+      "url": "https://news.ycombinator.com/item?id=50970060",
+      "source": "Hacker News — Cybersecurity",
+      "source_id": "d39cd672fa0c156e",
+      "type": "Community",
+      "date": "2026-12-19T20:54:56+00:00",
+      "topics": [
+        "General"
+      ],
+      "first_seen": "2026-12-03T18:51:25.284896+00:00"
+    },
+    {
       "id": "dc792b82866e0eef8a01",
       "title": "Windows Secure Boot certificate expiration",
       "summary": "https://support.microsoft.com/it-it...-updates-7ff40d33-95dc-4c3c-8725-a9b95457578e : I don't understand if Microsoft updated or will update automatically this.",
@@ -12471,20 +12592,6 @@
       "date": "2026-12-19T12:58:06+00:00",
       "topics": [
         "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-19T14:13:42.586890+00:00"
-    },
-    {
-      "id": "4bbc20832dc54f4893b2",
-      "title": "TotalAV Free Antivirus 2027",
-      "summary": "Free Windows Download Today! Remove Viruses & Malware for Free Award-Winning Antivirus Built-In Internet Security Protect Your Privacy Online Free Antivirus 2027 – Download Free Antivirus Software & Internet Security Download TotalAV free antivirus software 2027. Stay 1",
-      "url": "https://malwaretips.com/threads/totalav-free-antivirus-2027.149436/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-19T12:35:18+00:00",
-      "topics": [
-        "Malware"
       ],
       "first_seen": "2026-12-19T14:13:42.586890+00:00"
     },
@@ -17975,20 +18082,6 @@
       "first_seen": "2026-12-16T21:46:07.501053+00:00"
     },
     {
-      "id": "933bdec5e5cc0cf45d94",
-      "title": "Coinetic AI Security v1.0.98 - 1 Year Free",
-      "summary": "Coinetic is security software for Windows Servers and PCs. It watches every connection and login attempt, recognises attackers by what they do, and locks them out of the Windows Firewall automatically - with an AI security analyst that explains it all and shows you the ",
-      "url": "https://malwaretips.com/threads/coinetic-ai-security-v1-0-98-1-year-free.149349/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-16T16:59:49+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-15T05:12:29.735403+00:00"
-    },
-    {
       "id": "06f16d0dbfdafb7923eb",
       "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
       "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, an",
@@ -18029,20 +18122,6 @@
         "General"
       ],
       "first_seen": "2026-12-16T21:46:07.501053+00:00"
-    },
-    {
-      "id": "07865930604943a07fbb",
-      "title": "SoftOrbits Turbo PC Optimizer - lifetime free",
-      "summary": "Features One-click Turbo mode: Temporarily suspends unused background processes, unloads them from memory, and clears RAM and cache before a demanding task. One-click restore: Restarts background services after Turbo mode is no longer needed. Gaming Mode: Prepares Windo",
-      "url": "https://malwaretips.com/threads/softorbits-turbo-pc-optimizer-lifetime-free.149366/",
-      "source": "MalwareTips Forums",
-      "source_id": "af7031f1a3e789be",
-      "type": "Community",
-      "date": "2026-12-16T16:45:37+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-16T01:14:22.836242+00:00"
     },
     {
       "id": "0c1492f2a292f6c9cc0c",
@@ -23043,118 +23122,6 @@
         "General"
       ],
       "first_seen": "2026-12-14T07:58:02.088395+00:00"
-    },
-    {
-      "id": "92fbee66997b7d520d22",
-      "title": "[September 2026] Two critical vulnerabilities in the Radicle Network Protocol: its encrypted transport library does a handshake but doesn't actually encrypt anything, and, the Node ID can be spoofed.",
-      "summary": "submitted by cm0002 to cybersecurity 10 points | 0 comments https://radicle.dev/2026/09/23/disclosure-of-vulnerability-in-network-protocol This is due to two separate libraries simply not doing what they claim to: github.com/cyphernet-labs/netservices.rs/…/48 github.com",
-      "url": "https://infosec.pub/post/56171712",
-      "source": "Lemmy — Cybersecurity",
-      "source_id": "da556f569d38aaff",
-      "type": "Community",
-      "date": "2026-12-14T00:33:20+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-14T07:58:02.088395+00:00"
-    },
-    {
-      "id": "acf161effda16d9c2987",
-      "title": "Mail-DKIM2 for Perl (4 CVEs)",
-      "summary": "Posted by Robert Rothenberg on Dec 13 CVE-2026-129847 Mail::DKIM2 versions from 0.22 before 0.35 for Perl allow a signed message to be altered without breaking its signature by adding a header line that is not a header field CVE-2026-129848 Mail::DKIM2 versions from 0.2",
-      "url": "https://seclists.org/oss-sec/2026/q4/1139",
-      "source": "oss-security Mailing List",
-      "source_id": "b03e4581e2a50673",
-      "type": "Community",
-      "date": "2026-12-13T23:59:34+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-14T07:58:02.088395+00:00"
-    },
-    {
-      "id": "473311c01e297f751bdf",
-      "title": "ClearPress versions before 2026.12.13 for Perl (7 CVEs)",
-      "summary": "Posted by Robert Rothenberg on Dec 13 CVE-2026-149260 ClearPress::authenticator::db versions before 2026.12.13 for Perl store passwords as unsalted single-iteration digests, SHA-1 by default CVE-2026-149261 ClearPress::authenticator::session versions before 2026.12.13 f",
-      "url": "https://seclists.org/oss-sec/2026/q4/1138",
-      "source": "oss-security Mailing List",
-      "source_id": "b03e4581e2a50673",
-      "type": "Community",
-      "date": "2026-12-13T23:46:00+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-14T07:58:02.088395+00:00"
-    },
-    {
-      "id": "dc8b8230956538937768",
-      "title": "TimeDate versions before 2.37 for Perl (2 CVEs)",
-      "summary": "Posted by Robert Rothenberg on Dec 13 CVE-2026-124547 Date::Parse versions before 2.37 for Perl take quadratic time to strip nested parenthesised comments in str2time and strptime CVE-2026-124548 Date::Parse versions before 2.37 for Perl take quadratic time to parse a n",
-      "url": "https://seclists.org/oss-sec/2026/q4/1137",
-      "source": "oss-security Mailing List",
-      "source_id": "b03e4581e2a50673",
-      "type": "Community",
-      "date": "2026-12-13T23:44:09+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-14T07:58:02.088395+00:00"
-    },
-    {
-      "id": "67320566864433916457",
-      "title": "CVE-2026-151084: Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags",
-      "summary": "Posted by Robert Rothenberg on Dec 13 ======================================================================== CVE-2026-151084 CPAN Security Group ======================================================================== CVE ID: CVE-2026-151084 Distribution: Image-ExifTo",
-      "url": "https://seclists.org/oss-sec/2026/q4/1136",
-      "source": "oss-security Mailing List",
-      "source_id": "b03e4581e2a50673",
-      "type": "Community",
-      "date": "2026-12-13T23:42:11+00:00",
-      "topics": [
-        "Vulnerabilities"
-      ],
-      "first_seen": "2026-12-14T07:58:02.088395+00:00"
-    },
-    {
-      "id": "bb2cee06681840ce6afa",
-      "title": "Set up this custom Siri shortcut for peace of mind while driving",
-      "summary": "by Deven McClure Dec. 12, 2026 12:45 pm EST Reaching for your iPhone during a traffic stop can look suspicious, but a custom Siri shortcut lets your voice do the job while your hands stay put. There are many ways that getting pulled over can go sideways. The odds have o",
-      "url": "https://www.wilderssecurity.com/threads/set-up-this-custom-siri-shortcut-for-peace-of-mind-while-driving.461539/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-13T22:45:57+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-14T07:58:02.088395+00:00"
-    },
-    {
-      "id": "a8f46c151feed8951381",
-      "title": "Dropbear SSH before 2026.95 allows rapid extraction of private keys over a network, in part because ECDSA signing in libtomcrypt leaks information through timing.",
-      "summary": "submitted by digicat to blueteamsec 3 points | 0 comments https://github.com/advisories/GHSA-9q88-gf34-vpp5",
-      "url": "https://infosec.pub/post/56165443",
-      "source": "Lemmy — BlueTeamSec",
-      "source_id": "d83196bcb02953bb",
-      "type": "Community",
-      "date": "2026-12-13T20:52:32+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-14T07:58:02.088395+00:00"
-    },
-    {
-      "id": "dbc5ee5c75fca546bc12",
-      "title": "USB vs SSD Data Recovery: BitLocker, VeraCrypt, Quick Format and TRIM",
-      "summary": "I'd like to share another experiment from our data recovery lab. This time we compared how a USB flash drive and an SSD behave when encrypted NTFS volumes are affected by file deletion or a subsequent Quick Format. Disclosure: I develop software at Hetman Software. We u",
-      "url": "https://www.wilderssecurity.com/threads/usb-vs-ssd-data-recovery-bitlocker-veracrypt-quick-format-and-trim.461008/",
-      "source": "Wilders Security Forums",
-      "source_id": "1252a140e25bc567",
-      "type": "Community",
-      "date": "2026-12-13T20:43:06+00:00",
-      "topics": [
-        "General"
-      ],
-      "first_seen": "2026-12-14T07:58:02.088395+00:00"
     }
   ],
   "trending": [
@@ -23169,17 +23136,6 @@
         "oss-security Mailing List"
       ],
       "latest": "2026-12-27T13:31:39+00:00"
-    },
-    {
-      "id": "65b1a85c4c1f0462",
-      "title": "AdBlocker Ultimate MV3 Chrome extension",
-      "mentions": 2,
-      "source_count": 2,
-      "sources": [
-        "MalwareTips Forums",
-        "Wilders Security Forums"
-      ],
-      "latest": "2026-12-23T21:54:49+00:00"
     },
     {
       "id": "95da88bb9740cd8b",
@@ -23297,10 +23253,10 @@
       "rejected_entries": 0,
       "fetched_items": 15,
       "accepted_items": 15,
-      "new_items": 1,
+      "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23319,8 +23275,8 @@
       "accepted_items": 2,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23339,8 +23295,8 @@
       "accepted_items": 35,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23359,8 +23315,8 @@
       "accepted_items": 9,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23379,8 +23335,8 @@
       "accepted_items": 10,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23399,8 +23355,8 @@
       "accepted_items": 25,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23412,15 +23368,15 @@
       "status": "ok",
       "health": "healthy",
       "count": 250,
-      "latest_article": "2026-12-27T20:24:15+00:00",
+      "latest_article": "2026-12-27T23:47:35+00:00",
       "entries_seen": 20,
       "rejected_entries": 0,
       "fetched_items": 20,
       "accepted_items": 20,
-      "new_items": 7,
+      "new_items": 2,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23431,16 +23387,16 @@
       "url": "https://www.wilderssecurity.com/forums/-/index.rss",
       "status": "ok",
       "health": "healthy",
-      "count": 232,
-      "latest_article": "2026-12-27T20:39:39+00:00",
+      "count": 230,
+      "latest_article": "2026-12-27T22:03:30+00:00",
       "entries_seen": 25,
       "rejected_entries": 0,
       "fetched_items": 25,
       "accepted_items": 25,
-      "new_items": 2,
+      "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23453,16 +23409,16 @@
       "health": "healthy",
       "count": 28,
       "latest_article": "2026-12-27T18:46:30+00:00",
-      "entries_seen": 20,
+      "fetch_method": "hn_algolia_fallback",
+      "entries_seen": 35,
       "rejected_entries": 0,
-      "fetched_items": 20,
-      "accepted_items": 20,
-      "new_items": 2,
-      "duplicate_items": 1,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
-      "consecutive_failures": 0,
-      "fetch_method": "rss"
+      "fetched_items": 35,
+      "accepted_items": 35,
+      "new_items": 0,
+      "duplicate_items": 34,
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
+      "consecutive_failures": 0
     },
     {
       "id": "99eb12b5c07fca24",
@@ -23479,8 +23435,8 @@
       "accepted_items": 0,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23491,16 +23447,16 @@
       "url": "https://infosec.pub/feeds/c/blueteamsec.xml?sort=New",
       "status": "ok",
       "health": "healthy",
-      "count": 240,
+      "count": 239,
       "latest_article": "2026-12-27T18:37:11+00:00",
       "entries_seen": 20,
       "rejected_entries": 0,
       "fetched_items": 20,
       "accepted_items": 19,
-      "new_items": 2,
+      "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23512,15 +23468,15 @@
       "status": "ok",
       "health": "healthy",
       "count": 45,
-      "latest_article": "2026-12-27T15:50:16+00:00",
+      "latest_article": "2026-12-28T00:12:03+00:00",
       "entries_seen": 20,
       "rejected_entries": 0,
       "fetched_items": 20,
       "accepted_items": 20,
-      "new_items": 0,
+      "new_items": 1,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23539,8 +23495,8 @@
       "accepted_items": 2,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23559,8 +23515,8 @@
       "accepted_items": 6,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23579,8 +23535,8 @@
       "accepted_items": 1,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23599,8 +23555,8 @@
       "accepted_items": 1,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23611,16 +23567,16 @@
       "url": "https://seclists.org/rss/oss-sec.rss",
       "status": "ok",
       "health": "healthy",
-      "count": 177,
-      "latest_article": "2026-12-27T13:31:39+00:00",
+      "count": 174,
+      "latest_article": "2026-12-28T00:00:18+00:00",
       "entries_seen": 15,
       "rejected_entries": 0,
       "fetched_items": 15,
       "accepted_items": 15,
-      "new_items": 0,
+      "new_items": 1,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23639,8 +23595,8 @@
       "accepted_items": 15,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23651,16 +23607,16 @@
       "url": "https://seclists.org/rss/nanog.rss",
       "status": "ok",
       "health": "healthy",
-      "count": 42,
-      "latest_article": "2026-12-27T05:41:03+00:00",
+      "count": 46,
+      "latest_article": "2026-12-28T00:32:28+00:00",
       "entries_seen": 15,
       "rejected_entries": 0,
       "fetched_items": 15,
       "accepted_items": 15,
-      "new_items": 0,
+      "new_items": 4,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23679,8 +23635,8 @@
       "accepted_items": 5,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23699,8 +23655,8 @@
       "accepted_items": 35,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23719,8 +23675,8 @@
       "accepted_items": 10,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23737,10 +23693,10 @@
       "rejected_entries": 0,
       "fetched_items": 35,
       "accepted_items": 35,
-      "new_items": 1,
+      "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23759,8 +23715,8 @@
       "accepted_items": 10,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23778,9 +23734,9 @@
       "rejected_entries": 0,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
       "last_success": "2026-12-15T05:12:29.735403+00:00",
-      "consecutive_failures": 49,
+      "consecutive_failures": 50,
       "fetch_method": "rss",
       "latest_article": "2026-12-14T12:00:00+00:00"
     },
@@ -23799,8 +23755,8 @@
       "accepted_items": 1,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23817,10 +23773,10 @@
       "rejected_entries": 0,
       "fetched_items": 20,
       "accepted_items": 2,
-      "new_items": 1,
+      "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23839,8 +23795,8 @@
       "accepted_items": 1,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23859,8 +23815,8 @@
       "accepted_items": 0,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23879,8 +23835,8 @@
       "accepted_items": 2,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23899,8 +23855,8 @@
       "accepted_items": 7,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23919,8 +23875,8 @@
       "accepted_items": 0,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23939,8 +23895,8 @@
       "accepted_items": 10,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     },
@@ -23959,13 +23915,13 @@
       "accepted_items": 15,
       "new_items": 0,
       "duplicate_items": 0,
-      "last_checked": "2026-12-27T20:41:52.317373+00:00",
-      "last_success": "2026-12-27T20:41:52.317373+00:00",
+      "last_checked": "2026-12-28T01:08:08.436166+00:00",
+      "last_success": "2026-12-28T01:08:08.436166+00:00",
       "consecutive_failures": 0,
       "fetch_method": "rss"
     }
   ],
-  "checked": "2026-12-27T20:41:52.317373+00:00",
+  "checked": "2026-12-28T01:08:08.436166+00:00",
   "refreshing": false,
   "retention_days": 14,
   "max_articles_per_source": 250
